@@ -1,0 +1,19 @@
+Phase 2 – Model, Environment, Reward and Penalty System
+
+Model
+The agent is trained using Proximal Policy Optimization (PPO). It takes the enriched graph state as input and outputs a placement decision: which component to place, where on the grid, and at what rotation. A shared value network estimates expected cumulative reward for advantage computation during training.
+
+Environment
+A custom Gym-compatible environment built around the KiCad board definition. Grid resolution is derived from the smallest component footprint. Placements are handled in real millimetres with a 0.5mm spacing margin and epsilon tolerance for overlap detection. If a target cell is invalid, the environment searches for the nearest valid position. If no valid position exists, a rotation fallback is tried. If a component cannot be placed at all, the episode terminates early with a fragmentation penalty.
+The state is the NetworkX graph enriched with current component positions, ngspice-derived node voltages and branch currents, and remaining component information — so the agent sees both geometry and electrical context at every step.
+
+Reward
+Four signals contribute to the total reward:
+
+Switching loop area — smaller area gives higher reward (core EMI signal)
+Current-weighted ratsnest length — penalizes long high-current connections more than low-current ones
+Thermal spread — rewards spatial separation of high-dissipation components
+Step completion — small positive reward per valid placement to avoid sparse rewards early in training
+
+Constraint Handling
+Constraints (no overlaps, board boundary compliance, minimum clearance) are enforced using Lagrangian multipliers instead of fixed penalties. Each multiplier adapts during training based on violation frequency — increasing when a constraint is regularly broken, decreasing when it is satisfied. This means geometric penalties dominate early training and naturally decay as the agent learns valid placements, allowing the EMI and thermal signals to take over.
