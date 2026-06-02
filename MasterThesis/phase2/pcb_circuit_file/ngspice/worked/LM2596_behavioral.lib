@@ -1,0 +1,26 @@
+* LM2596_SIMPLE — Fixed 5V source, fast soft-start
+* Pins: VIN GND OUT FB ON_OFF_N
+
+.SUBCKT LM2596_SIMPLE VIN GND OUT FB ON_OFF_N
+
+* Enable
+E_EN EN_INT GND VALUE={ IF(V(ON_OFF_N,GND)<1.4, 1, 0) }
+R_EN EN_INT EN_NODE 100
+C_EN EN_NODE GND 1n
+
+* Fast soft-start: tau = 10ohm * 100uF = 1ms, reaches 5V in ~3ms
+E_SS SS_INT GND VALUE={ 5.0 * V(EN_NODE) }
+R_SS SS_INT SS_NODE 10
+C_SS SS_NODE GND 100u
+
+* Low output impedance
+R_OUT SS_NODE OUT 0.05
+
+* FB termination
+R_FB FB GND 10k
+
+.ENDS LM2596_SIMPLE
+
+.MODEL SS34 D (IS=1e-5 RS=0.025 N=1.05 BV=40 IBV=1e-3 CJO=200e-12 VJ=0.6 M=0.5 TT=1e-9)
+.MODEL RS3A D (IS=1.5e-9 N=1.8 RS=0.02 CJO=150p VJ=0.75 M=0.33 TT=6n BV=50 IBV=1u)
+.MODEL LED D (IS=1e-20 N=1.8 RS=5 EG=2.1 BV=5)

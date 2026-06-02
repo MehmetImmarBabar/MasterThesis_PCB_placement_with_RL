@@ -1,0 +1,28 @@
+* LM2596_SIMPLE — Behavioral model for standalone ngspice-46
+* No IF() — uses only basic arithmetic expressions
+* Pins: VIN GND OUT FB ON_OFF_N
+
+.SUBCKT LM2596_SIMPLE VIN GND OUT FB ON_OFF_N
+
+* Soft-start: RC ramp from 0 to 5V over ~3ms
+* tau = R_SS * C_SS = 10 * 100u = 1ms
+E_SS   SS_INT  0  VALUE = { 5.0 * V(VIN, GND) / 12.0 }
+R_SS   SS_INT  SS_NODE  10
+C_SS   SS_NODE 0  100u  IC=0
+
+* Output resistor
+R_OUT  SS_NODE  OUT  0.1
+
+* FB termination (prevents floating node)
+R_FB   FB  0  10k
+
+.ENDS LM2596_SIMPLE
+
+* SS34 Schottky
+.MODEL SS34 D (IS=1e-5 RS=0.025 N=1.05 BV=40 IBV=1e-3 CJO=200e-12 VJ=0.6 M=0.5 TT=1e-9)
+
+* RS3A Rectifier
+.MODEL RS3A D (IS=1.5e-9 N=1.8 RS=0.02 CJO=150p VJ=0.75 M=0.33 TT=6n BV=50 IBV=1u)
+
+* LED
+.MODEL LED D (IS=1e-20 N=1.8 RS=5 EG=2.1 BV=5)

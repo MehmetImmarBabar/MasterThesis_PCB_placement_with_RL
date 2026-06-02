@@ -1,0 +1,6 @@
+* SS34 Schottky Diode SPICE Model
+* 40V 3A Schottky Barrier Rectifier
+* Compatible with ngspice / KiCad Simulator
+*
+.model SS34 D (IS=1e-5 RS=0.025 N=1.05 BV=40 IBV=1e-3 CJO=200e-12 VJ=0.6 M=0.5 TT=1e-9)
+*
