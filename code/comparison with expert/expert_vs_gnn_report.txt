@@ -1,0 +1,13 @@
+Layout  | Reward   | SW area (mm2) | Rats crossings | Pad ratsnest (mm) | Ratsnest (mm) | Min comp gap (mm) | IO side (%)
+--------+----------+---------------+----------------+-------------------+---------------+-------------------+------------
+Expert  | -395.746 | 539.64        | 19             | 1463.54           | 1747.95       | 0.44              | 88.9       
+GNN-PPO | -237.55  | 180.22        | 8              | 896.21            | 1319.66       | 0.75              | 100.0      
+
+Delta: GNN-PPO minus Expert
+Reward: +158.196
+SW area (mm2): -359.420
+Rats crossings: -11.000
+Pad ratsnest (mm): -567.330
+Ratsnest (mm): -428.290
+Min comp gap (mm): +0.310
+IO side (%): +11.100

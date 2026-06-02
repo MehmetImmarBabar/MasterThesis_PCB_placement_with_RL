@@ -1,0 +1,2 @@
+Method,Reward,Training time (s),Wall time (s),Steps,PCB file,Layout image,SW area (mm2),Ratsnest (mm),Pad ratsnest (mm),Rats crossings,Min comp gap (mm),IC edge dist (mm),IC-conn gap (mm),IC pad outward,IO side (%)
+A2C MLP,-467.02,4.47,6.13,64,code\outputs_comparison_a2c_progress_smoke\a2c\a2c_placement.kicad_pcb,code\outputs_comparison_a2c_progress_smoke\a2c\layout_a2c.png,448.02,1680.5,1442.91,26,0.75,1.95,6.85,1.0,77.8

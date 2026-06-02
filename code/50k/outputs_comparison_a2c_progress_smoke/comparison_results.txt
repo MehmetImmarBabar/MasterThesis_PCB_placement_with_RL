@@ -1,0 +1,23 @@
+PCB Placement Method Comparison
+================================
+
+Generated: 2026-05-24 10:15:27
+
+A2C MLP
+-------
+Reward: -467.02
+Training time (s): 4.47
+Wall time (s): 6.13
+Steps: 64
+PCB file: code\outputs_comparison_a2c_progress_smoke\a2c\a2c_placement.kicad_pcb
+Layout image: code\outputs_comparison_a2c_progress_smoke\a2c\layout_a2c.png
+SW area (mm2): 448.02
+Ratsnest (mm): 1680.5
+Pad ratsnest (mm): 1442.91
+Rats crossings: 26
+Min comp gap (mm): 0.75
+IC edge dist (mm): 1.95
+IC-conn gap (mm): 6.85
+IC pad outward: 1.0
+IO side (%): 77.8
+
