@@ -1,2 +1,0 @@
-Method,Reward,Training time (s),Wall time (s),Steps,PCB file,Layout image,SW area (mm2),Ratsnest (mm),Pad ratsnest (mm),Rats crossings,Min comp gap (mm),IC edge dist (mm),IC-conn gap (mm),IC pad outward,IO side (%)
-Simulated Annealing,-436.579,0.54,0.54,20,code\outputs_comparison_export_smoke\sa\sa_placement.kicad_pcb,code\outputs_comparison_export_smoke\sa\layout_sa.png,63.77,1755.96,1683.03,17,0.6,0.5,8.3,1.0,44.4
