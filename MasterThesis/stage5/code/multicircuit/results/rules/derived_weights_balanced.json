@@ -1,0 +1,2 @@
+{"source": "balanced: each expert rule contributes comparably (log.md section 10, round 3)",
+ "calibrated_weights": {"wl": 1.0, "cross": 0.25, "loop": 0.0, "loop_sw": 0.5, "decap": 1.0, "density": 0.25, "therm": 0.0, "io": 0.5}}

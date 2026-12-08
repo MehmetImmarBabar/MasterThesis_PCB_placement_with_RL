@@ -1,0 +1,66 @@
+{
+  "run_dir": "C:\\Users\\ekung\\Desktop\\KU Lueven\\Master Thesis\\github\\MasterThesis_PCB_placement_with_RL\\MasterThesis\\stage5\\code\\multicircuit\\runs\\final\\gcn_hints_s2",
+  "train": [
+    "buck28",
+    "boost",
+    "flyback",
+    "stm32",
+    "stimulator",
+    "anavi_flex",
+    "anavi_infrared",
+    "nucleo2usb",
+    "nuco_v",
+    "ilda_dac",
+    "open_smartwatch"
+  ],
+  "eval": [
+    "anavi_light",
+    "anavi_light_ctrl"
+  ],
+  "encoder": "gcn",
+  "cand_mode": "heuristic",
+  "reward_mode": "shaped",
+  "no_aug": false,
+  "timesteps": 500000,
+  "seed": 2,
+  "n_envs": 8,
+  "eval_every": 25000,
+  "ckpt_every": 250000,
+  "init_model": null,
+  "lr": null,
+  "weights": {
+    "wl": 1.0,
+    "loop": 0.0,
+    "cross": 0.25,
+    "therm": 0.0,
+    "io": 0.5,
+    "loop_sw": 0.5,
+    "decap": 1.0,
+    "density": 0.25
+  },
+  "device": "cuda",
+  "dummy_vec": false,
+  "demos": null,
+  "bc_epochs": 200,
+  "bc_coef": 0.5,
+  "bc_until": 0.5,
+  "board_aug": [
+    0.9,
+    1.25
+  ],
+  "ppo": {
+    "n_steps": 256,
+    "batch_size": 256,
+    "n_epochs": 4,
+    "gamma": 1.0,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "target_kl": 0.05
+  },
+  "lr_schedule": "linear 0.0003->3e-05",
+  "max_nodes": 136,
+  "params": 402434
+}

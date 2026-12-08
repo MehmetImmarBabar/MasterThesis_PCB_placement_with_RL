@@ -1,0 +1,2522 @@
+{
+ "name": "boat_relay30a",
+ "topology": "relay",
+ "description": "16 x 30 A relay add-on (load paths terminal-relay-terminal)",
+ "source_sch": "",
+ "source_pcb": "..\\open_boards\\test\\boat_relay30a\\NonLatchingNO30A_prep.kicad_pcb",
+ "expert": false,
+ "component_data": {
+  "board": {
+   "width_mm": 153.05,
+   "height_mm": 114.05,
+   "origin_x_mm": 49.975,
+   "origin_y_mm": 22.975
+  },
+  "components": {
+   "H101": {
+    "ref": "H101",
+    "value": "MountingHole",
+    "footprint": "MountingHole_3mm",
+    "footprint_full": "MountingHole:MountingHole_3mm",
+    "footprint_lib": "MountingHole",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -3.275,
+     "x_max": 3.275,
+     "y_min": -3.275,
+     "y_max": 3.275,
+     "width": 6.55,
+     "height": 6.55,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {},
+    "net_pin_roles": {},
+    "largest_pad": {
+     "number": "",
+     "net": "",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "",
+      "net": "",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "H103": {
+    "ref": "H103",
+    "value": "MountingHole",
+    "footprint": "MountingHole_3mm",
+    "footprint_full": "MountingHole:MountingHole_3mm",
+    "footprint_lib": "MountingHole",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -3.275,
+     "x_max": 3.275,
+     "y_min": -3.275,
+     "y_max": 3.275,
+     "width": 6.55,
+     "height": 6.55,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {},
+    "net_pin_roles": {},
+    "largest_pad": {
+     "number": "",
+     "net": "",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "",
+      "net": "",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "H104": {
+    "ref": "H104",
+    "value": "MountingHole",
+    "footprint": "MountingHole_3mm",
+    "footprint_full": "MountingHole:MountingHole_3mm",
+    "footprint_lib": "MountingHole",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -3.275,
+     "x_max": 3.275,
+     "y_min": -3.275,
+     "y_max": 3.275,
+     "width": 6.55,
+     "height": 6.55,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {},
+    "net_pin_roles": {},
+    "largest_pad": {
+     "number": "",
+     "net": "",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "",
+      "net": "",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "H102": {
+    "ref": "H102",
+    "value": "MountingHole",
+    "footprint": "MountingHole_3mm",
+    "footprint_full": "MountingHole:MountingHole_3mm",
+    "footprint_lib": "MountingHole",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -3.275,
+     "x_max": 3.275,
+     "y_min": -3.275,
+     "y_max": 3.275,
+     "width": 6.55,
+     "height": 6.55,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {},
+    "net_pin_roles": {},
+    "largest_pad": {
+     "number": "",
+     "net": "",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "",
+      "net": "",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "J102": {
+    "ref": "J102",
+    "value": "TBP01R2W-508-16BE",
+    "footprint": "CUI_TBP01R2W-508-16BE",
+    "footprint_full": "BoatControl:CUI_TBP01R2W-508-16BE",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -7.895,
+     "x_max": 84.095,
+     "y_min": -4.875,
+     "y_max": 4.175,
+     "width": 91.99,
+     "height": 9.05,
+     "x_offset": 38.1,
+     "y_offset": -0.35,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J102-Pad1)": "1",
+     "Net-(J102-Pad2)": "2",
+     "Net-(J102-Pad3)": "3",
+     "Net-(J102-Pad4)": "4",
+     "Net-(J102-Pad5)": "5",
+     "Net-(J102-Pad6)": "6",
+     "Net-(J102-Pad7)": "7",
+     "Net-(J102-Pad8)": "8",
+     "Net-(J102-Pad9)": "9",
+     "Net-(J102-Pad10)": "10",
+     "Net-(J102-Pad11)": "11",
+     "Net-(J102-Pad12)": "12",
+     "Net-(J102-Pad13)": "13",
+     "Net-(J102-Pad14)": "14",
+     "Net-(J102-Pad15)": "15",
+     "Net-(J102-Pad16)": "16"
+    },
+    "net_pin_roles": {
+     "Net-(J102-Pad1)": "",
+     "Net-(J102-Pad2)": "",
+     "Net-(J102-Pad3)": "",
+     "Net-(J102-Pad4)": "",
+     "Net-(J102-Pad5)": "",
+     "Net-(J102-Pad6)": "",
+     "Net-(J102-Pad7)": "",
+     "Net-(J102-Pad8)": "",
+     "Net-(J102-Pad9)": "",
+     "Net-(J102-Pad10)": "",
+     "Net-(J102-Pad11)": "",
+     "Net-(J102-Pad12)": "",
+     "Net-(J102-Pad13)": "",
+     "Net-(J102-Pad14)": "",
+     "Net-(J102-Pad15)": "",
+     "Net-(J102-Pad16)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J102-Pad1)",
+     "area_mm2": 6.5025,
+     "width_mm": 2.55,
+     "height_mm": 2.55,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J102-Pad1)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J102-Pad2)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 5.08,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "Net-(J102-Pad3)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 10.16,
+      "y_offset": 0.0
+     },
+     {
+      "number": "4",
+      "net": "Net-(J102-Pad4)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 15.24,
+      "y_offset": 0.0
+     },
+     {
+      "number": "5",
+      "net": "Net-(J102-Pad5)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 20.32,
+      "y_offset": 0.0
+     },
+     {
+      "number": "6",
+      "net": "Net-(J102-Pad6)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 25.4,
+      "y_offset": 0.0
+     },
+     {
+      "number": "7",
+      "net": "Net-(J102-Pad7)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 30.48,
+      "y_offset": 0.0
+     },
+     {
+      "number": "8",
+      "net": "Net-(J102-Pad8)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 35.56,
+      "y_offset": 0.0
+     },
+     {
+      "number": "9",
+      "net": "Net-(J102-Pad9)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 40.64,
+      "y_offset": 0.0
+     },
+     {
+      "number": "10",
+      "net": "Net-(J102-Pad10)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 45.72,
+      "y_offset": 0.0
+     },
+     {
+      "number": "11",
+      "net": "Net-(J102-Pad11)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 50.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "12",
+      "net": "Net-(J102-Pad12)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 55.88,
+      "y_offset": 0.0
+     },
+     {
+      "number": "13",
+      "net": "Net-(J102-Pad13)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 60.96,
+      "y_offset": 0.0
+     },
+     {
+      "number": "14",
+      "net": "Net-(J102-Pad14)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 66.04,
+      "y_offset": 0.0
+     },
+     {
+      "number": "15",
+      "net": "Net-(J102-Pad15)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 71.12,
+      "y_offset": 0.0
+     },
+     {
+      "number": "16",
+      "net": "Net-(J102-Pad16)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 76.2,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "J103": {
+    "ref": "J103",
+    "value": "TBP01R2W-508-16BE",
+    "footprint": "CUI_TBP01R2W-508-16BE",
+    "footprint_full": "BoatControl:CUI_TBP01R2W-508-16BE",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -7.895,
+     "x_max": 84.095,
+     "y_min": -4.875,
+     "y_max": 4.175,
+     "width": 91.99,
+     "height": 9.05,
+     "x_offset": 38.1,
+     "y_offset": -0.35,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J103-Pad1)": "1",
+     "Net-(J103-Pad2)": "2",
+     "Net-(J103-Pad3)": "3",
+     "Net-(J103-Pad4)": "4",
+     "Net-(J103-Pad5)": "5",
+     "Net-(J103-Pad6)": "6",
+     "Net-(J103-Pad7)": "7",
+     "Net-(J103-Pad8)": "8",
+     "Net-(J103-Pad9)": "9",
+     "Net-(J103-Pad10)": "10",
+     "Net-(J103-Pad11)": "11",
+     "Net-(J103-Pad12)": "12",
+     "Net-(J103-Pad13)": "13",
+     "Net-(J103-Pad14)": "14",
+     "Net-(J103-Pad15)": "15",
+     "Net-(J103-Pad16)": "16"
+    },
+    "net_pin_roles": {
+     "Net-(J103-Pad1)": "",
+     "Net-(J103-Pad2)": "",
+     "Net-(J103-Pad3)": "",
+     "Net-(J103-Pad4)": "",
+     "Net-(J103-Pad5)": "",
+     "Net-(J103-Pad6)": "",
+     "Net-(J103-Pad7)": "",
+     "Net-(J103-Pad8)": "",
+     "Net-(J103-Pad9)": "",
+     "Net-(J103-Pad10)": "",
+     "Net-(J103-Pad11)": "",
+     "Net-(J103-Pad12)": "",
+     "Net-(J103-Pad13)": "",
+     "Net-(J103-Pad14)": "",
+     "Net-(J103-Pad15)": "",
+     "Net-(J103-Pad16)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J103-Pad1)",
+     "area_mm2": 6.5025,
+     "width_mm": 2.55,
+     "height_mm": 2.55,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J103-Pad1)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J103-Pad2)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 5.08,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "Net-(J103-Pad3)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 10.16,
+      "y_offset": 0.0
+     },
+     {
+      "number": "4",
+      "net": "Net-(J103-Pad4)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 15.24,
+      "y_offset": 0.0
+     },
+     {
+      "number": "5",
+      "net": "Net-(J103-Pad5)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 20.32,
+      "y_offset": 0.0
+     },
+     {
+      "number": "6",
+      "net": "Net-(J103-Pad6)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 25.4,
+      "y_offset": 0.0
+     },
+     {
+      "number": "7",
+      "net": "Net-(J103-Pad7)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 30.48,
+      "y_offset": 0.0
+     },
+     {
+      "number": "8",
+      "net": "Net-(J103-Pad8)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 35.56,
+      "y_offset": 0.0
+     },
+     {
+      "number": "9",
+      "net": "Net-(J103-Pad9)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 40.64,
+      "y_offset": 0.0
+     },
+     {
+      "number": "10",
+      "net": "Net-(J103-Pad10)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 45.72,
+      "y_offset": 0.0
+     },
+     {
+      "number": "11",
+      "net": "Net-(J103-Pad11)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 50.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "12",
+      "net": "Net-(J103-Pad12)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 55.88,
+      "y_offset": 0.0
+     },
+     {
+      "number": "13",
+      "net": "Net-(J103-Pad13)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 60.96,
+      "y_offset": 0.0
+     },
+     {
+      "number": "14",
+      "net": "Net-(J103-Pad14)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 66.04,
+      "y_offset": 0.0
+     },
+     {
+      "number": "15",
+      "net": "Net-(J103-Pad15)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 71.12,
+      "y_offset": 0.0
+     },
+     {
+      "number": "16",
+      "net": "Net-(J103-Pad16)",
+      "area_mm2": 6.5025,
+      "width_mm": 2.55,
+      "height_mm": 2.55,
+      "x_offset": 76.2,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "K101": {
+    "ref": "K101",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J102-Pad1)": "1",
+     "Net-(J103-Pad1)": "2",
+     "GND": "3",
+     "/K1_COIL_ON": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J102-Pad1)": "",
+     "Net-(J103-Pad1)": "",
+     "GND": "",
+     "/K1_COIL_ON": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J102-Pad1)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": -0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J102-Pad1)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": -0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J103-Pad1)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": -0.0
+     },
+     {
+      "number": "3",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "/K1_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K102": {
+    "ref": "K102",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J103-Pad16)": "1",
+     "Net-(J102-Pad16)": "2",
+     "/K16_COIL_ON": "3",
+     "GND": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J103-Pad16)": "",
+     "Net-(J102-Pad16)": "",
+     "/K16_COIL_ON": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J103-Pad16)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J103-Pad16)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J102-Pad16)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "/K16_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K103": {
+    "ref": "K103",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J102-Pad2)": "1",
+     "Net-(J103-Pad2)": "2",
+     "GND": "3",
+     "/K2_COIL_ON": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J102-Pad2)": "",
+     "Net-(J103-Pad2)": "",
+     "GND": "",
+     "/K2_COIL_ON": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J102-Pad2)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": -0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J102-Pad2)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": -0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J103-Pad2)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": -0.0
+     },
+     {
+      "number": "3",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "/K2_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K106": {
+    "ref": "K106",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J102-Pad14)": "1",
+     "Net-(J103-Pad14)": "2",
+     "GND": "3",
+     "/K14_COIL_ON": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J102-Pad14)": "",
+     "Net-(J103-Pad14)": "",
+     "GND": "",
+     "/K14_COIL_ON": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J102-Pad14)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": -0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J102-Pad14)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": -0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J103-Pad14)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": -0.0
+     },
+     {
+      "number": "3",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "/K14_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K108": {
+    "ref": "K108",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J102-Pad13)": "1",
+     "Net-(J103-Pad13)": "2",
+     "GND": "3",
+     "/K13_COIL_ON": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J102-Pad13)": "",
+     "Net-(J103-Pad13)": "",
+     "GND": "",
+     "/K13_COIL_ON": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J102-Pad13)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": -0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J102-Pad13)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": -0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J103-Pad13)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": -0.0
+     },
+     {
+      "number": "3",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "/K13_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K109": {
+    "ref": "K109",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J102-Pad5)": "1",
+     "Net-(J103-Pad5)": "2",
+     "GND": "3",
+     "/K5_COIL_ON": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J102-Pad5)": "",
+     "Net-(J103-Pad5)": "",
+     "GND": "",
+     "/K5_COIL_ON": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J102-Pad5)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": -0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J102-Pad5)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": -0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J103-Pad5)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": -0.0
+     },
+     {
+      "number": "3",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "/K5_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K111": {
+    "ref": "K111",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J102-Pad6)": "1",
+     "Net-(J103-Pad6)": "2",
+     "GND": "3",
+     "/K6_COIL_ON": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J102-Pad6)": "",
+     "Net-(J103-Pad6)": "",
+     "GND": "",
+     "/K6_COIL_ON": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J102-Pad6)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": -0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J102-Pad6)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": -0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J103-Pad6)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": -0.0
+     },
+     {
+      "number": "3",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "/K6_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K112": {
+    "ref": "K112",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J102-Pad11)": "1",
+     "Net-(J103-Pad11)": "2",
+     "GND": "3",
+     "/K11_COIL_ON": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J102-Pad11)": "",
+     "Net-(J103-Pad11)": "",
+     "GND": "",
+     "/K11_COIL_ON": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J102-Pad11)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": -0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J102-Pad11)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": -0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J103-Pad11)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": -0.0
+     },
+     {
+      "number": "3",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "/K11_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K114": {
+    "ref": "K114",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J102-Pad10)": "1",
+     "Net-(J103-Pad10)": "2",
+     "GND": "3",
+     "/K10_COIL_ON": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J102-Pad10)": "",
+     "Net-(J103-Pad10)": "",
+     "GND": "",
+     "/K10_COIL_ON": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J102-Pad10)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": -0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J102-Pad10)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": -0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J103-Pad10)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": -0.0
+     },
+     {
+      "number": "3",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "/K10_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K105": {
+    "ref": "K105",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J103-Pad3)": "1",
+     "Net-(J102-Pad3)": "2",
+     "/K3_COIL_ON": "3",
+     "GND": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J103-Pad3)": "",
+     "Net-(J102-Pad3)": "",
+     "/K3_COIL_ON": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J103-Pad3)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J103-Pad3)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J102-Pad3)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "/K3_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K110": {
+    "ref": "K110",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J103-Pad12)": "1",
+     "Net-(J102-Pad12)": "2",
+     "/K12_COIL_ON": "3",
+     "GND": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J103-Pad12)": "",
+     "Net-(J102-Pad12)": "",
+     "/K12_COIL_ON": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J103-Pad12)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J103-Pad12)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J102-Pad12)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "/K12_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K116": {
+    "ref": "K116",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J102-Pad9)": "1",
+     "Net-(J103-Pad9)": "2",
+     "GND": "3",
+     "/K9_COIL_ON": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J102-Pad9)": "",
+     "Net-(J103-Pad9)": "",
+     "GND": "",
+     "/K9_COIL_ON": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J102-Pad9)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": -0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J102-Pad9)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": -0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J103-Pad9)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": -0.0
+     },
+     {
+      "number": "3",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "/K9_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K104": {
+    "ref": "K104",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J103-Pad15)": "1",
+     "Net-(J102-Pad15)": "2",
+     "/K15_COIL_ON": "3",
+     "GND": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J103-Pad15)": "",
+     "Net-(J102-Pad15)": "",
+     "/K15_COIL_ON": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J103-Pad15)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J103-Pad15)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J102-Pad15)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "/K15_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K107": {
+    "ref": "K107",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J103-Pad4)": "1",
+     "Net-(J102-Pad4)": "2",
+     "/K4_COIL_ON": "3",
+     "GND": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J103-Pad4)": "",
+     "Net-(J102-Pad4)": "",
+     "/K4_COIL_ON": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J103-Pad4)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J103-Pad4)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J102-Pad4)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "/K4_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K115": {
+    "ref": "K115",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J103-Pad8)": "1",
+     "Net-(J102-Pad8)": "2",
+     "/K8_COIL_ON": "3",
+     "GND": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J103-Pad8)": "",
+     "Net-(J102-Pad8)": "",
+     "/K8_COIL_ON": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J103-Pad8)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J103-Pad8)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J102-Pad8)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "/K8_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "K113": {
+    "ref": "K113",
+    "value": "ALFG2PF121",
+    "footprint": "ALFG2PF121",
+    "footprint_full": "BoatControl:ALFG2PF121",
+    "footprint_lib": "BoatControl",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.55,
+     "x_max": 30.15,
+     "y_min": -15.7,
+     "y_max": 2.9,
+     "width": 32.7,
+     "height": 18.6,
+     "x_offset": 13.8,
+     "y_offset": -6.4,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(J103-Pad7)": "1",
+     "Net-(J102-Pad7)": "2",
+     "/K7_COIL_ON": "3",
+     "GND": "4"
+    },
+    "net_pin_roles": {
+     "Net-(J103-Pad7)": "",
+     "Net-(J102-Pad7)": "",
+     "/K7_COIL_ON": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(J103-Pad7)",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(J103-Pad7)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(J102-Pad7)",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 27.6,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "/K7_COIL_ON",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 23.8,
+      "y_offset": -12.0
+     },
+     {
+      "number": "4",
+      "net": "GND",
+      "area_mm2": 7.29,
+      "width_mm": 2.7,
+      "height_mm": 2.7,
+      "x_offset": 1.8,
+      "y_offset": -12.0
+     }
+    ]
+   },
+   "J101": {
+    "ref": "J101",
+    "value": "Conn_02x20_Odd_Even Header",
+    "footprint": "PinSocket_2x20_P2.54mm_Vertical",
+    "footprint_full": "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical",
+    "footprint_lib": "Connector_PinSocket_2.54mm",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -4.365,
+     "x_max": 1.785,
+     "y_min": -1.825,
+     "y_max": 50.025,
+     "width": 6.15,
+     "height": 51.85,
+     "x_offset": -1.29,
+     "y_offset": 24.1,
+     "source": "courtyard"
+    },
+    "nets": {
+     "/K1_COIL_ON": "2",
+     "/K2_COIL_ON": "4",
+     "/K3_COIL_ON": "6",
+     "/K4_COIL_ON": "8",
+     "/K5_COIL_ON": "10",
+     "/K6_COIL_ON": "12",
+     "/K7_COIL_ON": "14",
+     "/K8_COIL_ON": "16",
+     "/K9_COIL_ON": "18",
+     "/K10_COIL_ON": "20",
+     "/K11_COIL_ON": "22",
+     "/K12_COIL_ON": "24",
+     "/K13_COIL_ON": "26",
+     "/K14_COIL_ON": "28",
+     "/K15_COIL_ON": "30",
+     "/K16_COIL_ON": "32",
+     "GND": "40"
+    },
+    "net_pin_roles": {
+     "/K1_COIL_ON": "",
+     "/K2_COIL_ON": "",
+     "/K3_COIL_ON": "",
+     "/K4_COIL_ON": "",
+     "/K5_COIL_ON": "",
+     "/K6_COIL_ON": "",
+     "/K7_COIL_ON": "",
+     "/K8_COIL_ON": "",
+     "/K9_COIL_ON": "",
+     "/K10_COIL_ON": "",
+     "/K11_COIL_ON": "",
+     "/K12_COIL_ON": "",
+     "/K13_COIL_ON": "",
+     "/K14_COIL_ON": "",
+     "/K15_COIL_ON": "",
+     "/K16_COIL_ON": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "/K1_COIL_ON",
+     "area_mm2": 2.89,
+     "width_mm": 1.7,
+     "height_mm": 1.7,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "/K1_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "/K1_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": -0.0
+     },
+     {
+      "number": "3",
+      "net": "/K2_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 2.54
+     },
+     {
+      "number": "4",
+      "net": "/K2_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 2.54
+     },
+     {
+      "number": "5",
+      "net": "/K3_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 5.08
+     },
+     {
+      "number": "6",
+      "net": "/K3_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 5.08
+     },
+     {
+      "number": "7",
+      "net": "/K4_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 7.62
+     },
+     {
+      "number": "8",
+      "net": "/K4_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 7.62
+     },
+     {
+      "number": "9",
+      "net": "/K5_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 10.16
+     },
+     {
+      "number": "10",
+      "net": "/K5_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 10.16
+     },
+     {
+      "number": "11",
+      "net": "/K6_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 12.7
+     },
+     {
+      "number": "12",
+      "net": "/K6_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 12.7
+     },
+     {
+      "number": "13",
+      "net": "/K7_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 15.24
+     },
+     {
+      "number": "14",
+      "net": "/K7_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 15.24
+     },
+     {
+      "number": "15",
+      "net": "/K8_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 17.78
+     },
+     {
+      "number": "16",
+      "net": "/K8_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 17.78
+     },
+     {
+      "number": "17",
+      "net": "/K9_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 20.32
+     },
+     {
+      "number": "18",
+      "net": "/K9_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 20.32
+     },
+     {
+      "number": "19",
+      "net": "/K10_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 22.86
+     },
+     {
+      "number": "20",
+      "net": "/K10_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 22.86
+     },
+     {
+      "number": "21",
+      "net": "/K11_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 25.4
+     },
+     {
+      "number": "22",
+      "net": "/K11_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 25.4
+     },
+     {
+      "number": "23",
+      "net": "/K12_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 27.94
+     },
+     {
+      "number": "24",
+      "net": "/K12_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 27.94
+     },
+     {
+      "number": "25",
+      "net": "/K13_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 30.48
+     },
+     {
+      "number": "26",
+      "net": "/K13_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 30.48
+     },
+     {
+      "number": "27",
+      "net": "/K14_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 33.02
+     },
+     {
+      "number": "28",
+      "net": "/K14_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 33.02
+     },
+     {
+      "number": "29",
+      "net": "/K15_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 35.56
+     },
+     {
+      "number": "30",
+      "net": "/K15_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 35.56
+     },
+     {
+      "number": "31",
+      "net": "/K16_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 38.1
+     },
+     {
+      "number": "32",
+      "net": "/K16_COIL_ON",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 38.1
+     },
+     {
+      "number": "33",
+      "net": "GND",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 40.64
+     },
+     {
+      "number": "34",
+      "net": "GND",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 40.64
+     },
+     {
+      "number": "35",
+      "net": "GND",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 43.18
+     },
+     {
+      "number": "36",
+      "net": "GND",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 43.18
+     },
+     {
+      "number": "37",
+      "net": "GND",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 45.72
+     },
+     {
+      "number": "38",
+      "net": "GND",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 45.72
+     },
+     {
+      "number": "39",
+      "net": "GND",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -0.0,
+      "y_offset": 48.26
+     },
+     {
+      "number": "40",
+      "net": "GND",
+      "area_mm2": 2.89,
+      "width_mm": 1.7,
+      "height_mm": 1.7,
+      "x_offset": -2.54,
+      "y_offset": 48.26
+     }
+    ]
+   }
+  }
+ },
+ "human_placement": {
+  "H101": {
+   "x": 4.025,
+   "y": 4.025,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "H103": {
+   "x": 149.025,
+   "y": 4.025,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "H104": {
+   "x": 149.025,
+   "y": 110.025,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "H102": {
+   "x": 4.025,
+   "y": 110.025,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "J102": {
+   "x": 147.025,
+   "y": 21.525,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "J103": {
+   "x": 5.525,
+   "y": 21.525,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "K101": {
+   "x": 41.025,
+   "y": 21.525,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "K102": {
+   "x": 13.425,
+   "y": 98.025,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "K103": {
+   "x": 74.025,
+   "y": 24.025,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "K106": {
+   "x": 107.025,
+   "y": 92.525,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "K108": {
+   "x": 140.125,
+   "y": 83.525,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "K109": {
+   "x": 41.025,
+   "y": 42.025,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "K111": {
+   "x": 74.025,
+   "y": 47.025,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "K112": {
+   "x": 74.025,
+   "y": 74.525,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "K114": {
+   "x": 107.025,
+   "y": 71.025,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "K105": {
+   "x": 79.525,
+   "y": 36.525,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "K110": {
+   "x": 13.425,
+   "y": 77.525,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "K116": {
+   "x": 140.125,
+   "y": 63.525,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "K104": {
+   "x": 46.425,
+   "y": 106.525,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "K107": {
+   "x": 112.525,
+   "y": 36.825,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "K115": {
+   "x": 112.525,
+   "y": 57.525,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "K113": {
+   "x": 79.525,
+   "y": 56.525,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "J101": {
+   "x": 103.285,
+   "y": 17.165,
+   "rotation": 270.0,
+   "side": "front"
+  }
+ },
+ "human_source": "..\\open_boards\\test\\boat_relay30a\\NonLatchingNO30A_prep.kicad_pcb",
+ "kicad_courtyards": {},
+ "role_overrides": {
+  "rules": {
+   "courtyard_clearance": 0.0,
+   "min_gap": 0.0,
+   "edge_clearance": 0.3,
+   "connectors_from_expert": true
+  },
+  "fixed": [
+   "H101",
+   "H102",
+   "H103",
+   "H104",
+   "J101"
+  ],
+  "not_connectors": [
+   "J101"
+  ],
+  "loops": {
+   "SW_K1": [
+    "J102",
+    "K101",
+    "J103"
+   ],
+   "SW_K2": [
+    "J102",
+    "K102",
+    "J103"
+   ],
+   "SW_K3": [
+    "J102",
+    "K103",
+    "J103"
+   ],
+   "SW_K4": [
+    "J102",
+    "K104",
+    "J103"
+   ],
+   "SW_K5": [
+    "J102",
+    "K105",
+    "J103"
+   ],
+   "SW_K6": [
+    "J102",
+    "K106",
+    "J103"
+   ],
+   "SW_K7": [
+    "J102",
+    "K107",
+    "J103"
+   ],
+   "SW_K8": [
+    "J102",
+    "K108",
+    "J103"
+   ],
+   "SW_K9": [
+    "J102",
+    "K109",
+    "J103"
+   ],
+   "SW_K10": [
+    "J102",
+    "K110",
+    "J103"
+   ],
+   "SW_K11": [
+    "J102",
+    "K111",
+    "J103"
+   ],
+   "SW_K12": [
+    "J102",
+    "K112",
+    "J103"
+   ],
+   "SW_K13": [
+    "J102",
+    "K113",
+    "J103"
+   ],
+   "SW_K14": [
+    "J102",
+    "K114",
+    "J103"
+   ],
+   "SW_K15": [
+    "J102",
+    "K115",
+    "J103"
+   ],
+   "SW_K16": [
+    "J102",
+    "K116",
+    "J103"
+   ]
+  }
+ },
+ "auto_loops": [],
+ "split": "test"
+}

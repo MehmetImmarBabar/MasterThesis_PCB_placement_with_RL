@@ -1,0 +1,2 @@
+{"source": "rules.py fit on 10 expert boards (log.md section 10); loop_sw kept at 1 (power loop)",
+ "calibrated_weights": {"wl": 1.0, "cross": 0.25, "loop": 0.0, "loop_sw": 1.0, "decap": 4.0, "density": 4.0, "therm": 0.0, "io": 0.5}}

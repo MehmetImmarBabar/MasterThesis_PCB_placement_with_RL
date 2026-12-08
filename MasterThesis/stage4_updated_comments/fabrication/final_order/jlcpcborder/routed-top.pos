@@ -1,0 +1,17 @@
+### Footprint positions - created on 2026-05-20T12:36:42+0200 ###
+### Printed by KiCad version 9.0.2
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref     Val                   Package                               PosX       PosY       Rot  Side
+C1        220u                  C_Elec_8x10.2                     123.7740  -101.6260  -90.0000  top
+C2        1u                    C_0805_2012Metric                 130.2750   -97.2750  -90.0000  top
+C3        220u                  C_Elec_8x10.2                     146.2750   -70.7740    0.0000  top
+D1        RS3A                  D_SMB                             138.2600   -95.9400    0.0000  top
+D2        SS34                  D_SMA                             122.8740   -77.2750  180.0000  top
+D3        LED                   LED_0805_2012Metric               123.2750   -70.2750    0.0000  top
+J1        Screw_Terminal_01x02  TerminalBlock_bornier-2_P5.08mm   136.2750   -70.3750  180.0000  top
+J2        Screw_Terminal_01x02  TerminalBlock_bornier-2_P5.08mm   136.2750  -103.7250    0.0000  top
+L1        33u                   L_12x12mm_H8mm                    144.2750   -83.2750   90.0000  top
+R1        1k                    R_0805_2012Metric                 134.2750   -76.6100  180.0000  top
+U1        LM2596S-5             TO-263-5_TabPin3                  126.2750   -86.2750  180.0000  top
+## End

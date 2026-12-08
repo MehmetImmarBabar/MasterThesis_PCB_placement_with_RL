@@ -1,0 +1,4199 @@
+EESchema Schematic File Version 4
+LIBS:flyback-conv-cache
+EELAYER 26 0
+EELAYER END
+$Descr A2 23386 16535
+encoding utf-8
+Sheet 1 1
+Title "AC/DC Flyback Converter"
+Date "2018-05-23"
+Rev "v0.6"
+Comp "Copyright (c) Fabrizio Tappero"
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Graphic:Logo_Open_Hardware_Small #LOGO1
+U 1 1 5B05757C
+P 22450 15100
+F 0 "#LOGO1" H 22450 15375 50  0001 C CNN
+F 1 "Logo_Open_Hardware_Small" H 22450 14875 50  0001 C CNN
+F 2 "" H 22450 15100 50  0001 C CNN
+F 3 "~" H 22450 15100 50  0001 C CNN
+F 4 "none" H 22450 15100 50  0001 C CNN "Description"
+F 5 "none" H 22450 15100 50  0001 C CNN "mpn"
+F 6 "none" H 22450 15100 50  0001 C CNN "Mouser"
+F 7 "none" H 22450 15100 50  0001 C CNN "Farnell"
+F 8 "none" H 22450 15100 50  0001 C CNN "Digikey"
+F 9 "none" H 22450 15100 50  0001 C CNN "Alternative"
+F 10 "-" H 22450 15100 50  0001 C CNN "Feed"
+F 11 "none" H 22450 15100 50  0001 C CNN "Logo - not a component"
+	1    22450 15100
+	1    0    0    -1  
+$EndComp
+Text Notes 21950 15400 0    47   ~ 9
+OPEN SOURCE HARDWARE
+$Comp
+L Device:Fuse F1
+U 1 1 5AE63A13
+P 8900 2350
+F 0 "F1" V 8800 2250 50  0000 C CNN
+F 1 "Fuse" V 8800 2500 50  0000 C CNN
+F 2 "Fuse:Fuse_Littlefuse_395Series" V 8830 2350 50  0001 C CNN
+F 3 "http://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_392_datasheet.pdf.pdf" H 8900 2350 50  0001 C CNN
+F 4 "39213150000" V 8900 2350 50  0001 C CNN "MPN"
+F 5 "576-3921315000" V 8900 2350 50  0001 C CNN "Mouser"
+F 6 "Fuses with Leads (Through Hole) 250V IEC TL LL 3.15A TE5" V 8900 2350 50  0001 C CNN "Description"
+F 7 "Littelfuse" V 8900 2350 50  0001 C CNN "Manufacturer"
+F 8 "RST 3.15-BULK" H 4850 1100 50  0001 C CNN "Alternative"
+F 9 "F5504TB-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 10 "1757614" H 4850 1100 50  0001 C CNN "Farnell"
+F 11 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    8900 2350
+	0    1    1    0   
+$EndComp
+$Comp
+L custom-lib:EMI_FILTER FL1
+U 1 1 5AE6CC82
+P 9200 2350
+F 0 "FL1" H 9300 2450 50  0000 C CNN
+F 1 "20mH" H 9600 2450 50  0000 C CNN
+F 2 "Inductor_THT:L_CommonMode_Wuerth_WE-CMB-S" H 9450 2400 50  0001 C CNN
+F 3 "http://katalog.we-online.de/pbs/datasheet/744822120.pdf" H 9550 2500 50  0001 C CNN
+F 4 "Common Mode Chokes/Filters WE-CMB Choke Type S 20mH 0.5A 540mOhm" H 9200 2350 50  0001 C CNN "Description"
+F 5 "Wurth Electronics" H 9200 2350 50  0001 C CNN "Manufacturer"
+F 6 "744822120" H 9200 2350 50  0001 C CNN "MPN"
+F 7 "710-744822120" H 9200 2350 50  0001 C CNN "Mouser"
+F 8 "1636287" H 4850 1100 50  0001 C CNN "Farnell"
+F 9 "732-1443-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 10 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 11 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    9200 2350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9050 2350 9200 2350
+$Comp
+L Device:D_Bridge_+AA- D8
+U 1 1 5AE6D2E0
+P 10500 2350
+F 0 "D8" V 10650 2600 50  0000 R CNN
+F 1 "KBP06G" V 10650 2200 50  0000 R CNN
+F 2 "custom-lib:VISHAY_2KBP" H 10500 2350 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/93562/vs-2kbpseries.pdf" H 10500 2350 50  0001 C CNN
+F 4 "Bridge Rectifier Single Phase Standard 600V Through Hole KBPL" V 10500 2350 50  0001 C CNN "Description"
+F 5 "Vishay Semiconductors" V 10500 2350 50  0001 C CNN "Manufacturer"
+F 6 "VS-2KBP06" V 10500 2350 50  0001 C CNN "MPN"
+F 7 "844-2KBP06" V 10500 2350 50  0001 C CNN "Mouser"
+F 8 "9098739" H 4850 1100 50  0001 C CNN "Farnell"
+F 9 "VS-2KBP06GI-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 10 "2KBP06-BP" H 4850 1100 50  0001 C CNN "Alternative"
+F 11 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    10500 2350
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	9600 2550 9750 2550
+Wire Wire Line
+	9750 2550 9750 2700
+Wire Wire Line
+	9750 2700 10850 2700
+Wire Wire Line
+	10850 2700 10850 2350
+Wire Wire Line
+	10850 2350 10800 2350
+$Comp
+L power:Earth #PWR08
+U 1 1 5AE6D5B0
+P 10500 2800
+F 0 "#PWR08" H 10500 2550 50  0001 C CNN
+F 1 "Earth" H 10500 2650 50  0001 C CNN
+F 2 "" H 10500 2800 50  0001 C CNN
+F 3 "~" H 10500 2800 50  0001 C CNN
+	1    10500 2800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10500 2650 10500 2750
+Wire Wire Line
+	10500 2050 10500 2000
+$Comp
+L Device:CP C30
+U 1 1 5AE6E2F6
+P 11200 2350
+F 0 "C30" H 11250 2450 50  0000 L CNN
+F 1 "82uF" H 11250 2250 50  0000 L CNN
+F 2 "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm" H 11238 2200 50  0001 C CNN
+F 3 "http://nichicon-us.com/english/products/pdfs/e-ucy.pdf" H 11200 2350 50  0001 C CNN
+F 4 "CAP 82µF ±20% 400V Aluminum Electrolytic Capacitors Leaded" H 11200 2350 50  0001 C CNN "Description"
+F 5 "Nichicon" H 11200 2350 50  0001 C CNN "Manufacturer"
+F 6 "UCY2G820MHD3TN" H 11200 2350 50  0001 C CNN "MPN"
+F 7 "647-UCY2G820MHD3TN" H 11200 2350 50  0001 C CNN "Mouser"
+F 8 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 9 "493-4832-1-ND" H 11200 2350 50  0001 C CNN "Digikey"
+F 10 "400BXW82MEFR18X25" H 11200 2350 50  0001 C CNN "Alternative"
+F 11 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    11200 2350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10500 2000 11200 2000
+Wire Wire Line
+	11200 2000 11200 2200
+Wire Wire Line
+	10500 2750 11200 2750
+Wire Wire Line
+	11200 2750 11200 2500
+Wire Wire Line
+	10500 2750 10500 2800
+Connection ~ 10500 2750
+$Comp
+L Device:C C32
+U 1 1 5AE7210D
+P 11550 2350
+F 0 "C32" H 11600 2450 50  0000 L CNN
+F 1 "0.47uF" H 11600 2250 50  0000 L CNN
+F 2 "Capacitor_SMD:C_1812_4532Metric" H 11588 2200 50  0001 C CNN
+F 3 "http://www.knowlescapacitors.com/getattachment/054e0720-4af7-4b6e-a5c2-b94c2786cfac/StackiCap.aspx" H 11550 2350 50  0001 C CNN
+F 4 "Knowles Syfer" H 11550 2350 50  0001 C CNN "Manufacturer"
+F 5 "1812Y5000474KXTWS2" H 11550 2350 50  0001 C CNN "MPN"
+F 6 "843-1812Y5000474KXS2" H 11550 2350 50  0001 C CNN "Mouser"
+F 7 "CAP 0.47µF ±10% 500V Ceramic Capacitor X7R 1812" H 11550 2350 50  0001 C CNN "Description"
+F 8 "1608-1155-2-ND" H 11550 2350 50  0001 C CNN "Digikey"
+F 9 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 10 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 11 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    11550 2350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	11200 2000 11550 2000
+Connection ~ 11200 2000
+Wire Wire Line
+	11200 2750 11550 2750
+Connection ~ 11200 2750
+Wire Wire Line
+	11550 2000 11550 2200
+Wire Wire Line
+	11550 2500 11550 2750
+$Comp
+L Device:C C33
+U 1 1 5AE72F86
+P 12050 2250
+F 0 "C33" H 11900 2350 50  0000 L CNN
+F 1 "0.22uF/500V" V 12100 1700 50  0000 L CNN
+F 2 "Capacitor_SMD:C_1812_4532Metric" H 12088 2100 50  0001 C CNN
+F 3 "http://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM43DR72H224KW10-01.pdf" H 12050 2250 50  0001 C CNN
+F 4 "GRM43DR72H224KW10L" H 12050 2250 50  0001 C CNN "MPN"
+F 5 "Murata" H 12050 2250 50  0001 C CNN "Manufacturer"
+F 6 "CAP 0.22µF ±10% 500V Ceramic Capacitor X7R 1812" H 12050 2250 50  0001 C CNN "Description"
+F 7 "81-GRM43DR72H224KW0L" H 12050 2250 50  0001 C CNN "Mouser"
+F 8 "490-16628-2-ND" H 12050 2250 50  0001 C CNN "Digikey"
+F 9 "GRM43DR72H224KW10K" H 12050 2250 50  0001 C CNN "Alternative"
+F 10 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 11 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    12050 2250
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C35
+U 1 1 5AE7311E
+P 12250 2250
+F 0 "C35" H 12100 2350 50  0000 L CNN
+F 1 "0.22uF/500V" V 12300 1700 50  0000 L CNN
+F 2 "Capacitor_SMD:C_1812_4532Metric" H 12288 2100 50  0001 C CNN
+F 3 "http://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM43DR72H224KW10-01.pdf" H 12250 2250 50  0001 C CNN
+F 4 "GRM43DR72H224KW10L" H 12250 2250 50  0001 C CNN "MPN"
+F 5 "Murata" H 12250 2250 50  0001 C CNN "Manufacturer"
+F 6 "CAP 0.22µF ±10% 500V Ceramic Capacitor X7R 1812" H 12250 2250 50  0001 C CNN "Description"
+F 7 "81-GRM43DR72H224KW0L" H 12250 2250 50  0001 C CNN "Mouser"
+F 8 "490-16628-2-ND" H 12250 2250 50  0001 C CNN "Digikey"
+F 9 "GRM43DR72H224KW10K" H 12250 2250 50  0001 C CNN "Alternative"
+F 10 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 11 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    12250 2250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	11550 2000 12050 2000
+Wire Wire Line
+	12050 2000 12050 2100
+Connection ~ 11550 2000
+Connection ~ 12050 2000
+$Comp
+L Device:R R31
+U 1 1 5AE73902
+P 12450 2250
+F 0 "R31" H 12520 2296 50  0000 L CNN
+F 1 "1M" H 12520 2205 50  0000 L CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 12380 2250 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20008/dcrcw.pdf" H 12450 2250 50  0001 C CNN
+F 4 "RES 1 MOhms ±1% 0.125W Chip Resistor 0805 " H 4850 1100 50  0001 C CNN "Description"
+F 5 "CRCW08051M00FKTB-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 6 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 7 "CRCW08051M00FKTB" H 4850 1100 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 9 "71-CRCW08051004FT" H 4850 1100 50  0001 C CNN "Mouser"
+F 10 "ERJ-P6WF1004V" H 4850 1100 50  0001 C CNN "Alternative"
+F 11 "1853267" H 4850 1100 50  0001 C CNN "Farnell"
+	1    12450 2250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	12050 2900 12050 2400
+$Comp
+L Device:R R32
+U 1 1 5AE749F4
+P 12450 2650
+F 0 "R32" H 12520 2696 50  0000 L CNN
+F 1 "1M" H 12520 2605 50  0000 L CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 12380 2650 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20008/dcrcw.pdf" H 12450 2650 50  0001 C CNN
+F 4 "RES 1 MOhms ±1% 0.125W Chip Resistor 0805 " H 4850 1100 50  0001 C CNN "Description"
+F 5 "CRCW08051M00FKTB-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 6 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 7 "CRCW08051M00FKTB" H 4850 1100 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 9 "71-CRCW08051004FT" H 4850 1100 50  0001 C CNN "Mouser"
+F 10 "ERJ-P6WF1004V" H 4850 1100 50  0001 C CNN "Alternative"
+F 11 "1853267" H 4850 1100 50  0001 C CNN "Farnell"
+	1    12450 2650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8500 2350 8750 2350
+Wire Wire Line
+	8500 2550 9200 2550
+Text Label 8500 2350 0    50   ~ 0
+L
+Text Label 8500 2550 0    50   ~ 0
+N
+$Comp
+L Device:R R3
+U 1 1 5AE75710
+P 6150 3300
+F 0 "R3" V 6050 3200 50  0000 C CNN
+F 1 "10R" V 6050 3450 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 6080 3300 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/28773/crcwce3.pdf" H 6150 3300 50  0001 C CNN
+F 4 "ERJ-3EKF10R0V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 10 Ohms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-3952-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469751" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060310R0FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW060310R0FKEAC" H 4850 1100 50  0001 C CNN "Mouser"
+	1    6150 3300
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R5
+U 1 1 5AE757B1
+P 6400 3550
+F 0 "R5" H 6450 3600 50  0000 L CNN
+F 1 "10k" H 6450 3500 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 6330 3550 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 6400 3550 50  0001 C CNN
+F 4 "ERJ-3EKF1002V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 10 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-10.0KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469748" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060310K0FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-10K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    6400 3550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6300 3300 6400 3300
+Wire Wire Line
+	6400 3300 6400 3400
+Wire Wire Line
+	6000 3300 5800 3300
+$Comp
+L Device:Q_PMOS_GSD Q3
+U 1 1 5AE76797
+P 6800 3400
+F 0 "Q3" V 7000 3250 50  0000 C CNN
+F 1 "DMP510DL" V 7000 3700 50  0000 C CNN
+F 2 "Package_TO_SOT_SMD:SOT-23" H 7000 3500 50  0001 C CNN
+F 3 "https://www.diodes.com/assets/Datasheets/DMP510DL.pdf" H 6800 3400 50  0001 C CNN
+F 4 "NDS0605" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "P-Channel 50V 180mA (Ta) 310mW (Ta) Surface Mount SOT-23" H 4850 1100 50  0001 C CNN "Description"
+F 6 "DMP510DL-7DITR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "DMP510DL-7" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Diodes Incorporated" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "621-DMP510DL-7" H 4850 1100 50  0001 C CNN "Mouser"
+	1    6800 3400
+	0    1    -1   0   
+$EndComp
+Wire Wire Line
+	6400 3300 6600 3300
+Connection ~ 6400 3300
+Wire Wire Line
+	6400 3700 6400 3800
+Wire Wire Line
+	6400 3800 6800 3800
+Wire Wire Line
+	6800 3800 6800 3600
+Wire Wire Line
+	7000 3300 7100 3300
+$Comp
+L Device:C C11
+U 1 1 5AE77ED5
+P 7300 3650
+F 0 "C11" H 7350 3750 50  0000 L CNN
+F 1 "0.022uF" H 7350 3550 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 7338 3500 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 7300 3650 50  0001 C CNN
+F 4 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 0.022µF ±10% 100V Ceramic Capacitor X7R 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-3284-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1865548" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM188R72A223KAC4D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "81-GRM188R72A223KA4D" H 4850 1100 50  0001 C CNN "Mouser"
+F 11 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+	1    7300 3650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7100 3300 7300 3300
+Wire Wire Line
+	7300 3300 7300 3500
+Connection ~ 7100 3300
+$Comp
+L Device:R R12
+U 1 1 5AE78930
+P 7550 3300
+F 0 "R12" V 7450 3250 50  0000 C CNN
+F 1 "2R" V 7450 3400 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 7480 3300 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20008/dcrcw.pdf" H 7550 3300 50  0001 C CNN
+F 4 "ERJ-3GEYJ2R0V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 2 Ohms ±5% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "CRCW06032R00JNTA-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1889800" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW06032R00JNTA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603J-2" H 4850 1100 50  0001 C CNN "Mouser"
+	1    7550 3300
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	7300 3300 7400 3300
+Connection ~ 7300 3300
+$Comp
+L Device:D D3
+U 1 1 5AE7945F
+P 7950 3300
+F 0 "D3" H 8050 3200 50  0000 C CNN
+F 1 "RFU02VSM6S" H 7700 3200 50  0000 C CNN
+F 2 "custom-lib:TUMD2SM" H 7950 3300 50  0001 C CNN
+F 3 "http://rohmfs.rohm.com/en/products/databook/datasheet/discrete/diode/fast_recovery/rfu02vsm6s.pdf" H 7950 3300 50  0001 C CNN
+F 4 "Diode Standard 600V 200mA ???" H 4850 1100 50  0001 C CNN "Description"
+F 5 "Rohm Semiconductor" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 6 "RFU02VSM6STR" H 4850 1100 50  0001 C CNN "MPN"
+F 7 "755-RFU02VSM6STR" H 4850 1100 50  0001 C CNN "Mouser"
+F 8 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 9 "RFU02VSM6STRTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 10 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 11 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    7950 3300
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	7700 3300 7800 3300
+$Comp
+L custom-lib:ISO7710 U2
+U 1 1 5AE7B328
+P 8250 3650
+F 0 "U2" H 8300 3700 50  0000 C CNN
+F 1 "ISO7710" H 8400 2900 50  0000 C CNN
+F 2 "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" H 8250 3650 50  0001 C CNN
+F 3 "http://www.ti.com/lit/ds/symlink/iso7710.pdf" H 8250 3650 50  0001 C CNN
+F 4 "General Purpose Digital Isolator 3000Vrms 1 Channel 100Mbps 85kV/µs CMTI 8-SOIC " H 4850 1100 50  0001 C CNN "Description"
+F 5 "Texas Instruments" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 6 "ISO7710DR" H 4850 1100 50  0001 C CNN "MPN"
+F 7 "595-ISO7710DR" H 4850 1100 50  0001 C CNN "Mouser"
+F 8 "1226206" H 4850 1100 50  0001 C CNN "Farnell"
+F 9 "296-48557-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 10 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 11 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    8250 3650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8150 3750 8050 3750
+Wire Wire Line
+	8050 3750 8050 3850
+Wire Wire Line
+	8050 3850 8150 3850
+Connection ~ 8050 3750
+Text Label 8050 3550 3    50   ~ 0
+VCC1
+$Comp
+L Device:C C13
+U 1 1 5AE7CCDD
+P 7800 4050
+F 0 "C13" H 7850 4150 50  0000 L CNN
+F 1 "0.022uF" H 7850 3950 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 7838 3900 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 7800 4050 50  0001 C CNN
+F 4 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 0.022µF ±10% 100V Ceramic Capacitor X7R 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-3284-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1865548" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM188R72A223KAC4D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM188R72A223KA4D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    7800 4050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7800 3900 7800 3850
+Wire Wire Line
+	7800 3850 8050 3850
+Connection ~ 8050 3850
+Wire Wire Line
+	8150 4250 7800 4250
+Wire Wire Line
+	7800 4250 7800 4200
+Wire Wire Line
+	8150 4050 8050 4050
+Wire Wire Line
+	8050 4050 8050 4300
+Connection ~ 7800 4250
+Wire Wire Line
+	6300 4300 8050 4300
+$Comp
+L Device:R R4
+U 1 1 5AE848AA
+P 6150 4300
+F 0 "R4" V 6050 4200 50  0000 C CNN
+F 1 "10R" V 6050 4450 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 6080 4300 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/28773/crcwce3.pdf" H 6150 4300 50  0001 C CNN
+F 4 "ERJ-3EKF10R0V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 10 Ohms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-3952-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469751" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060310R0FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW060310R0FKEAC" H 4850 1100 50  0001 C CNN "Mouser"
+	1    6150 4300
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	6000 4300 5800 4300
+Text Label 5800 3300 0    50   ~ 0
+VDD
+Text Label 5800 4300 0    50   ~ 0
+PWMH
+Wire Wire Line
+	7300 3800 7300 4250
+Wire Wire Line
+	7300 4250 7800 4250
+Wire Wire Line
+	7100 3300 7100 4850
+$Comp
+L Device:Q_NMOS_GSD Q2
+U 1 1 5AE89845
+P 6700 4850
+F 0 "Q2" H 6900 5000 50  0000 L CNN
+F 1 "2N7002KW" H 6900 4700 50  0000 L CNN
+F 2 "Package_TO_SOT_SMD:SOT-323_SC-70" H 6900 4950 50  0001 C CNN
+F 3 "https://www.fairchildsemi.com/datasheets/2N/2N7002KW.pdf" H 6700 4850 50  0001 C CNN
+F 4 "BSS138W-7-F" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "N-Channel 60V 310mA (Ta) 350mW (Ta) Surface Mount SOT-323" H 4850 1100 50  0001 C CNN "Description"
+F 6 "2N7002KWTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2454145" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "2N7002KW" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "ON Semiconductor" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "512-2N7002KW" H 4850 1100 50  0001 C CNN "Mouser"
+	1    6700 4850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6800 3800 6800 4650
+Connection ~ 6800 3800
+$Comp
+L Device:R R6
+U 1 1 5AE8AD6B
+P 6500 5150
+F 0 "R6" V 6400 5000 50  0000 C CNN
+F 1 "100k" V 6400 5250 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 6430 5150 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/28773/crcwce3.pdf" H 6500 5150 50  0001 C CNN
+F 4 "ERJ-3EKF1003V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 100 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-3950-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2122619" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW0603100KFKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-100K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    6500 5150
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	6250 4850 6250 5150
+Wire Wire Line
+	6250 5150 6350 5150
+Wire Wire Line
+	6250 4850 6500 4850
+Wire Wire Line
+	6650 5150 6800 5150
+Wire Wire Line
+	6800 5150 6800 5050
+Wire Wire Line
+	6750 5950 6650 5950
+$Comp
+L Device:R R7
+U 1 1 5AE913FD
+P 6500 5950
+F 0 "R7" V 6400 5850 50  0000 C CNN
+F 1 "1.6k" V 6400 6050 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 6430 5950 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 6500 5950 50  0001 C CNN
+F 4 "ERJ-3EKF1601V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 1.6 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-1.60KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2138367" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW06031K60FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-1.6K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    6500 5950
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	6350 5950 5800 5950
+Text Label 5800 5950 0    50   ~ 0
+CS
+$Comp
+L Device:R R8
+U 1 1 5AE932E8
+P 6750 6200
+F 0 "R8" H 6820 6246 50  0000 L CNN
+F 1 "0.18R" H 6820 6155 50  0000 L CNN
+F 2 "Resistor_SMD:R_1206_3216Metric" V 6680 6200 50  0001 C CNN
+F 3 "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf" H 6750 6200 50  0001 C CNN
+F 4 "WW12PR180FTL" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 180 mOhms ±1% 0.5W Chip Resistor 1206 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "P17683TR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "ERJ-8BSFR18V" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Panasonic" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "667-ERJ-8BSFR18V" H 4850 1100 50  0001 C CNN "Mouser"
+	1    6750 6200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6750 6050 6750 5950
+Connection ~ 6750 5950
+Wire Wire Line
+	6750 6350 6750 6450
+$Comp
+L power:Earth #PWR02
+U 1 1 5AE9702E
+P 6750 6450
+F 0 "#PWR02" H 6750 6200 50  0001 C CNN
+F 1 "Earth" H 6750 6300 50  0001 C CNN
+F 2 "" H 6750 6450 50  0001 C CNN
+F 3 "~" H 6750 6450 50  0001 C CNN
+	1    6750 6450
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C18
+U 1 1 5AE9D026
+P 9300 3950
+F 0 "C18" H 9300 4050 50  0000 L CNN
+F 1 "0.022uF" V 9350 3600 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 9338 3800 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 9300 3950 50  0001 C CNN
+F 4 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 0.022µF ±10% 100V Ceramic Capacitor X7R 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-3284-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1865548" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM188R72A223KAC4D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM188R72A223KA4D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    9300 3950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8950 3750 9300 3750
+Wire Wire Line
+	9300 3750 9300 3800
+Wire Wire Line
+	9300 4100 9300 4250
+Connection ~ 9300 3750
+Text Label 9300 3550 3    50   ~ 0
+VCC2
+Wire Wire Line
+	8950 4250 9300 4250
+Wire Wire Line
+	8950 4150 8950 4250
+Wire Wire Line
+	8950 4050 9050 4050
+$Comp
+L Device:R R18
+U 1 1 5AEAA0F2
+P 9450 3500
+F 0 "R18" V 9350 3400 50  0000 C CNN
+F 1 "10R" V 9350 3650 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 9380 3500 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/28773/crcwce3.pdf" H 9450 3500 50  0001 C CNN
+F 4 "ERJ-3EKF10R0V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 10 Ohms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-3952-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469751" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060310R0FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW060310R0FKEAC" H 4850 1100 50  0001 C CNN "Mouser"
+	1    9450 3500
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C C21
+U 1 1 5AEAC69B
+P 10000 3950
+F 0 "C21" H 10000 4050 50  0000 L CNN
+F 1 "0.022uF" V 10050 3600 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 10038 3800 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 10000 3950 50  0001 C CNN
+F 4 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 0.022µF ±10% 100V Ceramic Capacitor X7R 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-3284-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1865548" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM188R72A223KAC4D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM188R72A223KA4D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10000 3950
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C19
+U 1 1 5AEB87AA
+P 9650 3950
+F 0 "C19" H 9650 4050 50  0000 L CNN
+F 1 "3.3pF" V 9700 3700 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 9688 3800 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 9650 3950 50  0001 C CNN
+F 4 "C0603C339C5GACTU" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 3.3pF ±0.25pF 50V Ceramic Capacitor C0G, NP0 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-10717-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2434647" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM1885C1H3R3CA01D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM1885C1H3R3CA1D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    9650 3950
+	1    0    0    -1  
+$EndComp
+$Comp
+L custom-lib:NV6115 U4
+U 1 1 5AEBE8B6
+P 11750 3200
+F 0 "U4" H 12577 2846 50  0000 L CNN
+F 1 "NV6115" H 12577 2755 50  0000 L CNN
+F 2 "" H 11750 3200 50  0001 C CNN
+F 3 "" H 11750 3200 50  0001 C CNN
+F 4 "GaN power ICs" H 4850 1100 50  0001 C CNN "Description"
+F 5 "Navitas Semiconductor" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 6 "none" H 4850 1100 50  0001 C CNN "Mouser"
+F 7 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Digikey"
+F 9 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 10 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    11750 3200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	12050 2000 12250 2000
+Wire Wire Line
+	12450 2500 12450 2400
+Wire Wire Line
+	12450 2100 12450 2000
+Wire Wire Line
+	12250 2000 12250 2100
+Connection ~ 12250 2000
+Wire Wire Line
+	12250 2000 12450 2000
+Wire Wire Line
+	12250 2400 12250 2900
+Wire Wire Line
+	12050 2900 12250 2900
+Connection ~ 12250 2900
+Wire Wire Line
+	12250 2900 12350 2900
+Wire Wire Line
+	12450 2800 12450 2900
+Wire Wire Line
+	12150 3100 12150 3000
+Wire Wire Line
+	12150 3000 12250 3000
+Wire Wire Line
+	12250 3000 12250 2900
+Wire Wire Line
+	12250 3100 12250 3000
+Connection ~ 12250 3000
+Wire Wire Line
+	12250 3000 12350 3000
+Wire Wire Line
+	12350 3000 12350 3100
+Wire Wire Line
+	12350 3000 12350 2900
+Connection ~ 12350 3000
+Connection ~ 12350 2900
+Wire Wire Line
+	12350 2900 12450 2900
+Wire Wire Line
+	12450 3100 12450 3000
+Wire Wire Line
+	12450 3000 12350 3000
+Wire Wire Line
+	12450 3000 12450 2900
+Connection ~ 12450 3000
+Connection ~ 12450 2900
+Text Label 11400 3300 0    50   ~ 0
+VCCH
+Wire Wire Line
+	8100 3300 10000 3300
+Wire Wire Line
+	9050 4050 9050 3500
+Wire Wire Line
+	9050 3500 9300 3500
+Wire Wire Line
+	9300 3550 9300 3750
+Wire Wire Line
+	8050 3550 8050 3750
+Wire Wire Line
+	9600 3500 9650 3500
+Wire Wire Line
+	9650 3800 9650 3500
+Connection ~ 9650 3500
+Wire Wire Line
+	9650 4100 9650 4400
+Wire Wire Line
+	10000 4100 10000 4400
+$Comp
+L Device:R R21
+U 1 1 5AF1C2D0
+P 10750 3700
+F 0 "R21" V 10650 3600 50  0000 C CNN
+F 1 "10R" V 10650 3850 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 10680 3700 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/28773/crcwce3.pdf" H 10750 3700 50  0001 C CNN
+F 4 "ERJ-3EKF10R0V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 10 Ohms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-3952-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469751" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060310R0FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW060310R0FKEAC" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10750 3700
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:D_Zener D6
+U 1 1 5AF1F614
+P 10350 3700
+F 0 "D6" H 10350 3600 50  0000 C CNN
+F 1 "CZRU52C2" H 10350 3800 50  0000 C CNN
+F 2 "Diode_SMD:D_SOD-523" H 10350 3700 50  0001 C CNN
+F 3 "http://www.comchiptech.com/cms/UserFiles/CZRU52C2%20THRU%20CZRU52C39-RevB.pdf" H 10350 3700 50  0001 C CNN
+F 4 "Zener Diode 2V 150mW ±5% SOD-523F" H 4850 1100 50  0001 C CNN "Description"
+F 5 "641-1019-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 6 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 7 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 8 "CZRU52C2" H 4850 1100 50  0001 C CNN "MPN"
+F 9 "Comchip Technology	" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 10 "750-CZRU52C2" H 4850 1100 50  0001 C CNN "Mouser"
+F 11 "TSZU52C2V0 RGG" H 4850 1100 50  0001 C CNN "Alternative"
+	1    10350 3700
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	10200 3700 10100 3700
+Text Label 10100 3700 0    50   ~ 0
+VCC2
+Wire Wire Line
+	10500 3700 10550 3700
+Wire Wire Line
+	10900 3700 11300 3700
+$Comp
+L Device:C C26
+U 1 1 5AF2C67B
+P 10550 3950
+F 0 "C26" H 10550 4050 50  0000 L CNN
+F 1 "0.01uF" H 10550 3850 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 10588 3800 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 10550 3950 50  0001 C CNN
+F 4 "GCM188R71H103KA37D" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 " CAP 0.01µF ±10% 50V Ceramic Capacitor X7R 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-1512-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2462748" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM188R71H103KA01D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM39X103K50D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10550 3950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10550 3800 10550 3700
+Connection ~ 10550 3700
+Wire Wire Line
+	10550 3700 10600 3700
+Wire Wire Line
+	10550 4100 10550 4400
+$Comp
+L Device:D_Zener D12
+U 1 1 5AF334FB
+P 11550 4150
+F 0 "D12" V 11450 4200 50  0000 L CNN
+F 1 "CZRU52C6V2" V 11650 4200 50  0000 L CNN
+F 2 "Diode_SMD:D_SOD-523" H 11550 4150 50  0001 C CNN
+F 3 "http://www.comchiptech.com/cms/UserFiles/CZRU52C2%20THRU%20CZRU52C39-RevB.pdf" H 11550 4150 50  0001 C CNN
+F 4 "TSZU52C6V2 RGG" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "Zener Diode 6.2V 150mW ±5% SOD-523F" H 4850 1100 50  0001 C CNN "Description"
+F 6 "641-1031-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CZRU52C6V2" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Comchip Technology	" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "750-CZRU52C6V2" H 4850 1100 50  0001 C CNN "Mouser"
+	1    11550 4150
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	11550 4000 11550 3900
+Wire Wire Line
+	11550 3900 11650 3900
+Wire Wire Line
+	11550 4300 11550 4400
+Wire Wire Line
+	11550 4400 11000 4400
+Connection ~ 10550 4400
+Wire Wire Line
+	10550 4400 10000 4400
+Connection ~ 10000 4400
+Wire Wire Line
+	10000 4400 9650 4400
+Connection ~ 9650 4400
+Wire Wire Line
+	9650 4400 9300 4400
+Wire Wire Line
+	9300 4400 9300 4250
+Connection ~ 9300 4250
+$Comp
+L Device:R R25
+U 1 1 5AF46A00
+P 11300 3900
+F 0 "R25" V 11200 3800 50  0000 C CNN
+F 1 "47.5k" V 11200 4050 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 11230 3900 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20008/dcrcw.pdf" H 11300 3900 50  0001 C CNN
+F 4 "ERJ-3EKF4752V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 47.5 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-47.5KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469813" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060347K5FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-47.5K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    11300 3900
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	11450 3900 11550 3900
+Connection ~ 11550 3900
+Wire Wire Line
+	11150 3900 11050 3900
+Wire Wire Line
+	11050 3900 11050 3300
+Connection ~ 11050 3300
+Wire Wire Line
+	11050 3300 11650 3300
+$Comp
+L custom-lib:NV6115 U5
+U 1 1 5AF4E8DC
+P 11750 4750
+F 0 "U5" H 12577 4396 50  0000 L CNN
+F 1 "NV6117" H 12577 4305 50  0000 L CNN
+F 2 "" H 11750 4750 50  0001 C CNN
+F 3 "" H 11750 4750 50  0001 C CNN
+F 4 "GaN power ICs" H 4850 1100 50  0001 C CNN "Description"
+F 5 "Navitas Semiconductor" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 6 "none" H 4850 1100 50  0001 C CNN "Mouser"
+F 7 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Digikey"
+F 9 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 10 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    11750 4750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	11550 4400 12150 4400
+Wire Wire Line
+	12450 4400 12450 4100
+Connection ~ 11550 4400
+Wire Wire Line
+	12150 4650 12150 4400
+Connection ~ 12150 4400
+Wire Wire Line
+	12150 4400 12250 4400
+Wire Wire Line
+	12250 4650 12250 4400
+Connection ~ 12250 4400
+Wire Wire Line
+	12250 4400 12350 4400
+Wire Wire Line
+	12350 4650 12350 4400
+Connection ~ 12350 4400
+Wire Wire Line
+	12350 4400 12450 4400
+Wire Wire Line
+	12450 4650 12450 4400
+Connection ~ 12450 4400
+Wire Wire Line
+	11650 4850 10000 4850
+Text Label 11400 4850 0    50   ~ 0
+VCCL
+$Comp
+L Device:D_Zener D13
+U 1 1 5AF6C941
+P 11550 5700
+F 0 "D13" V 11450 5750 50  0000 L CNN
+F 1 "CZRU52C6V2" V 11650 5750 50  0000 L CNN
+F 2 "Diode_SMD:D_SOD-523" H 11550 5700 50  0001 C CNN
+F 3 "http://www.comchiptech.com/cms/UserFiles/CZRU52C2%20THRU%20CZRU52C39-RevB.pdf" H 11550 5700 50  0001 C CNN
+F 4 "TSZU52C6V2 RGG" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "Zener Diode 6.2V 150mW ±5% SOD-523F" H 4850 1100 50  0001 C CNN "Description"
+F 6 "641-1031-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CZRU52C6V2" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Comchip Technology	" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "750-CZRU52C6V2" H 4850 1100 50  0001 C CNN "Mouser"
+	1    11550 5700
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	11550 5550 11550 5450
+Wire Wire Line
+	11550 5450 11650 5450
+Wire Wire Line
+	11550 5850 11550 5950
+Wire Wire Line
+	11550 5950 12450 5950
+Wire Wire Line
+	12450 5950 12450 5650
+$Comp
+L Device:R R22
+U 1 1 5AF7A56F
+P 10750 5250
+F 0 "R22" V 10650 5150 50  0000 C CNN
+F 1 "10R" V 10650 5400 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 10680 5250 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/28773/crcwce3.pdf" H 10750 5250 50  0001 C CNN
+F 4 "ERJ-3EKF10R0V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 10 Ohms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-3952-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469751" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060310R0FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW060310R0FKEAC" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10750 5250
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:D_Zener D7
+U 1 1 5AF7A576
+P 10350 5250
+F 0 "D7" H 10350 5150 50  0000 C CNN
+F 1 "CZRU52C2" H 10350 5350 50  0000 C CNN
+F 2 "Diode_SMD:D_SOD-523" H 10350 5250 50  0001 C CNN
+F 3 "http://www.comchiptech.com/cms/UserFiles/CZRU52C2%20THRU%20CZRU52C39-RevB.pdf" H 10350 5250 50  0001 C CNN
+F 4 "TSZU52C2V0 RGG" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "Zener Diode 2V 150mW ±5% SOD-523F" H 4850 1100 50  0001 C CNN "Description"
+F 6 "641-1019-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CZRU52C2" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Comchip Technology	" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "750-CZRU52C2" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10350 5250
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	10200 5250 10100 5250
+Wire Wire Line
+	10500 5250 10550 5250
+Wire Wire Line
+	10900 5250 11250 5250
+$Comp
+L Device:C C27
+U 1 1 5AF7A581
+P 10550 5500
+F 0 "C27" H 10600 5600 50  0000 L CNN
+F 1 "0.01uF" H 10600 5400 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 10588 5350 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 10550 5500 50  0001 C CNN
+F 4 "GCM188R71H103KA37D" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 " CAP 0.01µF ±10% 50V Ceramic Capacitor X7R 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-1512-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2462748" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM188R71H103KA01D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM39X103K50D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10550 5500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10550 5350 10550 5250
+Connection ~ 10550 5250
+Wire Wire Line
+	10550 5250 10600 5250
+Text Label 10100 5250 0    50   ~ 0
+VCC1
+Wire Wire Line
+	10550 5650 10550 5950
+Wire Wire Line
+	10550 5950 11550 5950
+Connection ~ 11550 5950
+Wire Wire Line
+	9650 3500 11650 3500
+Wire Wire Line
+	10000 3800 10000 3300
+Connection ~ 10000 3300
+Wire Wire Line
+	10000 3300 11050 3300
+$Comp
+L Device:C C22
+U 1 1 5AF8F47A
+P 10000 5500
+F 0 "C22" H 9900 5600 50  0000 L CNN
+F 1 "0.022uF" V 10050 5150 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 10038 5350 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 10000 5500 50  0001 C CNN
+F 4 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 0.022µF ±10% 100V Ceramic Capacitor X7R 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-3284-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1865548" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM188R72A223KAC4D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM188R72A223KA4D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10000 5500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10000 5650 10000 5950
+Wire Wire Line
+	10000 5350 10000 4850
+Connection ~ 10000 4850
+Wire Wire Line
+	10000 4850 7100 4850
+Wire Wire Line
+	10000 5950 10550 5950
+Connection ~ 10550 5950
+Wire Wire Line
+	7800 4250 7800 5950
+Wire Wire Line
+	7800 5950 10000 5950
+Connection ~ 10000 5950
+Wire Wire Line
+	6750 5950 7800 5950
+Connection ~ 7800 5950
+Wire Wire Line
+	11650 5050 8050 5050
+Wire Wire Line
+	8050 5050 8050 5300
+Wire Wire Line
+	5800 5300 8050 5300
+Text Label 5800 5300 0    50   ~ 0
+PWML
+Wire Wire Line
+	6250 5150 6250 5600
+Wire Wire Line
+	6250 5600 5800 5600
+Connection ~ 6250 5150
+Text Label 5800 5600 0    50   ~ 0
+RUN
+$Comp
+L Device:D_Schottky D1
+U 1 1 5AFD34C0
+P 6600 5600
+F 0 "D1" H 6750 5500 50  0000 C CNN
+F 1 "SDM03U40-7" H 6300 5500 50  0000 C CNN
+F 2 "Diode_SMD:D_SOD-523" H 6600 5600 50  0001 C CNN
+F 3 "https://www.diodes.com/assets/Datasheets/ds30392.pdf" H 6600 5600 50  0001 C CNN
+F 4 "BAS40T-7-F" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "Diode Schottky 30V 30mA SOD-523" H 4850 1100 50  0001 C CNN "Description"
+F 6 "SDM03U40DITR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "SDM03U40-7" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Diodes Incorporated" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "621-SDM03U40-F" H 4850 1100 50  0001 C CNN "Mouser"
+	1    6600 5600
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	6450 5600 6250 5600
+Connection ~ 6250 5600
+Wire Wire Line
+	6750 5600 9600 5600
+Connection ~ 11550 5450
+Wire Wire Line
+	9600 5600 9600 5100
+Wire Wire Line
+	9600 5100 11050 5100
+Wire Wire Line
+	11050 5100 11050 5450
+Wire Wire Line
+	11050 5450 11550 5450
+$Comp
+L custom-lib:UCC28780 U3
+U 1 1 5AFE8B9F
+P 9250 7600
+F 0 "U3" H 9300 7650 50  0000 C CNN
+F 1 "UCC28780" H 9450 5950 50  0000 C CNN
+F 2 "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP2.7x2.7mm_ThermalVias" H 9250 7600 50  0001 C CNN
+F 3 "http://www.ti.com/lit/ds/symlink/ucc28780.pdf" H 9250 7600 50  0001 C CNN
+F 4 "High Frequency Active Clamp Flyback Controller" H 4850 1100 50  0001 C CNN "Description"
+F 5 "Texas Instruments" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 6 "UCC28780RTET" H 4850 1100 50  0001 C CNN "MPN"
+F 7 "595-UCC28780RTET" H 4850 1100 50  0001 C CNN "Mouser"
+F 8 "2855652" H 4850 1100 50  0001 C CNN "Farnell"
+F 9 "296-48863-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 10 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 11 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    9250 7600
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:Q_NMOS_GSD Q4
+U 1 1 5AFE8D22
+P 7250 7800
+F 0 "Q4" H 7450 7950 50  0000 L CNN
+F 1 "BSS126H6906" H 7450 7650 50  0000 L CNN
+F 2 "Package_TO_SOT_SMD:SOT-23" H 7450 7900 50  0001 C CNN
+F 3 "https://www.infineon.com/dgdl/BSS126_Rev2.0_.pdf?folderId=db3a3043156fd573011622e10b5c1f67&fileId=db3a304330f6860601310483af163eba" H 7250 7800 50  0001 C CNN
+F 4 "AO3160" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "N-Channel 600V 21mA (Ta) 500mW (Ta) Surface Mount PG-SOT23-3" H 4850 1100 50  0001 C CNN "Description"
+F 6 "BSS126H6906XTSA1TR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2432715" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "BSS126H6906XTSA1" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Infineon Technologies" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "726-BSS126H6906" H 4850 1100 50  0001 C CNN "Mouser"
+	1    7250 7800
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	7150 7350 7150 7600
+Text Label 7150 7350 0    50   ~ 0
+VSW
+$Comp
+L Device:D_Zener D2
+U 1 1 5AFF69BC
+P 7550 8050
+F 0 "D2" V 7450 8100 50  0000 L CNN
+F 1 "BZT52C22T-7" H 7550 8150 50  0000 L CNN
+F 2 "Diode_SMD:D_SOD-523" H 7550 8050 50  0001 C CNN
+F 3 "https://www.diodes.com/assets/Datasheets/ds30502.pdf" H 7550 8050 50  0001 C CNN
+F 4 "BZX585-C22,115" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "Zener Diode 22V 300mW ±6% SOD-523" H 4850 1100 50  0001 C CNN "Description"
+F 6 "BZT52C22T-7DITR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "BZT52C22T-7" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Diodes Incorporated" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "621-BZT52C22T-7" H 4850 1100 50  0001 C CNN "Mouser"
+	1    7550 8050
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	7450 7800 7550 7800
+Wire Wire Line
+	7550 7800 7550 7900
+$Comp
+L Device:R R9
+U 1 1 5B00B7DB
+P 7150 8250
+F 0 "R9" H 7220 8296 50  0000 L CNN
+F 1 "121R" H 7220 8205 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 7080 8250 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/28773/crcwce3.pdf" H 7150 8250 50  0001 C CNN
+F 4 "ERJ-3EKF1210V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 121 Ohms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-121HTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1652833" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW0603121RFKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-121-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    7150 8250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7150 8100 7150 8000
+Wire Wire Line
+	7550 7800 7850 7800
+Connection ~ 7550 7800
+$Comp
+L power:Earth #PWR05
+U 1 1 5B01A20A
+P 9050 9700
+F 0 "#PWR05" H 9050 9450 50  0001 C CNN
+F 1 "Earth" H 9050 9550 50  0001 C CNN
+F 2 "" H 9050 9700 50  0001 C CNN
+F 3 "~" H 9050 9700 50  0001 C CNN
+	1    9050 9700
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C14
+U 1 1 5B021812
+P 7850 8050
+F 0 "C14" H 7900 8150 50  0000 L CNN
+F 1 "2200pF" V 7950 7500 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 7888 7900 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 7850 8050 50  0001 C CNN
+F 4 "C0603C222K5GAC7867" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 2200pF ±5% 50V Ceramic Capacitor C0G, NP0 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-1459-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "8819947" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM1885C1H222JA01D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM1885C1H222JA01" H 4850 1100 50  0001 C CNN "Mouser"
+	1    7850 8050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7850 7900 7850 7800
+Connection ~ 7850 7800
+Wire Wire Line
+	7850 7800 8100 7800
+$Comp
+L Device:D_Zener D4
+U 1 1 5B030FB8
+P 9050 9250
+F 0 "D4" V 8950 9300 50  0000 L CNN
+F 1 "CDSOD323-T24S" H 9050 9350 50  0000 L CNN
+F 2 "Diode_SMD:D_SOD-323" H 9050 9250 50  0001 C CNN
+F 3 "http://www.bourns.com/docs/Product-Datasheets/CDSOD323-TxxSC.pdf" H 9050 9250 50  0001 C CNN
+F 4 "TVS Diode 24V 49V SOD323" H 4850 1100 50  0001 C CNN "Description"
+F 5 "CDSOD323-T24STR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 6 "2341950" H 4850 1100 50  0001 C CNN "Farnell"
+F 7 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 8 "CDSOD323-T24S" H 4850 1100 50  0001 C CNN "MPN"
+F 9 "Bourns Inc." H 4850 1100 50  0001 C CNN "Manufacturer"
+F 10 "652-CDSOD323-T24S" H 4850 1100 50  0001 C CNN "Mouser"
+F 11 "none" H 4850 1100 50  0001 C CNN "Alternative"
+	1    9050 9250
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	9050 9100 9050 9000
+Wire Wire Line
+	9050 9000 9150 9000
+$Comp
+L Device:C C17
+U 1 1 5B040E3B
+P 8800 9250
+F 0 "C17" H 8850 9350 50  0000 L CNN
+F 1 "22pF" V 8900 9000 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 8838 9100 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 8800 9250 50  0001 C CNN
+F 4 "C0603C220J5GACAUTO" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 22pF ±5% 50V Ceramic Capacitor C0G, NP0 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-1411-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "8819831" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM1885C1H220JA01D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM39C220J50" H 4850 1100 50  0001 C CNN "Mouser"
+	1    8800 9250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8800 9100 8800 9000
+Wire Wire Line
+	8800 9000 9050 9000
+Connection ~ 9050 9000
+Wire Wire Line
+	9050 9400 9050 9650
+Wire Wire Line
+	8800 9650 9050 9650
+Wire Wire Line
+	8800 9400 8800 9650
+Connection ~ 9050 9650
+Wire Wire Line
+	9050 9650 9050 9700
+Wire Wire Line
+	7150 8400 7150 9000
+Connection ~ 8800 9000
+Wire Wire Line
+	7850 9650 8300 9650
+Wire Wire Line
+	7850 8200 7850 9650
+Connection ~ 8800 9650
+Wire Wire Line
+	7550 9650 7850 9650
+Wire Wire Line
+	7550 8200 7550 9650
+Connection ~ 7850 9650
+$Comp
+L Device:R R13
+U 1 1 5B08CF92
+P 8100 8050
+F 0 "R13" H 8150 8150 50  0000 L CNN
+F 1 "1M" H 8150 7900 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 8030 8050 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 8100 8050 50  0001 C CNN
+F 4 "RES 1 MOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 5 "541-1.00MHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 6 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 7 "CRCW06031M00FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 9 "71-CRCW0603-1.0M-E3" H 4850 1100 50  0001 C CNN "Mouser"
+F 10 "ERJ-3EKF1004V" H 4850 1100 50  0001 C CNN "Alternative"
+F 11 "1469746" H 4850 1100 50  0001 C CNN "Farnell"
+	1    8100 8050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8100 7900 8100 7800
+Connection ~ 8100 7800
+Wire Wire Line
+	8100 7800 9150 7800
+$Comp
+L Device:R R16
+U 1 1 5B09F518
+P 8300 8350
+F 0 "R16" H 8370 8396 50  0000 L CNN
+F 1 "10k" H 8370 8305 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 8230 8350 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 8300 8350 50  0001 C CNN
+F 4 "ERJ-3EKF1002V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 10 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-10.0KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469748" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060310K0FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-10K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    8300 8350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8300 8200 8300 8100
+Wire Wire Line
+	8300 8100 9150 8100
+Wire Wire Line
+	8300 8500 8300 9650
+Connection ~ 8300 9650
+Wire Wire Line
+	8300 9650 8550 9650
+Wire Wire Line
+	7150 9000 8100 9000
+Wire Wire Line
+	8100 8200 8100 9000
+Connection ~ 8100 9000
+Wire Wire Line
+	8100 9000 8800 9000
+$Comp
+L Device:C C15
+U 1 1 5B0BC2F4
+P 8550 8550
+F 0 "C15" H 8665 8596 50  0000 L CNN
+F 1 "12pF" H 8665 8505 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 8588 8400 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 8550 8550 50  0001 C CNN
+F 4 "C0603C120J5GACTU" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 12pF ±5% 50V Ceramic Capacitor C0G, NP0 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-1405-1-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1828907" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM1885C1H120JA01D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM39C120J50" H 4850 1100 50  0001 C CNN "Mouser"
+	1    8550 8550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8550 8400 8550 8300
+Wire Wire Line
+	8550 8300 9150 8300
+Wire Wire Line
+	8550 8700 8550 9650
+Connection ~ 8550 9650
+Wire Wire Line
+	8550 9650 8800 9650
+Wire Wire Line
+	9150 8500 8900 8500
+Wire Wire Line
+	9150 8600 8900 8600
+Text Label 8900 8500 0    50   ~ 0
+PWMH
+Text Label 8900 8600 0    50   ~ 0
+PWML
+Wire Wire Line
+	9150 8800 8900 8800
+Text Label 8900 8800 0    50   ~ 0
+RUN
+Text Label 8900 8300 0    50   ~ 0
+CS
+$Comp
+L power:Earth #PWR07
+U 1 1 5B0EFE9F
+P 10050 9200
+F 0 "#PWR07" H 10050 8950 50  0001 C CNN
+F 1 "Earth" H 10050 9050 50  0001 C CNN
+F 2 "" H 10050 9200 50  0001 C CNN
+F 3 "~" H 10050 9200 50  0001 C CNN
+	1    10050 9200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10050 9000 9950 9000
+Wire Wire Line
+	10050 9000 10050 9100
+Wire Wire Line
+	9950 9100 10050 9100
+$Comp
+L Device:R R15
+U 1 1 5B1106D2
+P 8300 7550
+F 0 "R15" H 8370 7596 50  0000 L CNN
+F 1 "69.8k" H 8370 7505 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 8230 7550 50  0001 C CNN
+F 3 "https://industrial.panasonic.com/cdbs/www-data/pdf/RDO0000/AOA0000C331.pdf" H 8300 7550 50  0001 C CNN
+F 4 "ERJ-3EKF6982V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 69.8 kOhms ±1% 0.25W Chip Resistor 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "ERJ-PA3F6982V-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2562145" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "ERJ-PA3F6982V" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Panasonic" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "667-ERJ-PA3F6982V" H 4850 1100 50  0001 C CNN "Mouser"
+	1    8300 7550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8300 7700 8300 8100
+Connection ~ 8300 8100
+Wire Wire Line
+	8300 7400 8300 7300
+Text Label 8300 7300 0    50   ~ 0
+VS
+Connection ~ 12450 2000
+Text Label 13650 2200 0    50   ~ 0
+VSW
+Wire Wire Line
+	12450 4400 13000 4400
+Wire Wire Line
+	13000 2200 13000 4400
+Text Label 13650 2500 0    50   ~ 0
+VS
+Text Label 13650 2300 0    50   ~ 0
+DAUX2_2
+$Comp
+L Device:D D14
+U 1 1 5B1614CB
+P 13200 3250
+F 0 "D14" V 13000 3200 50  0000 R CNN
+F 1 "CSFMT108-HF" H 13650 3150 50  0000 R CNN
+F 2 "Diode_SMD:D_SOD-123" H 13200 3250 50  0001 C CNN
+F 3 "http://www.comchiptech.com/cms/UserFiles/CSFMT104-HF%20Thru%20CSFMT108-HF%20RevC.pdf" H 13200 3250 50  0001 C CNN
+F 4 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "Diode Standard 600V 1A SOD-123H" H 4850 1100 50  0001 C CNN "Description"
+F 6 "641-1440-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CSFMT108-HF" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Comchip Technology	" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "750-CSFMT108-HF" H 4850 1100 50  0001 C CNN "Mouser"
+	1    13200 3250
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R35
+U 1 1 5B1619AB
+P 13200 3650
+F 0 "R35" H 13270 3696 50  0000 L CNN
+F 1 "1R" H 13270 3605 50  0000 L CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 13130 3650 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20008/dcrcw.pdf" H 13200 3650 50  0001 C CNN
+F 4 "ERJ-6BQF1R0V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 1 Ohms ±1% 0.125W Chip Resistor 0805" H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-1.00CCTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2616757" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW08051R00FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0805-1-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    13200 3650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	13200 3400 13200 3500
+Wire Wire Line
+	9050 6900 9050 7700
+Wire Wire Line
+	9050 7700 9150 7700
+Text Label 9150 6900 0    50   ~ 0
+VDD
+$Comp
+L Device:C C23
+U 1 1 5B17A3F4
+P 10100 7200
+F 0 "C23" H 10100 7300 50  0000 L CNN
+F 1 "0.1uF" H 10100 7100 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 10138 7050 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 10100 7200 50  0001 C CNN
+F 4 "C0603C104M5RACTU" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 0.1µF ±10% 50V Ceramic Capacitor X7R 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-1519-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2408527" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM188R71H104KA93D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM39X104K50D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10100 7200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10100 7050 10100 6900
+Connection ~ 10100 6900
+Wire Wire Line
+	10100 6900 9050 6900
+Wire Wire Line
+	10100 7350 10100 7700
+Wire Wire Line
+	10100 7700 9950 7700
+$Comp
+L Device:C C25
+U 1 1 5B193B07
+P 10350 7200
+F 0 "C25" H 10350 7300 50  0000 L CNN
+F 1 "4.7uF" H 10350 7100 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 10388 7050 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 10350 7200 50  0001 C CNN
+F 4 "C2012X5R1H475K125AB" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 4.7µF ±10% 50V Ceramic Capacitor X5R 0805 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-10751-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2611942" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM21BR61H475KE51L" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM21BR61H475KE1L" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10350 7200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10350 7050 10350 6900
+Connection ~ 10350 6900
+Wire Wire Line
+	10350 6900 10100 6900
+Wire Wire Line
+	10350 7350 10350 7700
+Wire Wire Line
+	10350 7700 10100 7700
+Connection ~ 10100 7700
+$Comp
+L Device:C C28
+U 1 1 5B1ADF78
+P 10600 7200
+F 0 "C28" H 10600 7300 50  0000 L CNN
+F 1 "1uF" H 10600 7100 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 10638 7050 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 10600 7200 50  0001 C CNN
+F 4 "CGA3E3X5R1H105K080AB" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 1µF ±10% 50V Ceramic Capacitor X5R 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-12330-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2672160" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRT188R61H105KE13D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRT188R61H105KE3D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10600 7200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10600 7050 10600 6900
+Connection ~ 10600 6900
+Wire Wire Line
+	10600 6900 10350 6900
+Wire Wire Line
+	10600 7350 10600 7700
+Wire Wire Line
+	10600 7700 10350 7700
+Connection ~ 10350 7700
+$Comp
+L Device:Thermistor_NTC TH1
+U 1 1 5B1C926A
+P 10350 8100
+F 0 "TH1" V 10250 7900 50  0000 C CNN
+F 1 "47k" V 10250 8300 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" H 10350 8150 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 10350 8150 50  0001 C CNN
+F 4 "ERJ-3EKF4702V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 47 kOhms ±1% 0.1W Chip Resistor 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-47.0KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469811" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060347K0FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-47K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10350 8100
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	9950 8100 10200 8100
+Wire Wire Line
+	10500 8100 10600 8100
+Wire Wire Line
+	10600 8100 10600 7700
+Connection ~ 10600 7700
+$Comp
+L Device:C C29
+U 1 1 5B1E53FB
+P 10850 7900
+F 0 "C29" V 10800 7750 50  0000 C CNN
+F 1 "220pF" V 10800 8100 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 10888 7750 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 10850 7900 50  0001 C CNN
+F 4 "C0603C221J5GACTU" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 220pF ±5% 50V Ceramic Capacitor C0G, NP0 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-1435-1-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "8819882" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM1885C1H221JA01D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM39C221J050" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10850 7900
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R23
+U 1 1 5B1E5ACE
+P 11100 8100
+F 0 "R23" H 11170 8146 50  0000 L CNN
+F 1 "191k" H 11170 8055 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 11030 8100 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 11100 8100 50  0001 C CNN
+F 4 "ERJ-3EKF1913V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 191 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-191KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2138524" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW0603191KFKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-191K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    11100 8100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9950 7900 10700 7900
+Wire Wire Line
+	11000 7900 11100 7900
+Wire Wire Line
+	11100 7900 11100 7950
+Wire Wire Line
+	11100 8250 11100 8300
+Wire Wire Line
+	11100 8300 9950 8300
+Wire Wire Line
+	11100 7900 11500 7900
+Connection ~ 11100 7900
+Text Label 11500 7900 0    50   ~ 0
+Vref
+$Comp
+L Device:C C24
+U 1 1 5B22D9DF
+P 10250 8500
+F 0 "C24" V 10150 8350 50  0000 C CNN
+F 1 "0.1uF" V 10150 8650 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 10288 8350 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 10250 8500 50  0001 C CNN
+F 4 "C0603C104M5RACTU" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 0.1µF ±10% 50V Ceramic Capacitor X7R 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-1519-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2408527" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM188R71H104KA93D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM39X104K50D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10250 8500
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	10600 8500 10600 8100
+Connection ~ 10600 8100
+Text Label 9950 8500 0    50   ~ 0
+Vref
+Wire Wire Line
+	10400 8500 10600 8500
+Wire Wire Line
+	9950 8500 10100 8500
+$Comp
+L Device:R R19
+U 1 1 5B25B57C
+P 10250 8700
+F 0 "R19" V 10150 8550 50  0000 C CNN
+F 1 "82.5k" V 10150 8850 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 10180 8700 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 10250 8700 50  0001 C CNN
+F 4 "ERJ-3EKF8252V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 82.5 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-82.5KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469840" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060382K5FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-82.5K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10250 8700
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	10100 8700 9950 8700
+Wire Wire Line
+	10400 8700 10600 8700
+Wire Wire Line
+	10600 8700 10600 8500
+Connection ~ 10600 8500
+$Comp
+L Device:R R20
+U 1 1 5B27A36D
+P 10250 8900
+F 0 "R20" V 10150 8750 50  0000 C CNN
+F 1 "221k" V 10150 9000 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 10180 8900 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 10250 8900 50  0001 C CNN
+F 4 "ERJ-3EKF2213V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 221 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-221KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1652859" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW0603221KFKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-221K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10250 8900
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	10100 8900 9950 8900
+Wire Wire Line
+	10400 8900 10600 8900
+Wire Wire Line
+	10600 8900 10600 8700
+Connection ~ 10600 8700
+Wire Wire Line
+	10050 9000 10600 9000
+Wire Wire Line
+	10600 9000 10600 8900
+Connection ~ 10050 9000
+Connection ~ 10600 8900
+$Comp
+L Device:R R24
+U 1 1 5B2A9D79
+P 11100 8650
+F 0 "R24" H 11150 8800 50  0000 L CNN
+F 1 "56.2k" H 11150 8500 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 11030 8650 50  0001 C CNN
+F 3 "http://www.yageo.com/documents/recent/PYu-RT_1-to-0.01_RoHS_L_9.pdf" H 11100 8650 50  0001 C CNN
+F 4 "ERJ-3EKF5622V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 56.2 kOhms ±0.1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "YAG4575TR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "RT0603BRD0756K2L" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Yageo America" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "603-RT0603BRD0756K2L" H 4850 1100 50  0001 C CNN "Mouser"
+	1    11100 8650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	11100 8500 11100 8300
+Connection ~ 11100 8300
+Wire Wire Line
+	11100 8800 11100 9000
+Wire Wire Line
+	11100 9000 10600 9000
+Connection ~ 10600 9000
+$Comp
+L Device:C C31
+U 1 1 5B2CA913
+P 11400 8650
+F 0 "C31" H 11300 8550 50  0000 C CNN
+F 1 "220pF" H 11250 8750 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 11438 8500 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 11400 8650 50  0001 C CNN
+F 4 "C0603C221J5GACTU" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 220pF ±5% 50V Ceramic Capacitor C0G, NP0 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-1435-1-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "8819882" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM1885C1H221JA01D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM39C221J050" H 4850 1100 50  0001 C CNN "Mouser"
+	1    11400 8650
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	11400 8500 11400 8300
+Wire Wire Line
+	11400 8300 11100 8300
+Wire Wire Line
+	11400 8800 11400 9000
+Wire Wire Line
+	11400 9000 11100 9000
+Connection ~ 11100 9000
+Wire Wire Line
+	10050 9200 10050 9100
+Connection ~ 10050 9100
+Text Label 9950 7900 0    50   ~ 0
+FB
+$Comp
+L Device:Q_NMOS_GSD Q7
+U 1 1 5B30F1C1
+P 12200 8700
+F 0 "Q7" H 12400 8850 50  0000 L CNN
+F 1 "2N7002KW" H 12350 8600 50  0000 L CNN
+F 2 "Package_TO_SOT_SMD:SOT-323_SC-70" H 12400 8800 50  0001 C CNN
+F 3 "https://www.fairchildsemi.com/datasheets/2N/2N7002KW.pdf" H 12200 8700 50  0001 C CNN
+F 4 "BSS138W-7-F" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "N-Channel 60V 310mA (Ta) 350mW (Ta) Surface Mount SOT-323" H 4850 1100 50  0001 C CNN "Description"
+F 6 "2N7002KWTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2454145" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "2N7002KW" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "ON Semiconductor" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "512-2N7002KW" H 4850 1100 50  0001 C CNN "Mouser"
+	1    12200 8700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	12000 8700 11750 8700
+Text Label 11750 8700 0    50   ~ 0
+RUN
+Wire Wire Line
+	11400 9000 12300 9000
+Wire Wire Line
+	12300 9000 12300 8900
+Connection ~ 11400 9000
+$Comp
+L Device:R R30
+U 1 1 5B34252A
+P 12300 8250
+F 0 "R30" H 12370 8296 50  0000 L CNN
+F 1 "1M" H 12370 8205 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 12230 8250 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 12300 8250 50  0001 C CNN
+F 4 "ERJ-3EKF1004V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 1 MOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-1.00MHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469746" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW06031M00FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-1.0M-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    12300 8250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	12300 8400 12300 8500
+$Comp
+L Device:R R29
+U 1 1 5B353BB4
+P 12300 7850
+F 0 "R29" H 12370 7896 50  0000 L CNN
+F 1 "22.1k" H 12370 7805 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 12230 7850 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 12300 7850 50  0001 C CNN
+F 4 "ERJ-3EKF2212V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 22.1 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-22.1KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469780" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060322K1FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-22.1K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    12300 7850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	12300 8000 12300 8050
+Connection ~ 12300 8050
+Wire Wire Line
+	12300 8050 12300 8100
+Wire Wire Line
+	11750 8050 12300 8050
+Text Label 11750 8050 0    50   ~ 0
+FB
+$Comp
+L Isolator:SFH617A-1 U6
+U 1 1 5B388C79
+P 13000 7800
+F 0 "U6" H 13150 8000 50  0000 C CNN
+F 1 "SFH617A-1" H 13000 7600 50  0000 C CNN
+F 2 "Package_DIP:DIP-4_W7.62mm" H 12800 7600 50  0001 L CIN
+F 3 "http://www.vishay.com/docs/83740/sfh617a.pdf" H 13000 7800 50  0001 L CNN
+F 4 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "Optoisolator Transistor Output 5300Vrms 1 Channel 4-DIP" H 4850 1100 50  0001 C CNN "Description"
+F 6 "SFH617A-1-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1612481" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "SFH617A-1" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay Semiconductor" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "782-SFH617A-1" H 4850 1100 50  0001 C CNN "Mouser"
+	1    13000 7800
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	12300 7700 12700 7700
+Wire Wire Line
+	12700 7900 12700 9000
+Wire Wire Line
+	12700 9000 12300 9000
+Connection ~ 12300 9000
+$Comp
+L Device:Q_NPN_BEC Q6
+U 1 1 5B3AD219
+P 11450 7000
+F 0 "Q6" V 11778 7000 50  0000 C CNN
+F 1 "MMBTA42" V 11687 7000 50  0000 C CNN
+F 2 "Package_TO_SOT_SMD:SOT-23" H 11650 7100 50  0001 C CNN
+F 3 "http://www.mccsemi.com/up_pdf/MMBTA42(SOT-23).pdf" H 11450 7000 50  0001 C CNN
+F 4 "MMBTA42LT1G" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "Bipolar (BJT) Transistor NPN 300V 300mA 50MHz 300mW Surface Mount SOT-23" H 4850 1100 50  0001 C CNN "Description"
+F 6 "MMBTA42TPMSTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2370995" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "MMBTA42-TP" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Micro Commercial Co" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "833-MMBTA42-TP" H 4850 1100 50  0001 C CNN "Mouser"
+	1    11450 7000
+	0    1    -1   0   
+$EndComp
+$Comp
+L Device:D D10
+U 1 1 5B3AD5C5
+P 10900 6900
+F 0 "D10" H 10850 7000 50  0000 C CNN
+F 1 "BAV21W-7-F" H 10950 6800 50  0000 C CNN
+F 2 "Diode_SMD:D_SOD-123" H 10900 6900 50  0001 C CNN
+F 3 "https://www.diodes.com/assets/Datasheets/ds12024.pdf" H 10900 6900 50  0001 C CNN
+F 4 "BAV21W-G3-08" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "Diode General Purpose 200V 200mA SOD123" H 4850 1100 50  0001 C CNN "Description"
+F 6 "BAV21W-FDITR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1858652" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "BAV21W-7-F" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Diodes Incorporated" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "621-BAV21W-F" H 4850 1100 50  0001 C CNN "Mouser"
+	1    10900 6900
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:D D15
+U 1 1 5B3AD9D8
+P 13550 3250
+F 0 "D15" V 13350 3200 50  0000 R CNN
+F 1 "CSFMT108-HF" H 14000 3150 50  0000 R CNN
+F 2 "Diode_SMD:D_SOD-123" H 13550 3250 50  0001 C CNN
+F 3 "http://www.comchiptech.com/cms/UserFiles/CSFMT104-HF%20Thru%20CSFMT108-HF%20RevC.pdf" H 13550 3250 50  0001 C CNN
+F 4 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "Diode Standard 600V 1A SOD-123H" H 4850 1100 50  0001 C CNN "Description"
+F 6 "641-1440-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CSFMT108-HF" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Comchip Technology	" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "750-CSFMT108-HF" H 4850 1100 50  0001 C CNN "Mouser"
+	1    13550 3250
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R36
+U 1 1 5B3AD9DF
+P 13550 3650
+F 0 "R36" H 13620 3696 50  0000 L CNN
+F 1 "1R" H 13620 3605 50  0000 L CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 13480 3650 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20008/dcrcw.pdf" H 13550 3650 50  0001 C CNN
+F 4 "ERJ-6BQF1R0V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 1 Ohms ±1% 0.125W Chip Resistor 0805" H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-1.00CCTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2616757" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW08051R00FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0805-1-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    13550 3650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	13550 3400 13550 3500
+Wire Wire Line
+	13550 3800 13550 6700
+Wire Wire Line
+	10600 6900 10600 6600
+Wire Wire Line
+	10600 6900 10750 6900
+Wire Wire Line
+	11050 6900 11250 6900
+$Comp
+L Device:D_Zener D11
+U 1 1 5B409DC6
+P 11450 7400
+F 0 "D11" V 11350 7450 50  0000 L CNN
+F 1 "MMSZ5248B-7-F" V 11550 7450 50  0000 L CNN
+F 2 "Diode_SMD:D_SOD-123" H 11450 7400 50  0001 C CNN
+F 3 "https://www.diodes.com/assets/Datasheets/ds18010.pdf" H 11450 7400 50  0001 C CNN
+F 4 "BZT52C18-7-F" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "Zener Diode 18V 500mW ±5% SOD-123" H 4850 1100 50  0001 C CNN "Description"
+F 6 "MMSZ5248B-FDITR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2306188" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "MMSZ5248B-7-F" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Diodes Incorporated" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "621-MMSZ5248B-F" H 4850 1100 50  0001 C CNN "Mouser"
+	1    11450 7400
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	11450 7250 11450 7200
+$Comp
+L power:Earth #PWR010
+U 1 1 5B42EF80
+P 11450 7600
+F 0 "#PWR010" H 11450 7350 50  0001 C CNN
+F 1 "Earth" H 11450 7450 50  0001 C CNN
+F 2 "" H 11450 7600 50  0001 C CNN
+F 3 "~" H 11450 7600 50  0001 C CNN
+	1    11450 7600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	11450 7550 11450 7600
+$Comp
+L Device:R R26
+U 1 1 5B45457E
+P 11750 7200
+F 0 "R26" V 11650 7100 50  0000 C CNN
+F 1 "27k" V 11650 7350 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 11680 7200 50  0001 C CNN
+F 3 "http://www.yageo.com/documents/recent/PYu-RC_Group_51_RoHS_L_9.pdf" H 11750 7200 50  0001 C CNN
+F 4 "ERJ-3EKF2702V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 27 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "311-27.0KHRTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "9238654" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "RC0603FR-0727KL" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Yageo America" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "603-RC0603FR-0727KL" H 4850 1100 50  0001 C CNN "Mouser"
+	1    11750 7200
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	11450 7200 11600 7200
+Connection ~ 11450 7200
+Wire Wire Line
+	11650 6900 12050 6900
+Wire Wire Line
+	12050 6900 12050 7200
+Wire Wire Line
+	12050 7200 11900 7200
+$Comp
+L Device:C C39
+U 1 1 5B47AB28
+P 13050 6900
+F 0 "C39" V 12950 6800 50  0000 C CNN
+F 1 "0.47uF" V 12950 7100 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 13088 6750 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 13050 6900 50  0001 C CNN
+F 4 "08051C474K4Z2A" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 0.47µF ±10% 100V Ceramic Capacitor X7R 0805" H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-3326-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2611948" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM21BR72A474KA73L" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM21BR72A474KA73" H 4850 1100 50  0001 C CNN "Mouser"
+	1    13050 6900
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C C40
+U 1 1 5B4A1B8D
+P 13050 7200
+F 0 "C40" V 12950 7100 50  0000 C CNN
+F 1 "0.47uF" V 12950 7400 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 13088 7050 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 13050 7200 50  0001 C CNN
+F 4 "08051C474K4Z2A" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 0.47µF ±10% 100V Ceramic Capacitor X7R 0805" H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-3326-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2611948" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM21BR72A474KA73L" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM21BR72A474KA73" H 4850 1100 50  0001 C CNN "Mouser"
+	1    13050 7200
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	10600 6600 13200 6600
+Wire Wire Line
+	13200 3800 13200 6600
+$Comp
+L power:Earth #PWR013
+U 1 1 5B504180
+P 13800 7250
+F 0 "#PWR013" H 13800 7000 50  0001 C CNN
+F 1 "Earth" H 13800 7100 50  0001 C CNN
+F 2 "" H 13800 7250 50  0001 C CNN
+F 3 "~" H 13800 7250 50  0001 C CNN
+	1    13800 7250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	12050 6900 12050 6700
+Wire Wire Line
+	12050 6700 13550 6700
+Connection ~ 12050 6900
+Wire Wire Line
+	12050 6900 12900 6900
+Wire Wire Line
+	12050 7200 12900 7200
+Connection ~ 12050 7200
+Wire Wire Line
+	13200 6900 13800 6900
+Connection ~ 13800 6900
+Wire Wire Line
+	13800 6900 13800 7200
+Wire Wire Line
+	13200 7200 13800 7200
+Wire Wire Line
+	13800 7250 13800 7200
+Connection ~ 13800 7200
+$Comp
+L Device:R R38
+U 1 1 5B5CE295
+P 14450 7000
+F 0 "R38" H 14520 7046 50  0000 L CNN
+F 1 "562R" H 14520 6955 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 14380 7000 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 14450 7000 50  0001 C CNN
+F 4 "ERJ-3EKF5620V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 562 Ohms ±1% 0.1W Chip Resistor 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-562HTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1652891" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW0603562RFKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-562-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    14450 7000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C42
+U 1 1 5B5CE48D
+P 14450 7400
+F 0 "C42" H 14565 7446 50  0000 L CNN
+F 1 "4700pF" H 14565 7355 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 14488 7250 50  0001 C CNN
+F 3 "http://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R72A472KA01-02.pdf" H 14450 7400 50  0001 C CNN
+F 4 "C0603C472K3RACTU" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 4700pF ±10% 100V Ceramic Capacitor X7R 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-10739-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2688527" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM188R72A472KA01D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM188R72A472KA1D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    14450 7400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	14450 7250 14450 7150
+$Comp
+L Device:R R39
+U 1 1 5B5E2D20
+P 14450 7800
+F 0 "R39" H 14520 7846 50  0000 L CNN
+F 1 "34k" H 14520 7755 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 14380 7800 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 14450 7800 50  0001 C CNN
+F 4 "ERJ-3EKF3402V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 34 kOhms ±1% 0.1W Chip Resistor 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-34.0KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2138456" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060334K0FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-34K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    14450 7800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	14450 7650 14450 7600
+$Comp
+L Device:R R37
+U 1 1 5B60BE2D
+P 14200 7150
+F 0 "R37" H 14270 7196 50  0000 L CNN
+F 1 "11k" H 14270 7105 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 14130 7150 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 14200 7150 50  0001 C CNN
+F 4 "ERJ-3EKF1102V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 11 kOhms ±1% 0.1W Chip Resistor 0603" H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-11.0KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2138424" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060311K0FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-11K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    14200 7150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	14200 7000 14200 6800
+Wire Wire Line
+	14200 6800 14450 6800
+Wire Wire Line
+	14450 6800 14450 6850
+Wire Wire Line
+	14200 7300 14200 7600
+Wire Wire Line
+	14200 7600 14450 7600
+Connection ~ 14450 7600
+Wire Wire Line
+	14450 7600 14450 7550
+Wire Wire Line
+	13300 7700 14200 7700
+Wire Wire Line
+	14200 7700 14200 7600
+Connection ~ 14200 7600
+Wire Wire Line
+	13300 7900 14200 7900
+Wire Wire Line
+	14200 7900 14200 8000
+Wire Wire Line
+	14200 8000 14450 8000
+Wire Wire Line
+	14450 8000 14450 7950
+$Comp
+L Device:R R43
+U 1 1 5B6B5F04
+P 14900 8000
+F 0 "R43" V 14800 7900 50  0000 C CNN
+F 1 "60.4k" V 14800 8100 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 14830 8000 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 14900 8000 50  0001 C CNN
+F 4 "ERJ-3EKF6042V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 60.4 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-60.4KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2138476" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060360K4FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-60.4K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    14900 8000
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	14450 8000 14700 8000
+Connection ~ 14450 8000
+$Comp
+L Device:C C44
+U 1 1 5B6CC440
+P 15300 8000
+F 0 "C44" V 15200 7900 50  0000 C CNN
+F 1 "0.01uF" V 15200 8200 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 15338 7850 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 15300 8000 50  0001 C CNN
+F 4 "GCM188R71H103KA37D" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 " CAP 0.01µF ±10% 50V Ceramic Capacitor X7R 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-1512-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2462748" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM188R71H103KA01D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM39X103K50D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    15300 8000
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	15050 8000 15150 8000
+$Comp
+L Device:C C43
+U 1 1 5B6E2B1D
+P 15100 8250
+F 0 "C43" V 15000 8150 50  0000 C CNN
+F 1 "3.3pF" V 15000 8350 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 15138 8100 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 15100 8250 50  0001 C CNN
+F 4 "C0603C339C5GACTU" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 3.3pF ±0.25pF 50V Ceramic Capacitor C0G, NP0 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-10717-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "2434647" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GRM1885C1H3R3CA01D" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GRM1885C1H3R3CA1D" H 4850 1100 50  0001 C CNN "Mouser"
+	1    15100 8250
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	14950 8250 14700 8250
+Wire Wire Line
+	14700 8250 14700 8000
+Connection ~ 14700 8000
+Wire Wire Line
+	14700 8000 14750 8000
+Wire Wire Line
+	15650 8000 15650 8250
+Wire Wire Line
+	15250 8250 15350 8250
+Wire Wire Line
+	15450 8000 15650 8000
+Connection ~ 15650 8000
+$Comp
+L Device:R R46
+U 1 1 5B73DF7F
+P 15650 7350
+F 0 "R46" H 15720 7396 50  0000 L CNN
+F 1 "150k" H 15720 7305 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 15580 7350 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 15650 7350 50  0001 C CNN
+F 4 "ERJ-3EKF1503V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 150 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-150KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469759" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW0603150KFKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-150K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    15650 7350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	15650 7500 15650 8000
+Wire Wire Line
+	15650 6800 14450 6800
+Connection ~ 14450 6800
+Wire Wire Line
+	15650 6800 15650 7200
+$Comp
+L Device:R R45
+U 1 1 5B78316F
+P 15650 6550
+F 0 "R45" H 15720 6596 50  0000 L CNN
+F 1 "10R" H 15720 6505 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 15580 6550 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/28773/crcwce3.pdf" H 15650 6550 50  0001 C CNN
+F 4 "ERJ-3EKF10R0V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 10 Ohms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-3952-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469751" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW060310R0FKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW060310R0FKEAC" H 4850 1100 50  0001 C CNN "Mouser"
+	1    15650 6550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	15650 6700 15650 6800
+Connection ~ 15650 6800
+Wire Wire Line
+	15650 6400 15650 6250
+Wire Wire Line
+	15650 8000 15900 8000
+$Comp
+L Device:R R47
+U 1 1 5B7C94CE
+P 15650 8500
+F 0 "R47" H 15720 8546 50  0000 L CNN
+F 1 "150k" H 15720 8455 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 15580 8500 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 15650 8500 50  0001 C CNN
+F 4 "ERJ-3EKF1503V" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "RES 150 kOhms ±1% 0.1W Chip Resistor 0603 " H 4850 1100 50  0001 C CNN "Description"
+F 6 "541-150KHTR-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1469759" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "CRCW0603150KFKEA" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Vishay-Dale" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "71-CRCW0603-150K-E3" H 4850 1100 50  0001 C CNN "Mouser"
+	1    15650 8500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	15650 8350 15650 8250
+Connection ~ 15650 8250
+$Comp
+L Device:C C41
+U 1 1 5B7E0F01
+P 13550 9000
+F 0 "C41" V 13450 8850 50  0000 C CNN
+F 1 "2200pF/250V" V 13450 9350 50  0000 C CNN
+F 2 "Capacitor_SMD:C_2220_5650Metric" H 13588 8850 50  0001 C CNN
+F 3 "http://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GA355QR7GF222KW01-01.pdf" H 13550 9000 50  0001 C CNN
+F 4 "VJ2220Y222KXUSTX1" H 4850 1100 50  0001 C CNN "Alternative"
+F 5 "CAP 2200pF ±10% 250V Ceramic Capacitor X7R 2220" H 4850 1100 50  0001 C CNN "Description"
+F 6 "490-3480-2-ND" H 4850 1100 50  0001 C CNN "Digikey"
+F 7 "1812604" H 4850 1100 50  0001 C CNN "Farnell"
+F 8 "none" H 4850 1100 50  0001 C CNN "Feed"
+F 9 "GA355QR7GF222KW01L" H 4850 1100 50  0001 C CNN "MPN"
+F 10 "Murata" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 11 "81-GA355QR7GF222KL" H 4850 1100 50  0001 C CNN "Mouser"
+	1    13550 9000
+	0    1    1    0   
+$EndComp
+$Comp
+L power:Earth #PWR012
+U 1 1 5B7E1617
+P 13300 9100
+F 0 "#PWR012" H 13300 8850 50  0001 C CNN
+F 1 "Earth" H 13300 8950 50  0001 C CNN
+F 2 "" H 13300 9100 50  0001 C CNN
+F 3 "~" H 13300 9100 50  0001 C CNN
+	1    13300 9100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	13300 9100 13300 9000
+Wire Wire Line
+	13300 9000 13400 9000
+$Comp
+L power:GND #PWR014
+U 1 1 5B81112F
+P 13800 9100
+F 0 "#PWR014" H 13800 8850 50  0001 C CNN
+F 1 "GND" H 13805 8927 50  0000 C CNN
+F 2 "" H 13800 9100 50  0001 C CNN
+F 3 "" H 13800 9100 50  0001 C CNN
+	1    13800 9100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	13700 9000 13800 9000
+Wire Wire Line
+	13800 9000 13800 9100
+Wire Wire Line
+	14450 8750 15650 8750
+Wire Wire Line
+	15650 8750 15650 8650
+$Comp
+L power:GND #PWR018
+U 1 1 5B87AF67
+P 15650 8850
+F 0 "#PWR018" H 15650 8600 50  0001 C CNN
+F 1 "GND" H 15655 8677 50  0000 C CNN
+F 2 "" H 15650 8850 50  0001 C CNN
+F 3 "" H 15650 8850 50  0001 C CNN
+	1    15650 8850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	15650 8850 15650 8750
+Connection ~ 15650 8750
+Wire Wire Line
+	14450 8600 14450 8750
+Wire Wire Line
+	14450 8000 14450 8400
+Wire Wire Line
+	14550 8500 15350 8500
+Wire Wire Line
+	15350 8500 15350 8250
+Connection ~ 15350 8250
+Wire Wire Line
+	15350 8250 15650 8250
+Text Label 9050 3500 0    50   ~ 0
+INH
+$Comp
+L custom-lib:RM8 T1
+U 1 1 5AEB46BC
+P 14150 1950
+F 0 "T1" H 14050 1100 50  0000 C CNN
+F 1 "150-2670" H 14400 1050 50  0000 C CNN
+F 2 "Transformer_THT:Transformer_37x44" H 14150 1900 50  0001 C CNN
+F 3 "http://katalog.we-online.de/pcd/datasheet/070-4869.pdf" H 14150 1900 50  0001 C CNN
+F 4 "Wurth ER28/14 Transformer, TO BE TESTED" H 4850 1100 50  0001 C CNN "Description"
+F 5 "Wurth Elektronik" H 4850 1100 50  0001 C CNN "Manufacturer"
+F 6 "150-2670" H 4850 1100 50  0001 C CNN "MPN"
+F 7 "none" H 4850 1100 50  0001 C CNN "Mouser"
+F 8 "none" H 4850 1100 50  0001 C CNN "Farnell"
+F 9 "none" H 4850 1100 50  0001 C CNN "Digikey"
+F 10 "none" H 4850 1100 50  0001 C CNN "Alternative"
+F 11 "none" H 4850 1100 50  0001 C CNN "Feed"
+	1    14150 1950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	12450 2000 14050 2000
+Wire Wire Line
+	13000 2200 14050 2200
+Wire Wire Line
+	14050 2300 13550 2300
+Wire Wire Line
+	13550 2300 13550 3100
+Wire Wire Line
+	14050 2500 13200 2500
+Wire Wire Line
+	13200 2500 13200 3100
+Wire Wire Line
+	14050 2700 13800 2700
+Wire Wire Line
+	13800 2700 13800 6900
+Wire Wire Line
+	14350 2150 14500 2150
+Wire Wire Line
+	14350 2550 14500 2550
+Text HLabel 14500 2150 2    50   Input ~ 0
+S
+Text HLabel 14500 2550 2    50   Input ~ 0
+F
+Text HLabel 15650 6250 1    50   Input ~ 0
+Vo
+Text GLabel 15900 8000 2    50   Input ~ 0
+CTL
+$Comp
+L custom-lib:ATL431 U8
+U 1 1 5AF77C85
+P 14450 8500
+F 0 "U8" V 14496 8430 50  0000 R CNN
+F 1 "ATL431" V 14405 8430 50  0000 R CNN
+F 2 "Package_TO_SOT_SMD:SOT-23" H 14450 8500 50  0001 C CNN
+F 3 "http://www.ti.com/lit/ds/symlink/atl431.pdf" H 14450 8500 50  0001 C CNN
+F 4 "Shunt Voltage Reference IC 36V ±0.5% 100mA SOT-23-3" H 2750 300 50  0001 C CNN "Description"
+F 5 "Texas Instruments" H 2750 300 50  0001 C CNN "Manufacturer"
+F 6 "ATL431BQDBZR" H 2750 300 50  0001 C CNN "MPN"
+F 7 "595-ATL431BQDBZR" H 2750 300 50  0001 C CNN "Mouser"
+F 8 "none" H 2750 300 50  0001 C CNN "Farnell"
+F 9 "296-44371-2-ND" H 2750 300 50  0001 C CNN "Digikey"
+F 10 "TL431BSA-7" H 2750 300 50  0001 C CNN "Alternative"
+F 11 "none" H 2750 300 50  0001 C CNN "Feed"
+	1    14450 8500
+	0    1    -1   0   
+$EndComp
+$Comp
+L custom-lib:AN34092B U9
+U 1 1 5AFF7C20
+P 16650 4000
+F 0 "U9" H 16750 4050 50  0000 C CNN
+F 1 "AN34092B" H 17450 4050 50  0000 C CNN
+F 2 "Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.5x2.5mm" H 16600 3950 50  0001 C CNN
+F 3 "https://www.mouser.com/datasheet/2/315/FLY000070_EN-1218957.pdf" H 16700 4050 50  0001 C CNN
+F 4 "Single Channel GaN-Tr High Speed Gate Driver" H 2950 850 50  0001 C CNN "Description"
+F 5 "Panasonic" H 17000 4350 50  0001 C CNN "Manufacturer"
+F 6 "AN34092B" H 16800 4150 50  0001 C CNN "MPN"
+F 7 "667-AN34092B" H 16900 4250 50  0001 C CNN "Mouser"
+F 8 "none" H 17200 4550 50  0001 C CNN "Farnell"
+F 9 "none" H 17100 4450 50  0001 C CNN "Digikey"
+F 10 "none" H 2950 850 50  0001 C CNN "Alternative"
+F 11 "none" H 17550 4850 50  0001 C CNN "Feed"
+	1    16650 4000
+	1    0    0    -1  
+$EndComp
+$Comp
+L custom-lib:PGA26E07 Q8
+U 1 1 5AFF95AD
+P 17150 3200
+F 0 "Q8" H 17241 3246 50  0000 L CNN
+F 1 "PGA26E07" H 17241 3155 50  0000 L CNN
+F 2 "custom-lib:PANASONIC_PGA26E07BA" H 17150 3200 50  0001 C CNN
+F 3 "https://www.mouser.com/datasheet/2/315/pga26e07ba-product-standards-1112741.pdf" H 17150 3200 50  0001 C CNN
+F 4 "MOSFET 600VDC 70mOhm X-GaN" H 2950 850 50  0001 C CNN "Description"
+F 5 "Panasonic" H 2950 850 50  0001 C CNN "Manufacturer"
+F 6 "PGA26E07BA" H 2950 850 50  0001 C CNN "MPN"
+F 7 "667-PGA26E07BA" H 2950 850 50  0001 C CNN "Mouser"
+F 8 "none" H 2950 850 50  0001 C CNN "Farnell"
+F 9 "none" H 2950 850 50  0001 C CNN "Digikey"
+F 10 "none" H 2950 850 50  0001 C CNN "Alternative"
+F 11 "none" H 2950 850 50  0001 C CNN "Feed"
+	1    17150 3200
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x01_Female J1
+U 1 1 5AF64B89
+P 8300 2350
+F 0 "J1" H 8400 2300 50  0000 C CNN
+F 1 "HOLE" H 8250 2400 50  0000 C CNN
+F 2 "Connector_Pin:Pin_D1.0mm_L10.0mm" H 8300 2350 50  0001 C CNN
+F 3 "~" H 8300 2350 50  0001 C CNN
+F 4 "" H 2950 850 50  0001 C CNN "Alternative"
+F 5 "" H 2950 850 50  0001 C CNN "Description"
+F 6 "" H 2950 850 50  0001 C CNN "Digikey"
+F 7 "" H 2950 850 50  0001 C CNN "Farnell"
+F 8 "" H 2950 850 50  0001 C CNN "Feed"
+F 9 "" H 2950 850 50  0001 C CNN "MPN"
+F 10 "" H 2950 850 50  0001 C CNN "Manufacturer"
+F 11 "" H 2950 850 50  0001 C CNN "Mouser"
+	1    8300 2350
+	-1   0    0    1   
+$EndComp
+$Comp
+L Connector:Conn_01x01_Female J2
+U 1 1 5AF64D4D
+P 8300 2550
+F 0 "J2" H 8400 2550 50  0000 C CNN
+F 1 "HOLE" H 8250 2600 50  0000 C CNN
+F 2 "Connector_Pin:Pin_D1.0mm_L10.0mm" H 8300 2550 50  0001 C CNN
+F 3 "~" H 8300 2550 50  0001 C CNN
+F 4 "" H 2950 850 50  0001 C CNN "Alternative"
+F 5 "" H 2950 850 50  0001 C CNN "Description"
+F 6 "" H 2950 850 50  0001 C CNN "Digikey"
+F 7 "" H 2950 850 50  0001 C CNN "Farnell"
+F 8 "" H 2950 850 50  0001 C CNN "Feed"
+F 9 "" H 2950 850 50  0001 C CNN "MPN"
+F 10 "" H 2950 850 50  0001 C CNN "Manufacturer"
+F 11 "" H 2950 850 50  0001 C CNN "Mouser"
+	1    8300 2550
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:PWR_FLAG #FLG08
+U 1 1 5AF6DA24
+P 11200 2000
+F 0 "#FLG08" H 11200 2075 50  0001 C CNN
+F 1 "PWR_FLAG" H 11200 2174 50  0000 C CNN
+F 2 "" H 11200 2000 50  0001 C CNN
+F 3 "~" H 11200 2000 50  0001 C CNN
+	1    11200 2000
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:PWR_FLAG #FLG011
+U 1 1 5AF86CCF
+P 11550 2750
+F 0 "#FLG011" H 11550 2825 50  0001 C CNN
+F 1 "PWR_FLAG" V 11650 2650 50  0000 L CNN
+F 2 "" H 11550 2750 50  0001 C CNN
+F 3 "~" H 11550 2750 50  0001 C CNN
+	1    11550 2750
+	0    1    1    0   
+$EndComp
+Connection ~ 11550 2750
+$Comp
+L power:PWR_FLAG #FLG06
+U 1 1 5AFA0CDA
+P 11000 4400
+F 0 "#FLG06" H 11000 4475 50  0001 C CNN
+F 1 "PWR_FLAG" H 11000 4574 50  0000 C CNN
+F 2 "" H 11000 4400 50  0001 C CNN
+F 3 "~" H 11000 4400 50  0001 C CNN
+	1    11000 4400
+	1    0    0    -1  
+$EndComp
+Connection ~ 11000 4400
+Wire Wire Line
+	11000 4400 10550 4400
+$Comp
+L power:PWR_FLAG #FLG03
+U 1 1 5AFD5323
+P 9050 6900
+F 0 "#FLG03" H 9050 6975 50  0001 C CNN
+F 1 "PWR_FLAG" H 9050 7074 50  0000 C CNN
+F 2 "" H 9050 6900 50  0001 C CNN
+F 3 "~" H 9050 6900 50  0001 C CNN
+	1    9050 6900
+	1    0    0    -1  
+$EndComp
+Connection ~ 9050 6900
+$Comp
+L power:PWR_FLAG #FLG05
+U 1 1 5AFEF282
+P 10000 4850
+F 0 "#FLG05" H 10000 4925 50  0001 C CNN
+F 1 "PWR_FLAG" H 10000 5024 50  0000 C CNN
+F 2 "" H 10000 4850 50  0001 C CNN
+F 3 "~" H 10000 4850 50  0001 C CNN
+	1    10000 4850
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:PWR_FLAG #FLG09
+U 1 1 5B0087C7
+P 11250 5250
+F 0 "#FLG09" H 11250 5325 50  0001 C CNN
+F 1 "PWR_FLAG" H 11250 5424 50  0000 C CNN
+F 2 "" H 11250 5250 50  0001 C CNN
+F 3 "~" H 11250 5250 50  0001 C CNN
+	1    11250 5250
+	1    0    0    -1  
+$EndComp
+Connection ~ 11250 5250
+Wire Wire Line
+	11250 5250 11650 5250
+$Comp
+L power:PWR_FLAG #FLG07
+U 1 1 5B022380
+P 11050 3300
+F 0 "#FLG07" H 11050 3375 50  0001 C CNN
+F 1 "PWR_FLAG" H 11050 3474 50  0000 C CNN
+F 2 "" H 11050 3300 50  0001 C CNN
+F 3 "~" H 11050 3300 50  0001 C CNN
+	1    11050 3300
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:PWR_FLAG #FLG010
+U 1 1 5B03BB6B
+P 11300 3700
+F 0 "#FLG010" H 11300 3775 50  0001 C CNN
+F 1 "PWR_FLAG" H 11300 3874 50  0000 C CNN
+F 2 "" H 11300 3700 50  0001 C CNN
+F 3 "~" H 11300 3700 50  0001 C CNN
+	1    11300 3700
+	1    0    0    -1  
+$EndComp
+Connection ~ 11300 3700
+Wire Wire Line
+	11300 3700 11650 3700
+$Comp
+L power:PWR_FLAG #FLG02
+U 1 1 5B055F16
+P 8050 3750
+F 0 "#FLG02" H 8050 3825 50  0001 C CNN
+F 1 "PWR_FLAG" H 8000 3900 50  0000 L CNN
+F 2 "" H 8050 3750 50  0001 C CNN
+F 3 "~" H 8050 3750 50  0001 C CNN
+	1    8050 3750
+	0    -1   -1   0   
+$EndComp
+$Comp
+L power:PWR_FLAG #FLG04
+U 1 1 5B06F9AB
+P 9300 3750
+F 0 "#FLG04" H 9300 3825 50  0001 C CNN
+F 1 "PWR_FLAG" H 9200 3950 50  0000 L CNN
+F 2 "" H 9300 3750 50  0001 C CNN
+F 3 "~" H 9300 3750 50  0001 C CNN
+	1    9300 3750
+	0    1    1    0   
+$EndComp
+NoConn ~ 16550 4100
+NoConn ~ 16550 4300
+NoConn ~ 16550 4500
+NoConn ~ 16550 4600
+NoConn ~ 16550 4700
+NoConn ~ 16550 4800
+NoConn ~ 16850 5000
+NoConn ~ 16950 5000
+NoConn ~ 17050 5000
+NoConn ~ 17250 5000
+NoConn ~ 17350 5000
+NoConn ~ 17450 5000
+NoConn ~ 17650 4500
+NoConn ~ 17650 4400
+NoConn ~ 17650 4300
+NoConn ~ 17250 3900
+NoConn ~ 17050 3900
+NoConn ~ 16850 3300
+NoConn ~ 16850 3200
+NoConn ~ 17150 3000
+NoConn ~ 17150 3400
+Wire Wire Line
+	9600 2350 10200 2350
+Connection ~ 8950 4250
+$Comp
+L custom-lib:TPS25740B U7
+U 1 1 5AE5C7AA
+P 13650 13600
+F 0 "U7" H 13700 13650 50  0000 C CNN
+F 1 "TPS25740B" H 13850 11750 50  0000 C CNN
+F 2 "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm" H 14350 13500 50  0001 C CNN
+F 3 "http://www.ti.com/lit/ds/symlink/tps25740b.pdf" H 14750 13900 50  0001 C CNN
+F 4 "USB Type-C and USB PD Source Controller" H 14850 14600 50  0001 C CNN "Description"
+F 5 "Texas Instruments" H 14050 13800 50  0001 C CNN "Manufacturer"
+F 6 "TPS25740BRGER" H 14250 14000 50  0001 C CNN "MPN"
+F 7 "595-TPS25740BRGER" H 14450 14200 50  0001 C CNN "Mouser"
+F 8 "none" H 14550 14300 50  0001 C CNN "Farnell"
+F 9 "TPS25740BRGER-ND" H 14350 14100 50  0001 C CNN "Digikey"
+F 10 "none" H 14650 14400 50  0001 C CNN "Alternative"
+F 11 "none" H 14750 14500 50  0001 C CNN "Feed"
+	1    13650 13600
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C38
+U 1 1 5AE5C7B9
+P 13000 13800
+F 0 "C38" V 13050 13650 50  0000 C CNN
+F 1 "0.22uF" V 12950 13500 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 13038 13650 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 13000 13800 50  0001 C CNN
+F 4 "C1608X7R1H224K080AE" H 5950 9150 50  0001 C CNN "Alternative"
+F 5 "CAP 0.22µF ±10% 10V Ceramic Capacitor X7R 0603 " H 5950 9150 50  0001 C CNN "Description"
+F 6 "none" H 5950 9150 50  0001 C CNN "Feed"
+F 7 "GRM188R71A224KA01D" H 5950 9150 50  0001 C CNN "MPN"
+F 8 "Murata" H 5950 9150 50  0001 C CNN "Manufacturer"
+F 9 "490-1535-2-ND" H 5950 9150 50  0001 C CNN "Digikey"
+F 10 "1828889" H 5950 9150 50  0001 C CNN "Farnell"
+F 11 "81-GRM39X224K10D" H 5950 9150 50  0001 C CNN "Mouser"
+	1    13000 13800
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C C37
+U 1 1 5AE5C7C8
+P 12700 13900
+F 0 "C37" V 12750 13750 50  0000 C CNN
+F 1 "0.1uF" V 12750 14150 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 12738 13750 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 12700 13900 50  0001 C CNN
+F 4 "C0603C104M5RACTU" H 5950 9150 50  0001 C CNN "Alternative"
+F 5 "CAP 0.1µF ±10% 50V Ceramic Capacitor X7R 0603 " H 5950 9150 50  0001 C CNN "Description"
+F 6 "none" H 5950 9150 50  0001 C CNN "Feed"
+F 7 "GRM188R71H104KA93D" H 5950 9150 50  0001 C CNN "MPN"
+F 8 "Murata" H 5950 9150 50  0001 C CNN "Manufacturer"
+F 9 "490-1519-2-ND" H 5950 9150 50  0001 C CNN "Digikey"
+F 10 "2408527" H 5950 9150 50  0001 C CNN "Farnell"
+F 11 "81-GRM39X104K50D" H 5950 9150 50  0001 C CNN "Mouser"
+	1    12700 13900
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C C36
+U 1 1 5AE5C7D7
+P 12400 14000
+F 0 "C36" V 12450 13900 50  0000 C CNN
+F 1 "0.1uF" V 12450 14250 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 12438 13850 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 12400 14000 50  0001 C CNN
+F 4 "C0603C104M5RACTU" H 5950 9150 50  0001 C CNN "Alternative"
+F 5 "CAP 0.1µF ±10% 50V Ceramic Capacitor X7R 0603 " H 5950 9150 50  0001 C CNN "Description"
+F 6 "none" H 5950 9150 50  0001 C CNN "Feed"
+F 7 "GRM188R71H104KA93D" H 5950 9150 50  0001 C CNN "MPN"
+F 8 "Murata" H 5950 9150 50  0001 C CNN "Manufacturer"
+F 9 "490-1519-2-ND" H 5950 9150 50  0001 C CNN "Digikey"
+F 10 "2408527" H 5950 9150 50  0001 C CNN "Farnell"
+F 11 "81-GRM39X104K50D" H 5950 9150 50  0001 C CNN "Mouser"
+	1    12400 14000
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C C34
+U 1 1 5AE5C7E6
+P 12100 14100
+F 0 "C34" V 12150 14000 50  0000 C CNN
+F 1 "0.1uF" V 12150 14350 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 12138 13950 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 12100 14100 50  0001 C CNN
+F 4 "C0603C104M5RACTU" H 5950 9150 50  0001 C CNN "Alternative"
+F 5 "CAP 0.1µF ±10% 50V Ceramic Capacitor X7R 0603 " H 5950 9150 50  0001 C CNN "Description"
+F 6 "none" H 5950 9150 50  0001 C CNN "Feed"
+F 7 "GRM188R71H104KA93D" H 5950 9150 50  0001 C CNN "MPN"
+F 8 "Murata" H 5950 9150 50  0001 C CNN "Manufacturer"
+F 9 "490-1519-2-ND" H 5950 9150 50  0001 C CNN "Digikey"
+F 10 "2408527" H 5950 9150 50  0001 C CNN "Farnell"
+F 11 "81-GRM39X104K50D" H 5950 9150 50  0001 C CNN "Mouser"
+	1    12100 14100
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	13550 14400 13200 14400
+Wire Wire Line
+	13550 14700 13200 14700
+Wire Wire Line
+	13150 13800 13550 13800
+Text Label 13150 13800 0    50   ~ 0
+DVDD
+Wire Wire Line
+	13550 13700 13400 13700
+Text Label 13150 13700 0    50   ~ 0
+VBUS
+Wire Wire Line
+	12850 13900 13550 13900
+Wire Wire Line
+	12550 14000 13550 14000
+Wire Wire Line
+	12250 14100 13550 14100
+Wire Wire Line
+	11850 13800 11850 13900
+Wire Wire Line
+	11850 14100 11950 14100
+Connection ~ 11850 14000
+Wire Wire Line
+	11850 14000 11850 14100
+Connection ~ 11850 13900
+Wire Wire Line
+	11850 13900 11850 14000
+Wire Wire Line
+	11850 13800 12850 13800
+Wire Wire Line
+	11850 13900 12550 13900
+Wire Wire Line
+	11850 14000 12250 14000
+Wire Wire Line
+	13550 14200 11850 14200
+Wire Wire Line
+	11850 14200 11850 14100
+Connection ~ 11850 14100
+$Comp
+L Device:R R33
+U 1 1 5AE5C80B
+P 12650 14850
+F 0 "R33" V 12550 14750 50  0000 C CNN
+F 1 "61.9k" V 12550 15000 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 12580 14850 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 12650 14850 50  0001 C CNN
+F 4 "ERJ-3EKF6192V" H 5950 9150 50  0001 C CNN "Alternative"
+F 5 "RES 61.9 kOhms ±1% 0.1W Chip Resistor 0603 " H 5950 9150 50  0001 C CNN "Description"
+F 6 "none" H 5950 9150 50  0001 C CNN "Feed"
+F 7 "CRCW060361K9FKEA" H 5950 9150 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H 5950 9150 50  0001 C CNN "Manufacturer"
+F 9 "541-61.9KHTR-ND" H 5950 9150 50  0001 C CNN "Digikey"
+F 10 "2138477" H 5950 9150 50  0001 C CNN "Farnell"
+F 11 "71-CRCW0603-61.9K-E3" H 5950 9150 50  0001 C CNN "Mouser"
+	1    12650 14850
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R27
+U 1 1 5AE5C81A
+P 12200 14850
+F 0 "R27" V 12100 14750 50  0000 C CNN
+F 1 "0R" V 12100 14950 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 12130 14850 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 12200 14850 50  0001 C CNN
+F 4 "ERJ-3GEY0R00V" H 5950 9150 50  0001 C CNN "Alternative"
+F 5 "RES 0 Ohms Jumper 0.1W Chip Resistor 0603 " H 5950 9150 50  0001 C CNN "Description"
+F 6 "none" H 5950 9150 50  0001 C CNN "Feed"
+F 7 "CRCW06030000Z0EA" H 5950 9150 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H 5950 9150 50  0001 C CNN "Manufacturer"
+F 9 "541-0.0GTR-ND" H 5950 9150 50  0001 C CNN "Digikey"
+F 10 "1469739" H 5950 9150 50  0001 C CNN "Farnell"
+F 11 "71-CRCW0603-0-E3" H 5950 9150 50  0001 C CNN "Mouser"
+	1    12200 14850
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	12500 14850 12350 14850
+Wire Wire Line
+	12050 14850 11850 14850
+$Comp
+L Device:R R34
+U 1 1 5AE5C82B
+P 12650 15050
+F 0 "R34" V 12550 14950 50  0000 C CNN
+F 1 "90.9k" V 12550 15200 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 12580 15050 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 12650 15050 50  0001 C CNN
+F 4 "ERJ-3EKF9092V" H 5950 9150 50  0001 C CNN "Alternative"
+F 5 "RES 90.9 kOhms ±1% 0.1W Chip Resistor 0603 " H 5950 9150 50  0001 C CNN "Description"
+F 6 "none" H 5950 9150 50  0001 C CNN "Feed"
+F 7 "CRCW060390K9FKEA" H 5950 9150 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H 5950 9150 50  0001 C CNN "Manufacturer"
+F 9 "541-90.9KHTR-ND" H 5950 9150 50  0001 C CNN "Digikey"
+F 10 "2138493" H 5950 9150 50  0001 C CNN "Farnell"
+F 11 "71-CRCW0603-90.9K-E3" H 5950 9150 50  0001 C CNN "Mouser"
+	1    12650 15050
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R28
+U 1 1 5AE5C83A
+P 12200 15050
+F 0 "R28" V 12100 14950 50  0000 C CNN
+F 1 "2k" V 12100 15150 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 12130 15050 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/28773/crcwce3.pdf" H 12200 15050 50  0001 C CNN
+F 4 "ERJ-3EKF2001V" H 5950 9150 50  0001 C CNN "Alternative"
+F 5 "RES 2 kOhms ±1% 0.1W Chip Resistor 0603 " H 5950 9150 50  0001 C CNN "Description"
+F 6 "none" H 5950 9150 50  0001 C CNN "Feed"
+F 7 "CRCW06032K00FKEA" H 5950 9150 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H 5950 9150 50  0001 C CNN "Manufacturer"
+F 9 "541-2.00KHTR-ND" H 5950 9150 50  0001 C CNN "Digikey"
+F 10 "1469764" H 5950 9150 50  0001 C CNN "Farnell"
+F 11 "71-CRCW0603-2.0K-E3" H 5950 9150 50  0001 C CNN "Mouser"
+	1    12200 15050
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	12350 15050 12500 15050
+Wire Wire Line
+	11850 15050 12050 15050
+Text Label 11850 14850 0    50   ~ 0
+CTL
+Text Label 11850 15050 0    50   ~ 0
+CTL
+Wire Wire Line
+	13050 14850 13050 14900
+Wire Wire Line
+	13050 14900 13550 14900
+Wire Wire Line
+	12800 14850 13050 14850
+Wire Wire Line
+	13050 15050 13050 15000
+Wire Wire Line
+	13050 15000 13550 15000
+Wire Wire Line
+	12800 15050 13050 15050
+Text Label 14700 13700 2    50   ~ 0
+Vaux
+Text Label 14700 13800 2    50   ~ 0
+DVDD
+$Comp
+L power:GND #PWR016
+U 1 1 5AE5C84D
+P 14450 15400
+F 0 "#PWR016" H 14450 15150 50  0001 C CNN
+F 1 "GND" H 14455 15227 50  0000 C CNN
+F 2 "" H 14450 15400 50  0001 C CNN
+F 3 "" H 14450 15400 50  0001 C CNN
+	1    14450 15400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	14350 15300 14450 15300
+Wire Wire Line
+	14450 15300 14450 15400
+Wire Wire Line
+	14350 15200 14450 15200
+Wire Wire Line
+	14450 15200 14450 15300
+Connection ~ 14450 15300
+Wire Wire Line
+	14350 15100 14450 15100
+Wire Wire Line
+	14450 15100 14450 15200
+Connection ~ 14450 15200
+$Comp
+L Device:R R42
+U 1 1 5AE5C863
+P 14650 14800
+F 0 "R42" V 14550 14700 50  0000 C CNN
+F 1 "100R" V 14550 14950 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 14580 14800 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 14650 14800 50  0001 C CNN
+F 4 "ERJ-3EKF1000V" H 5950 9150 50  0001 C CNN "Alternative"
+F 5 "RES 100 Ohms ±1% 0.1W Chip Resistor 0603 " H 5950 9150 50  0001 C CNN "Description"
+F 6 "none" H 5950 9150 50  0001 C CNN "Feed"
+F 7 "CRCW0603100RFKEA" H 5950 9150 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H 5950 9150 50  0001 C CNN "Manufacturer"
+F 9 "541-3951-2-ND" H 5950 9150 50  0001 C CNN "Digikey"
+F 10 "1469752" H 5950 9150 50  0001 C CNN "Farnell"
+F 11 "71-CRCW0603-100-E3" H 5950 9150 50  0001 C CNN "Mouser"
+	1    14650 14800
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	14350 14800 14500 14800
+Text Label 15100 14800 2    50   ~ 0
+VBUS
+Text Label 15100 14900 2    50   ~ 0
+ISNS
+Text Label 13200 14400 0    50   ~ 0
+Vaux
+Text Label 13200 14700 0    50   ~ 0
+CC2
+Text Label 15100 14500 2    50   ~ 0
+GDNS
+Text Label 15100 14600 2    50   ~ 0
+GDNG
+Wire Wire Line
+	14350 14500 15100 14500
+Wire Wire Line
+	14350 14600 15100 14600
+Wire Wire Line
+	14800 14800 15100 14800
+Wire Wire Line
+	14350 14900 15100 14900
+Wire Wire Line
+	14350 13700 14700 13700
+Wire Wire Line
+	14350 13800 14700 13800
+$Comp
+L power:GND #PWR015
+U 1 1 5AE5C878
+P 14400 14300
+F 0 "#PWR015" H 14400 14050 50  0001 C CNN
+F 1 "GND" V 14405 14172 50  0000 R CNN
+F 2 "" H 14400 14300 50  0001 C CNN
+F 3 "" H 14400 14300 50  0001 C CNN
+	1    14400 14300
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	14350 14300 14400 14300
+$Comp
+L Device:R R40
+U 1 1 5AE5C887
+P 14550 13900
+F 0 "R40" V 14500 13750 50  0000 C CNN
+F 1 "100k" V 14500 14150 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 14480 13900 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/28773/crcwce3.pdf" H 14550 13900 50  0001 C CNN
+F 4 "ERJ-3EKF1003V" H 5950 9150 50  0001 C CNN "Alternative"
+F 5 "RES 100 kOhms ±1% 0.1W Chip Resistor 0603 " H 5950 9150 50  0001 C CNN "Description"
+F 6 "none" H 5950 9150 50  0001 C CNN "Feed"
+F 7 "CRCW0603100KFKEA" H 5950 9150 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H 5950 9150 50  0001 C CNN "Manufacturer"
+F 9 "541-3950-2-ND" H 5950 9150 50  0001 C CNN "Digikey"
+F 10 "2122619" H 5950 9150 50  0001 C CNN "Farnell"
+F 11 "71-CRCW0603-100K-E3" H 5950 9150 50  0001 C CNN "Mouser"
+	1    14550 13900
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	14400 13900 14350 13900
+Wire Wire Line
+	14700 13900 15000 13900
+$Comp
+L power:GND #PWR017
+U 1 1 5AE5C890
+P 15000 13900
+F 0 "#PWR017" H 15000 13650 50  0001 C CNN
+F 1 "GND" V 15005 13772 50  0000 R CNN
+F 2 "" H 15000 13900 50  0001 C CNN
+F 3 "" H 15000 13900 50  0001 C CNN
+	1    15000 13900
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R41
+U 1 1 5AE5C89E
+P 14550 14100
+F 0 "R41" V 14500 13950 50  0000 C CNN
+F 1 "75k" V 14500 14300 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 14480 14100 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 14550 14100 50  0001 C CNN
+F 4 "ERJ-3EKF7502V" H 5950 9150 50  0001 C CNN "Alternative"
+F 5 "RES 75 kOhms ±1% 0.1W Chip Resistor 0603" H 5950 9150 50  0001 C CNN "Description"
+F 6 "none" H 5950 9150 50  0001 C CNN "Feed"
+F 7 "CRCW060375K0FKEA	" H 5950 9150 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H 5950 9150 50  0001 C CNN "Manufacturer"
+F 9 "541-75.0KHTR-ND" H 5950 9150 50  0001 C CNN "Digikey"
+F 10 "2138485" H 5950 9150 50  0001 C CNN "Farnell"
+F 11 "71-CRCW0603-75K-E3" H 5950 9150 50  0001 C CNN "Mouser"
+	1    14550 14100
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R44
+U 1 1 5AE5C8AD
+P 15050 14100
+F 0 "R44" V 14950 14000 50  0000 C CNN
+F 1 "0R" V 14950 14200 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 14980 14100 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 15050 14100 50  0001 C CNN
+F 4 "ERJ-3GEY0R00V" H 5950 9150 50  0001 C CNN "Alternative"
+F 5 "RES 0 Ohms Jumper 0.1W Chip Resistor 0603 " H 5950 9150 50  0001 C CNN "Description"
+F 6 "none" H 5950 9150 50  0001 C CNN "Feed"
+F 7 "CRCW06030000Z0EA" H 5950 9150 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H 5950 9150 50  0001 C CNN "Manufacturer"
+F 9 "541-0.0GTR-ND" H 5950 9150 50  0001 C CNN "Digikey"
+F 10 "1469739" H 5950 9150 50  0001 C CNN "Farnell"
+F 11 "71-CRCW0603-0-E3" H 5950 9150 50  0001 C CNN "Mouser"
+	1    15050 14100
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	14350 14100 14400 14100
+Wire Wire Line
+	14700 14100 14900 14100
+Wire Wire Line
+	15200 14100 15350 14100
+Text Label 15350 14100 2    50   ~ 0
+CTL
+$Comp
+L custom-lib:UCC24612 U1
+U 1 1 5AE5C8C0
+P 2450 14250
+F 0 "U1" H 2500 14300 50  0000 C CNN
+F 1 "UCC24612" H 2650 13800 50  0000 C CNN
+F 2 "Package_TO_SOT_SMD:SOT-23-5" H 2400 14200 50  0001 C CNN
+F 3 "http://www.ti.com/lit/gpn/ucc24612" H 2500 14300 50  0001 C CNN
+F 4 "High-Frequency Multi-Mode Synchronous Rectifier Controller 5-SOT-23" H -600 11550 50  0001 C CNN "Description"
+F 5 "Texas Instruments" H 2700 14500 50  0001 C CNN "Manufacturer"
+F 6 "UCC24612-1DBVR" H 2600 14400 50  0001 C CNN "MPN"
+F 7 "595-UCC24612-1DBVR" H 2900 14700 50  0001 C CNN "Mouser"
+F 8 "none" H -600 11550 50  0001 C CNN "Farnell"
+F 9 "UCC24612-1DBVR-ND" H 2800 14600 50  0001 C CNN "Digikey"
+F 10 "none" H 3100 14900 50  0001 C CNN "Alternative"
+F 11 "none" H 3200 15000 50  0001 C CNN "Feed"
+	1    2450 14250
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C2
+U 1 1 5AE5C8CF
+P 1900 14650
+F 0 "C2" H 1950 14750 50  0000 L CNN
+F 1 "2.2uF" H 1950 14550 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 1938 14500 50  0001 C CNN
+F 3 "https://product.tdk.com/info/en/catalog/datasheets/mlcc_commercial_general_en.pdf" H 1900 14650 50  0001 C CNN
+F 4 "08055C225KAT2A-ND" H -600 11550 50  0001 C CNN "Alternative"
+F 5 "CAP 2.2µF ±10% 50V Ceramic Capacitor X7R 0805 " H -600 11550 50  0001 C CNN "Description"
+F 6 "C2012X7R1H225K125AC" H -600 11550 50  0001 C CNN "MPN"
+F 7 "TDK" H -600 11550 50  0001 C CNN "Manufacturer"
+F 8 "445-5968-1-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 9 "2522083" H -600 11550 50  0001 C CNN "Farnell"
+F 10 "none" H -600 11550 50  0001 C CNN "Feed"
+F 11 "810-C2012X7R1H225K" H -600 11550 50  0001 C CNN "Mouser"
+	1    1900 14650
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C1
+U 1 1 5AE5C8DE
+P 1400 14650
+F 0 "C1" H 1450 14750 50  0000 L CNN
+F 1 "2.2uF" H 1450 14550 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 1438 14500 50  0001 C CNN
+F 3 "https://product.tdk.com/info/en/catalog/datasheets/mlcc_commercial_general_en.pdf" H 1400 14650 50  0001 C CNN
+F 4 "08055C225KAT2A-ND" H -600 11550 50  0001 C CNN "Alternative"
+F 5 "CAP 2.2µF ±10% 50V Ceramic Capacitor X7R 0805 " H -600 11550 50  0001 C CNN "Description"
+F 6 "C2012X7R1H225K125AC" H -600 11550 50  0001 C CNN "MPN"
+F 7 "TDK" H -600 11550 50  0001 C CNN "Manufacturer"
+F 8 "445-5968-1-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 9 "2522083" H -600 11550 50  0001 C CNN "Farnell"
+F 10 "none" H -600 11550 50  0001 C CNN "Feed"
+F 11 "810-C2012X7R1H225K" H -600 11550 50  0001 C CNN "Mouser"
+	1    1400 14650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1400 14500 1400 14350
+Wire Wire Line
+	1400 14350 2350 14350
+Wire Wire Line
+	1900 14500 1900 14450
+Wire Wire Line
+	1900 14450 2350 14450
+$Comp
+L power:GND #PWR01
+U 1 1 5AE5C8E9
+P 1650 14900
+F 0 "#PWR01" H 1650 14650 50  0001 C CNN
+F 1 "GND" H 1655 14727 50  0000 C CNN
+F 2 "" H 1650 14900 50  0001 C CNN
+F 3 "" H 1650 14900 50  0001 C CNN
+	1    1650 14900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1400 14800 1400 14850
+Wire Wire Line
+	1400 14850 1650 14850
+Wire Wire Line
+	1900 14850 1900 14800
+Wire Wire Line
+	1650 14900 1650 14850
+Connection ~ 1650 14850
+Wire Wire Line
+	1650 14850 1900 14850
+$Comp
+L Device:R R1
+U 1 1 5AE5C90F
+P 3300 14050
+F 0 "R1" H 3370 14096 50  0000 L CNN
+F 1 "100R" H 3370 14005 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 3230 14050 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 3300 14050 50  0001 C CNN
+F 4 "ERJ-3EKF1000V" H -600 11550 50  0001 C CNN "Alternative"
+F 5 "RES 100 Ohms ±1% 0.1W Chip Resistor 0603 " H -600 11550 50  0001 C CNN "Description"
+F 6 "none" H -600 11550 50  0001 C CNN "Feed"
+F 7 "CRCW0603100RFKEA" H -600 11550 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H -600 11550 50  0001 C CNN "Manufacturer"
+F 9 "541-3951-2-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "1469752" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "71-CRCW0603-100-E3" H -600 11550 50  0001 C CNN "Mouser"
+	1    3300 14050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3150 14350 3300 14350
+Wire Wire Line
+	3300 14350 3300 14200
+Wire Wire Line
+	3300 13900 3300 13700
+Wire Wire Line
+	3300 13700 3500 13700
+Wire Wire Line
+	3700 14000 3700 14450
+Wire Wire Line
+	3700 14450 3150 14450
+$Comp
+L Device:R R2
+U 1 1 5AE5C924
+P 3350 13400
+F 0 "R2" V 3200 13300 50  0000 C CNN
+F 1 "22R" V 3200 13550 50  0000 C CNN
+F 2 "Resistor_SMD:R_1206_3216Metric" V 3280 13400 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/20035/dcrcwe3.pdf" H 3350 13400 50  0001 C CNN
+F 4 "Vishay-Dale" V 3350 13400 50  0001 C CNN "Manufacturer"
+F 5 "CRCW120622R0JNEA" V 3350 13400 50  0001 C CNN "MPN"
+F 6 "RES 22 Ohms ±5% 0.25W Chip Resistor 1206 " V 3350 13400 50  0001 C CNN "Description"
+F 7 "none" V 3350 13400 50  0001 C CNN "Feed"
+F 8 "541-22ETR-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 9 "2413503" H -600 11550 50  0001 C CNN "Farnell"
+F 10 "71-CRCW1206J-22-E3" H -600 11550 50  0001 C CNN "Mouser"
+F 11 "ERJ-8ENF22R0V" H 650 12250 50  0001 C CNN "Alternative"
+	1    3350 13400
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C C3
+U 1 1 5AE5C933
+P 3850 13400
+F 0 "C3" V 3700 13250 50  0000 C CNN
+F 1 "220pF/250V" V 3700 13600 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 3888 13250 50  0001 C CNN
+F 3 "https://product.tdk.com/info/en/catalog/datasheets/mlcc_commercial_midvoltage_en.pdf" H 3850 13400 50  0001 C CNN
+F 4 "C1608C0G2E221J080AA" V 3850 13400 50  0001 C CNN "MPN"
+F 5 "TDK" V 3850 13400 50  0001 C CNN "Manufacturer"
+F 6 "CAP 220pF ±5% 250V Ceramic Capacitor C0G, NP0 0603" V 3850 13400 50  0001 C CNN "Description"
+F 7 "C0603C221JAGAC7867" V 3850 13400 50  0001 C CNN "Alternative"
+F 8 "none" V 3850 13400 50  0001 C CNN "Feed"
+F 9 "445-2316-2-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "none" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "810-C1608C0G2E221J" H -600 11550 50  0001 C CNN "Mouser"
+	1    3850 13400
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	3500 13400 3700 13400
+Wire Wire Line
+	3200 13400 3100 13400
+Wire Wire Line
+	3100 13400 3100 13700
+Wire Wire Line
+	3100 13700 3300 13700
+Connection ~ 3300 13700
+Wire Wire Line
+	4000 13400 4100 13400
+Wire Wire Line
+	4100 13400 4100 13700
+Wire Wire Line
+	4100 13700 3900 13700
+Wire Wire Line
+	3100 13700 2700 13700
+Connection ~ 3100 13700
+$Comp
+L Device:C C4
+U 1 1 5AE5C94D
+P 4300 13450
+F 0 "C4" H 4300 13550 50  0000 L CNN
+F 1 "33uF" H 4300 13350 50  0000 L CNN
+F 2 "Capacitor_SMD:C_1206_3216Metric" H 4338 13300 50  0001 C CNN
+F 3 "https://product.tdk.com/info/en/catalog/datasheets/mlcc_commercial_general_en.pdf" H 4300 13450 50  0001 C CNN
+F 4 "C3216X5R1E336M160AC" H 4300 13450 50  0001 C CNN "MPN"
+F 5 "TDK" H 4300 13450 50  0001 C CNN "Manufacturer"
+F 6 "CAP 33µF ±20% 25V Ceramic Capacitor X5R 1206 " H 4300 13450 50  0001 C CNN "Description"
+F 7 "C3216JB1E336M160AC" H 4300 13450 50  0001 C CNN "Alternative"
+F 8 "none" H 4300 13450 50  0001 C CNN "Feed"
+F 9 "445-8046-2-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "2525171" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "810-C3216X5R1E336M" H -600 11550 50  0001 C CNN "Mouser"
+	1    4300 13450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4100 13700 4300 13700
+Wire Wire Line
+	4300 13700 4300 13600
+Connection ~ 4100 13700
+Wire Wire Line
+	4300 13700 4700 13700
+Wire Wire Line
+	4700 13700 4700 13600
+Connection ~ 4300 13700
+Wire Wire Line
+	4300 13300 4300 13100
+Wire Wire Line
+	4300 13100 2700 13100
+Wire Wire Line
+	4700 13100 4700 13300
+Connection ~ 4300 13100
+$Comp
+L Device:L_Core_Iron L2
+U 1 1 5AE5C966
+P 4950 13100
+F 0 "L2" V 5050 13200 50  0000 C CNN
+F 1 "1uH" V 5050 12950 50  0000 C CNN
+F 2 "custom-lib:WURTH_7447462010" H 4950 13100 50  0001 C CNN
+F 3 "http://katalog.we-online.de/pbs/datasheet/7447462010.pdf" H 4950 13100 50  0001 C CNN
+F 4 "Inductor Unshielded Drum Core Ferrite 1μH 8A 0.006ohm TH" V 4950 13100 50  0001 C CNN "Description"
+F 5 "Wurth Elektronik" V 4950 13100 50  0001 C CNN "Manufacturer"
+F 6 "7447462010" V 4950 13100 50  0001 C CNN "MPN"
+F 7 "710-7447462010" H -600 11550 50  0001 C CNN "Mouser"
+F 8 "1848262" H -600 11550 50  0001 C CNN "Farnell"
+F 9 "732-2565-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "none" V 4950 13100 50  0001 C CNN "Alternative"
+F 11 "none" V 4950 13100 50  0001 C CNN "Feed"
+	1    4950 13100
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:L_Core_Iron L1
+U 1 1 5AE5C975
+P 4550 12900
+F 0 "L1" V 4650 13000 50  0000 C CNN
+F 1 "0.68uH" V 4650 12700 50  0000 C CNN
+F 2 "Inductor_SMD:L_1206_3216Metric" H 4550 12900 50  0001 C CNN
+F 3 "https://abracon.com/Magnetics/chips/AIML-1206.pdf" H 4550 12900 50  0001 C CNN
+F 4 "Abracon" V 4550 12900 50  0001 C CNN "Manufacturer"
+F 5 "680nH Shielded Multilayer Inductor 150mA 650mOhm 1206" V 4550 12900 50  0001 C CNN "Description"
+F 6 "AIML-1206-R68K-T" V 4550 12900 50  0001 C CNN "MPN"
+F 7 "none" V 4550 12900 50  0001 C CNN "Alternative"
+F 8 "none" V 4550 12900 50  0001 C CNN "Feed"
+F 9 "535-11689-2-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "none" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "815-AIML-1206-R68KT" H -600 11550 50  0001 C CNN "Mouser"
+	1    4550 12900
+	0    -1   -1   0   
+$EndComp
+Connection ~ 4700 13100
+Wire Wire Line
+	4700 13100 4800 13100
+Wire Wire Line
+	4300 13100 4700 13100
+$Comp
+L Device:C C6
+U 1 1 5AE5C987
+P 5200 13450
+F 0 "C6" H 5200 13550 50  0000 L CNN
+F 1 "10uF" H 5200 13350 50  0000 L CNN
+F 2 "Capacitor_SMD:C_1206_3216Metric" H 5238 13300 50  0001 C CNN
+F 3 "http://www.samsungsem.com/kr/support/product-search/mlcc/CL31B106KBHNNNE.jsp" H 5200 13450 50  0001 C CNN
+F 4 "CL31B106KBHNNNE" H 5200 13450 50  0001 C CNN "MPN"
+F 5 "Samsung" H 5200 13450 50  0001 C CNN "Manufacturer"
+F 6 "CAP 10µF ±10% 50V Ceramic Capacitor X7R 1206 " H 5200 13450 50  0001 C CNN "Description"
+F 7 "C3216X7R1V106M160AC" H 5200 13450 50  0001 C CNN "Alternative"
+F 8 "none" H 5200 13450 50  0001 C CNN "Feed"
+F 9 "1276-6767-2-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "none" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "none" H -600 11550 50  0001 C CNN "Mouser"
+	1    5200 13450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5200 13700 5200 13600
+Wire Wire Line
+	5200 13100 5200 13300
+Wire Wire Line
+	5100 13100 5200 13100
+Wire Wire Line
+	4700 13700 5200 13700
+Connection ~ 4700 13700
+Wire Wire Line
+	5650 13700 5650 13600
+Wire Wire Line
+	5650 13100 5650 13300
+Wire Wire Line
+	5200 13100 5650 13100
+Connection ~ 5200 13100
+Wire Wire Line
+	5200 13700 5650 13700
+Connection ~ 5200 13700
+$Comp
+L Device:CP C8
+U 1 1 5AE5C9A1
+P 6050 13450
+F 0 "C8" H 6050 13550 50  0000 L CNN
+F 1 "270uF" H 6050 13350 50  0000 L CNN
+F 2 "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm" H 6088 13300 50  0001 C CNN
+F 3 "https://industrial.panasonic.com/cdbs/www-data/pdf/AAB8000/AAB8000C265.pdf" H 6050 13450 50  0001 C CNN
+F 4 "25SEK270M" H 6050 13450 50  0001 C CNN "MPN"
+F 5 "Panasonic" H 6050 13450 50  0001 C CNN "Manufacturer"
+F 6 "CAP 270µF ±20% 25V Aluminum Polymer Capacitor Radial Lead" H 6050 13450 50  0001 C CNN "Description"
+F 7 "none" H 6050 13450 50  0001 C CNN "Feed"
+F 8 "P122624-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 9 "none" H -600 11550 50  0001 C CNN "Farnell"
+F 10 "667-25SEK270M" H -600 11550 50  0001 C CNN "Mouser"
+F 11 "none" H 650 12250 50  0001 C CNN "Alternative"
+	1    6050 13450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5650 13100 6050 13100
+Wire Wire Line
+	6050 13100 6050 13300
+Connection ~ 5650 13100
+Wire Wire Line
+	5650 13700 6050 13700
+Wire Wire Line
+	6050 13700 6050 13600
+Connection ~ 5650 13700
+Wire Wire Line
+	6500 13100 6500 13300
+Wire Wire Line
+	6500 13700 6500 13600
+Wire Wire Line
+	6950 13100 6950 13300
+Wire Wire Line
+	6950 13700 6950 13600
+Wire Wire Line
+	6050 13100 6500 13100
+Connection ~ 6050 13100
+Wire Wire Line
+	6500 13100 6950 13100
+Connection ~ 6500 13100
+Wire Wire Line
+	6050 13700 6500 13700
+Connection ~ 6050 13700
+Wire Wire Line
+	6500 13700 6950 13700
+Connection ~ 6500 13700
+$Comp
+L power:GND #PWR03
+U 1 1 5AE5C9BA
+P 6950 13800
+F 0 "#PWR03" H 6950 13550 50  0001 C CNN
+F 1 "GND" H 6955 13627 50  0000 C CNN
+F 2 "" H 6950 13800 50  0001 C CNN
+F 3 "" H 6950 13800 50  0001 C CNN
+	1    6950 13800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6950 13700 6950 13800
+Connection ~ 6950 13700
+Wire Wire Line
+	4300 13100 4300 12900
+Wire Wire Line
+	4300 12900 4400 12900
+Wire Wire Line
+	4700 12900 5200 12900
+Wire Wire Line
+	5200 12900 5200 13100
+$Comp
+L Device:R R10
+U 1 1 5AE5C9DE
+P 7500 13650
+F 0 "R10" H 7550 13700 50  0000 L CNN
+F 1 "10R" H 7550 13600 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 7430 13650 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/28773/crcwce3.pdf" H 7500 13650 50  0001 C CNN
+F 4 "ERJ-3EKF10R0V" H -600 11550 50  0001 C CNN "Alternative"
+F 5 "RES 10 Ohms ±1% 0.1W Chip Resistor 0603 " H -600 11550 50  0001 C CNN "Description"
+F 6 "none" H -600 11550 50  0001 C CNN "Feed"
+F 7 "CRCW060310R0FKEA" H -600 11550 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H -600 11550 50  0001 C CNN "Manufacturer"
+F 9 "541-3952-2-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "1469751" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "71-CRCW060310R0FKEAC" H -600 11550 50  0001 C CNN "Mouser"
+	1    7500 13650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7500 13400 7500 13500
+Wire Wire Line
+	7500 13800 7500 13900
+Wire Wire Line
+	7300 13100 6950 13100
+Connection ~ 6950 13100
+Wire Wire Line
+	7700 13100 7800 13100
+Wire Wire Line
+	7800 13100 7800 13700
+Wire Wire Line
+	7800 13700 8100 13700
+Wire Wire Line
+	7500 13900 8100 13900
+Text Label 8100 13700 2    50   ~ 0
+GDNS
+Text Label 8100 13900 2    50   ~ 0
+GDNG
+$Comp
+L Device:R R11
+U 1 1 5AE5C9F7
+P 7500 14250
+F 0 "R11" H 7550 14300 50  0000 L CNN
+F 1 "1k" H 7550 14200 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 7430 14250 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/28773/crcwce3.pdf" H 7500 14250 50  0001 C CNN
+F 4 "ERJ-3EKF1001V" H -600 11550 50  0001 C CNN "Alternative"
+F 5 "RES 1 kOhms ±1% 0.1W Chip Resistor 0603 " H -600 11550 50  0001 C CNN "Description"
+F 6 "none" H -600 11550 50  0001 C CNN "Feed"
+F 7 "CRCW06031K00FKEA" H -600 11550 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H -600 11550 50  0001 C CNN "Manufacturer"
+F 9 "541-3949-2-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "2122366" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "71-CRCW0603-1.0K-E3" H -600 11550 50  0001 C CNN "Mouser"
+	1    7500 14250
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C12
+U 1 1 5AE5CA06
+P 7500 14650
+F 0 "C12" H 7500 14750 50  0000 L CNN
+F 1 "0.01uF" H 7500 14550 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 7538 14500 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 7500 14650 50  0001 C CNN
+F 4 "GCM188R71H103KA37D" H -600 11550 50  0001 C CNN "Alternative"
+F 5 " CAP 0.01µF ±10% 50V Ceramic Capacitor X7R 0603 " H -600 11550 50  0001 C CNN "Description"
+F 6 "none" H -600 11550 50  0001 C CNN "Feed"
+F 7 "GRM188R71H103KA01D" H -600 11550 50  0001 C CNN "MPN"
+F 8 "Murata" H -600 11550 50  0001 C CNN "Manufacturer"
+F 9 "490-1512-2-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "2462748" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "81-GRM39X103K50D" H -600 11550 50  0001 C CNN "Mouser"
+	1    7500 14650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7500 13900 7500 14100
+Connection ~ 7500 13900
+Wire Wire Line
+	7500 14500 7500 14400
+$Comp
+L power:GND #PWR04
+U 1 1 5AE5CA10
+P 7500 14900
+F 0 "#PWR04" H 7500 14650 50  0001 C CNN
+F 1 "GND" H 7505 14727 50  0000 C CNN
+F 2 "" H 7500 14900 50  0001 C CNN
+F 3 "" H 7500 14900 50  0001 C CNN
+	1    7500 14900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7500 14800 7500 14900
+$Comp
+L Device:R R14
+U 1 1 5AE5CA1F
+P 8150 13350
+F 0 "R14" H 8080 13304 50  0000 R CNN
+F 1 "24.9R" H 8080 13395 50  0000 R CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 8080 13350 50  0001 C CNN
+F 3 "http://www.yageo.com/documents/recent/PYu-RC_Group_51_RoHS_L_9.pdf" H 8150 13350 50  0001 C CNN
+F 4 "ERJ-3EKF24R9V" H -600 11550 50  0001 C CNN "Alternative"
+F 5 "RES 24.9 Ohms ±1% 0.1W Chip Resistor 0603 " H -600 11550 50  0001 C CNN "Description"
+F 6 "none" H -600 11550 50  0001 C CNN "Feed"
+F 7 "RC0603FR-0724R9L" H -600 11550 50  0001 C CNN "MPN"
+F 8 "Yageo America" H -600 11550 50  0001 C CNN "Manufacturer"
+F 9 "311-24.9HRTR-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "2413690" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "603-RC0603FR-0724R9L" H -600 11550 50  0001 C CNN "Mouser"
+	1    8150 13350
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:R R17
+U 1 1 5AE5CA2E
+P 8400 13100
+F 0 "R17" V 8300 13000 50  0000 C CNN
+F 1 "0.005R" V 8300 13300 50  0000 C CNN
+F 2 "Resistor_SMD:R_1206_3216Metric" V 8330 13100 50  0001 C CNN
+F 3 "http://www.vishay.com/docs/30100/wsl.pdf" H 8400 13100 50  0001 C CNN
+F 4 "ERJ-MP2KF5M0U" H -600 11550 50  0001 C CNN "Alternative"
+F 5 "RES 5 mOhms ±1% 0.25W Chip Resistor 1206 " H -600 11550 50  0001 C CNN "Description"
+F 6 "none" H -600 11550 50  0001 C CNN "Feed"
+F 7 "WSL12065L000FEA" H -600 11550 50  0001 C CNN "MPN"
+F 8 "Vishay-Dale" H -600 11550 50  0001 C CNN "Manufacturer"
+F 9 "WSLC-.005TR-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "1862009" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "71-WSL12065L000FEA" H -600 11550 50  0001 C CNN "Mouser"
+	1    8400 13100
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	7800 13100 8150 13100
+Connection ~ 7800 13100
+Wire Wire Line
+	8150 13200 8150 13100
+Connection ~ 8150 13100
+Wire Wire Line
+	8150 13100 8250 13100
+Wire Wire Line
+	8150 13500 8650 13500
+Wire Wire Line
+	8550 13100 8650 13100
+$Comp
+L Device:C C16
+U 1 1 5AE5CA44
+P 8650 13300
+F 0 "C16" H 8700 13400 50  0000 L CNN
+F 1 "0.33uF" H 8700 13200 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 8688 13150 50  0001 C CNN
+F 3 "https://product.tdk.com/info/en/catalog/datasheets/mlcc_commercial_general_en.pdf" H 8650 13300 50  0001 C CNN
+F 4 "none" H -600 11550 50  0001 C CNN "Alternative"
+F 5 "CAP 0.33µF ±10% 50V Ceramic Capacitor X7R 0603 " H -600 11550 50  0001 C CNN "Description"
+F 6 "none" H -600 11550 50  0001 C CNN "Feed"
+F 7 "C1608X7R1H334K080AC" H -600 11550 50  0001 C CNN "MPN"
+F 8 "TDK" H -600 11550 50  0001 C CNN "Manufacturer"
+F 9 "445-5950-2-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "2346907" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "810-C1608X7R1H334K" H -600 11550 50  0001 C CNN "Mouser"
+	1    8650 13300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8650 13450 8650 13500
+Wire Wire Line
+	8650 13150 8650 13100
+$Comp
+L Device:D_Schottky D5
+U 1 1 5AE5CA55
+P 9200 13300
+F 0 "D5" V 9100 13400 50  0000 L CNN
+F 1 "B340A-13-F" V 9300 13350 50  0000 L CNN
+F 2 "Diode_SMD:D_SMA" H 9200 13300 50  0001 C CNN
+F 3 "https://www.diodes.com/assets/Datasheets/ds30891.pdf" H 9200 13300 50  0001 C CNN
+F 4 "CMSH3-40MA TR13" H -600 11550 50  0001 C CNN "Alternative"
+F 5 "Diode Schottky 40V 3A SMA" H -600 11550 50  0001 C CNN "Description"
+F 6 "none" H -600 11550 50  0001 C CNN "Feed"
+F 7 "B340A-13-F " H -600 11550 50  0001 C CNN "MPN"
+F 8 "Diodes Incorporated" H -600 11550 50  0001 C CNN "Manufacturer"
+F 9 "B340A-FDITR-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "1843668" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "621-B340A-F" H -600 11550 50  0001 C CNN "Mouser"
+	1    9200 13300
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	8650 13100 9200 13100
+Wire Wire Line
+	9200 13100 9200 13150
+Connection ~ 8650 13100
+$Comp
+L power:GND #PWR06
+U 1 1 5AE5CA5F
+P 9200 13750
+F 0 "#PWR06" H 9200 13500 50  0001 C CNN
+F 1 "GND" H 9205 13577 50  0000 C CNN
+F 2 "" H 9200 13750 50  0001 C CNN
+F 3 "" H 9200 13750 50  0001 C CNN
+	1    9200 13750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9200 13450 9200 13500
+$Comp
+L Device:C C20
+U 1 1 5AE5CA6E
+P 9850 13300
+F 0 "C20" H 9900 13400 50  0000 L CNN
+F 1 "6.8uF" H 9900 13200 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 9888 13150 50  0001 C CNN
+F 3 "https://product.tdk.com/info/en/catalog/datasheets/mlcc_commercial_general_en.pdf" H 9850 13300 50  0001 C CNN
+F 4 "none" H -600 11550 50  0001 C CNN "Alternative"
+F 5 "none" H -600 11550 50  0001 C CNN "Feed"
+F 6 "CAP 6.8µF ±10% 25V Ceramic Capacitor X5R 0805 " H -600 11550 50  0001 C CNN "Description"
+F 7 "C2012X5R1E685K125AC" H -600 11550 50  0001 C CNN "MPN"
+F 8 "TDK" H -600 11550 50  0001 C CNN "Manufacturer"
+F 9 "445-5982-2-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "2526259" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "810-C2012X5R1E685K" H -600 11550 50  0001 C CNN "Mouser"
+	1    9850 13300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9200 13100 9850 13100
+Wire Wire Line
+	9850 13100 9850 13150
+Connection ~ 9200 13100
+Wire Wire Line
+	9200 13500 9850 13500
+Wire Wire Line
+	9850 13500 9850 13450
+Connection ~ 9200 13500
+Wire Wire Line
+	9200 13500 9200 13750
+Wire Wire Line
+	9850 13100 10100 13100
+Connection ~ 9850 13100
+Text Label 10100 13100 2    50   ~ 0
+VBUS
+$Comp
+L Connector:USB_C_Receptacle J3
+U 1 1 5AE5CA87
+P 17000 13350
+F 0 "J3" H 16571 13291 50  0000 R CNN
+F 1 "USB_C_Receptacle" H 16571 13200 50  0000 R CNN
+F 2 "Connector_USB:USB_C_Receptacle_Amphenol_12401548E4-2A" H 17150 13350 50  0001 C CNN
+F 3 "https://www.amphenolcanada.com/ProductSearch/drawings/AC/12401548E4%232A.pdf" H 17150 13350 50  0001 C CNN
+F 4 "Connector Receptacle USB Type C R/A" H 5950 8700 50  0001 C CNN "Description"
+F 5 "Amphenol" H 5950 8700 50  0001 C CNN "Manufacturer"
+F 6 "12401548E4#2A" H 5950 8700 50  0001 C CNN "MPN"
+F 7 "523-12401548E4#2A" H 5950 8700 50  0001 C CNN "Mouser"
+F 8 "2564554" H 5950 8700 50  0001 C CNN "Farnell"
+F 9 "12401548E4#2ATR-ND" H 5950 8700 50  0001 C CNN "Digikey"
+F 10 "1054500101" H 5950 8700 50  0001 C CNN "Alternative"
+F 11 "NO" H 5950 8700 50  0001 C CNN "Feed"
+	1    17000 13350
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Device:D_TVS_ALT D9
+U 1 1 5AE5CA96
+P 10850 14650
+F 0 "D9" V 10804 14729 50  0000 L CNN
+F 1 "TPD1E05U06QDPYRQ" V 10895 14729 50  0000 L CNN
+F 2 "custom-lib:X1SON2" H 10850 14650 50  0001 C CNN
+F 3 "http://www.ti.com/lit/ds/symlink/tpd1e05u06-q1.pdf" H 10850 14650 50  0001 C CNN
+F 4 "Automotive 1-Channel Ultra-Low-Capacitance IEC ESD Protection Diode DPY0002A (X1SON-2)" H 7000 9250 50  0001 C CNN "Description"
+F 5 "Texas Instrument" H 7000 9250 50  0001 C CNN "Manufacturer"
+F 6 "TPD1E05U06QDPYRQ1" H 7000 9250 50  0001 C CNN "MPN"
+F 7 "595-PD1E05U06QDPYRQ1" H 7000 9250 50  0001 C CNN "Mouser"
+F 8 "none" H 7000 9250 50  0001 C CNN "Farnell"
+F 9 "296-47863-2-ND" H 7000 9250 50  0001 C CNN "Digikey"
+F 10 "none" H 7000 9250 50  0001 C CNN "Alternative"
+F 11 "none" H 7000 9250 50  0001 C CNN "Feed"
+	1    10850 14650
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	10850 14500 10850 14250
+Wire Wire Line
+	10850 14250 10550 14250
+$Comp
+L power:GND #PWR09
+U 1 1 5AE5CA9F
+P 10850 14950
+F 0 "#PWR09" H 10850 14700 50  0001 C CNN
+F 1 "GND" H 10855 14777 50  0000 C CNN
+F 2 "" H 10850 14950 50  0001 C CNN
+F 3 "" H 10850 14950 50  0001 C CNN
+	1    10850 14950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10850 14800 10850 14950
+Text Label 10550 14250 0    50   ~ 0
+CC2
+Wire Wire Line
+	16300 12050 16300 12150
+Wire Wire Line
+	16300 12350 16400 12350
+Wire Wire Line
+	16400 12150 16300 12150
+Connection ~ 16300 12150
+Wire Wire Line
+	16300 12150 16300 12250
+Wire Wire Line
+	16400 12250 16300 12250
+Connection ~ 16300 12250
+Wire Wire Line
+	16300 12250 16300 12350
+Text Label 16150 12050 0    50   ~ 0
+VBUS
+$Comp
+L power:GND #PWR020
+U 1 1 5AE5CAB5
+P 17100 15050
+F 0 "#PWR020" H 17100 14800 50  0001 C CNN
+F 1 "GND" H 17105 14877 50  0000 C CNN
+F 2 "" H 17100 15050 50  0001 C CNN
+F 3 "" H 17100 15050 50  0001 C CNN
+	1    17100 15050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	16900 14950 16900 15000
+Wire Wire Line
+	16900 15000 17000 15000
+Wire Wire Line
+	17300 15000 17300 14950
+Wire Wire Line
+	17000 14950 17000 15000
+Connection ~ 17000 15000
+Wire Wire Line
+	17000 15000 17100 15000
+Wire Wire Line
+	17100 14950 17100 15000
+Connection ~ 17100 15000
+Wire Wire Line
+	17100 15000 17200 15000
+Wire Wire Line
+	17200 14950 17200 15000
+Connection ~ 17200 15000
+Wire Wire Line
+	17200 15000 17300 15000
+Wire Wire Line
+	17100 15050 17100 15000
+$Comp
+L Device:C C45
+U 1 1 5AE5CAD0
+P 15900 12650
+F 0 "C45" V 15950 12450 50  0000 L CNN
+F 1 "560pF" V 15950 12700 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 15938 12500 50  0001 C CNN
+F 3 "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/capacitor/mlcc/c02e.ashx" H 15900 12650 50  0001 C CNN
+F 4 "CAP 560pF ±10% 100V Ceramic Capacitor X7R 0603" H 5950 8700 50  0001 C CNN "Description"
+F 5 "Murata" H 5950 8700 50  0001 C CNN "Manufacturer"
+F 6 "GRM188R72A561KA01D" H 5950 8700 50  0001 C CNN "MPN"
+F 7 "81-GRM188R72A561KA1D" H 5950 8700 50  0001 C CNN "Mouser"
+F 8 "none" H 5950 8700 50  0001 C CNN "Farnell"
+F 9 "490-1468-2-ND" H 5950 8700 50  0001 C CNN "Digikey"
+F 10 "C0603C561K1RAC7867" H 5950 8700 50  0001 C CNN "Alternative"
+F 11 "NO" H 5950 8700 50  0001 C CNN "Feed"
+	1    15900 12650
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	16050 12650 16400 12650
+Text Label 16150 12650 0    50   ~ 0
+CC2
+$Comp
+L power:GND #PWR019
+U 1 1 5AE5CAD9
+P 15650 12650
+F 0 "#PWR019" H 15650 12400 50  0001 C CNN
+F 1 "GND" V 15655 12522 50  0000 R CNN
+F 2 "" H 15650 12650 50  0001 C CNN
+F 3 "" H 15650 12650 50  0001 C CNN
+	1    15650 12650
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	15650 12650 15750 12650
+$Comp
+L Device:C C5
+U 1 1 5AE5CAEA
+P 4700 13450
+F 0 "C5" H 4700 13550 50  0000 L CNN
+F 1 "33uF" H 4700 13350 50  0000 L CNN
+F 2 "Capacitor_SMD:C_1206_3216Metric" H 4738 13300 50  0001 C CNN
+F 3 "https://product.tdk.com/info/en/catalog/datasheets/mlcc_commercial_general_en.pdf" H 4700 13450 50  0001 C CNN
+F 4 "C3216X5R1E336M160AC" H 4700 13450 50  0001 C CNN "MPN"
+F 5 "TDK" H 4700 13450 50  0001 C CNN "Manufacturer"
+F 6 "CAP 33µF ±20% 25V Ceramic Capacitor X5R 1206 " H 4700 13450 50  0001 C CNN "Description"
+F 7 "C3216JB1E336M160AC" H 4700 13450 50  0001 C CNN "Alternative"
+F 8 "none" H 4700 13450 50  0001 C CNN "Feed"
+F 9 "445-8046-2-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "2525171" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "810-C3216X5R1E336M" H -600 11550 50  0001 C CNN "Mouser"
+	1    4700 13450
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C7
+U 1 1 5AE5CAF9
+P 5650 13450
+F 0 "C7" H 5650 13550 50  0000 L CNN
+F 1 "10uF" H 5650 13350 50  0000 L CNN
+F 2 "Capacitor_SMD:C_1206_3216Metric" H 5688 13300 50  0001 C CNN
+F 3 "http://www.samsungsem.com/kr/support/product-search/mlcc/CL31B106KBHNNNE.jsp" H 5650 13450 50  0001 C CNN
+F 4 "CL31B106KBHNNNE" H 5650 13450 50  0001 C CNN "MPN"
+F 5 "Samsung" H 5650 13450 50  0001 C CNN "Manufacturer"
+F 6 "CAP 10µF ±10% 50V Ceramic Capacitor X7R 1206 " H 5650 13450 50  0001 C CNN "Description"
+F 7 "C3216X7R1V106M160AC" H 5650 13450 50  0001 C CNN "Alternative"
+F 8 "none" H 5650 13450 50  0001 C CNN "Feed"
+F 9 "1276-6767-2-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "none" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "none" H -600 11550 50  0001 C CNN "Mouser"
+	1    5650 13450
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:CP C9
+U 1 1 5AE5CB08
+P 6500 13450
+F 0 "C9" H 6500 13550 50  0000 L CNN
+F 1 "270uF" H 6500 13350 50  0000 L CNN
+F 2 "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm" H 6538 13300 50  0001 C CNN
+F 3 "https://industrial.panasonic.com/cdbs/www-data/pdf/AAB8000/AAB8000C265.pdf" H 6500 13450 50  0001 C CNN
+F 4 "25SEK270M" H 6500 13450 50  0001 C CNN "MPN"
+F 5 "Panasonic" H 6500 13450 50  0001 C CNN "Manufacturer"
+F 6 "CAP 270µF ±20% 25V Aluminum Polymer Capacitor Radial Lead" H 6500 13450 50  0001 C CNN "Description"
+F 7 "none" H 6500 13450 50  0001 C CNN "Alternative"
+F 8 "none" H 6500 13450 50  0001 C CNN "Feed"
+F 9 "P122624-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "none" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "667-25SEK270M" H -600 11550 50  0001 C CNN "Mouser"
+	1    6500 13450
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:CP C10
+U 1 1 5AE5CB17
+P 6950 13450
+F 0 "C10" H 6950 13550 50  0000 L CNN
+F 1 "270uF" H 6950 13350 50  0000 L CNN
+F 2 "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm" H 6988 13300 50  0001 C CNN
+F 3 "https://industrial.panasonic.com/cdbs/www-data/pdf/AAB8000/AAB8000C265.pdf" H 6950 13450 50  0001 C CNN
+F 4 "25SEK270M" H 6950 13450 50  0001 C CNN "MPN"
+F 5 "Panasonic" H 6950 13450 50  0001 C CNN "Manufacturer"
+F 6 "CAP 270µF ±20% 25V Aluminum Polymer Capacitor Radial Lead" H 6950 13450 50  0001 C CNN "Description"
+F 7 "none" H 6950 13450 50  0001 C CNN "Alternative"
+F 8 "none" H 6950 13450 50  0001 C CNN "Feed"
+F 9 "P122624-ND" H -600 11550 50  0001 C CNN "Digikey"
+F 10 "none" H -600 11550 50  0001 C CNN "Farnell"
+F 11 "667-25SEK270M" H -600 11550 50  0001 C CNN "Mouser"
+	1    6950 13450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3150 14550 4100 14550
+Wire Wire Line
+	8650 13500 8650 13700
+Wire Wire Line
+	8650 13700 8350 13700
+Connection ~ 8650 13500
+Text Label 8350 13700 0    50   ~ 0
+ISNS
+Text Label 13150 13900 0    50   ~ 0
+Vaux
+$Comp
+L power:GND #PWR011
+U 1 1 5AE5CB25
+P 11800 13800
+F 0 "#PWR011" H 11800 13550 50  0001 C CNN
+F 1 "GND" H 11805 13627 50  0000 C CNN
+F 2 "" H 11800 13800 50  0001 C CNN
+F 3 "" H 11800 13800 50  0001 C CNN
+	1    11800 13800
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	11850 13800 11800 13800
+Connection ~ 11850 13800
+Wire Wire Line
+	1300 14350 1400 14350
+Connection ~ 1400 14350
+Text HLabel 2700 13100 0    50   Input ~ 0
+S
+Text HLabel 2700 13700 0    50   Input ~ 0
+F
+Text HLabel 1300 14350 0    50   Input ~ 0
+Vo
+Text Label 1400 14350 0    50   ~ 0
+Vo
+Text Label 6950 13100 0    50   ~ 0
+Vo
+Text Label 13150 14100 0    50   ~ 0
+Vo
+Text GLabel 15350 14100 2    50   Input ~ 0
+CTL
+$Comp
+L Device:Q_NMOS_SGD Q1
+U 1 1 5AFE7C2B
+P 3700 13800
+F 0 "Q1" V 3950 13800 50  0000 C CNN
+F 1 "BSC093N15NS5ATMA" V 3700 13300 50  0000 C CNN
+F 2 "Package_SON:VSONP-8-1EP_5x6_P1.27mm" H 3900 13900 50  0001 C CNN
+F 3 "https://www.infineon.com/dgdl/Infineon-BSC093N15NS5-DS-v02_00-EN.pdf?fileId=5546d462503812bb01507033a3fa1175" H 3700 13800 50  0001 C CNN
+F 4 "BSC110N15NS5ATMA1" H -1400 11650 50  0001 C CNN "Alternative"
+F 5 "MOSFET N-CH 150V 87A PG-TDSON-8" H -1400 11650 50  0001 C CNN "Description"
+F 6 "BSC093N15NS5ATMA1TR-ND" H -1400 11650 50  0001 C CNN "Digikey"
+F 7 "2725814" H -1400 11650 50  0001 C CNN "Farnell"
+F 8 "none" H -1400 11650 50  0001 C CNN "Feed"
+F 9 "BSC093N15NS5ATMA1	" H -1400 11650 50  0001 C CNN "MPN"
+F 10 "Infineon Technologies" H -1400 11650 50  0001 C CNN "Manufacturer"
+F 11 "726-BSC093N15NS5ATMA" H -1400 11650 50  0001 C CNN "Mouser"
+	1    3700 13800
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:Q_NMOS_SGD Q5
+U 1 1 5AFE969D
+P 7500 13200
+F 0 "Q5" V 7843 13200 50  0000 C CNN
+F 1 "CSD17578Q3" V 7752 13200 50  0000 C CNN
+F 2 "custom-lib:VSONP-8-1EP_3.3x3.3_P0.65mm" H 7700 13300 50  0001 C CNN
+F 3 "http://www.ti.com/lit/ds/symlink/csd17578q3a.pdf" H 7500 13200 50  0001 C CNN
+F 4 "MOSFET N-CH 30V 14A DNH0008A (VSONP-8)" H 1150 10950 50  0001 C CNN "Description"
+F 5 "Texas Instruments" H 1150 10950 50  0001 C CNN "Manufacturer"
+F 6 "CSD17578Q3A" H 1150 10950 50  0001 C CNN "MPN"
+F 7 "595-CSD17578Q3A" H 1150 10950 50  0001 C CNN "Mouser"
+F 8 "none" H 1150 10950 50  0001 C CNN "Farnell"
+F 9 "296-39997-2-ND" H 1150 10950 50  0001 C CNN "Digikey"
+F 10 "none" H 1150 10950 50  0001 C CNN "Alternative"
+F 11 "none" H 1150 10950 50  0001 C CNN "Feed"
+	1    7500 13200
+	0    -1   -1   0   
+$EndComp
+NoConn ~ 16400 12550
+NoConn ~ 16400 13150
+NoConn ~ 16400 12950
+NoConn ~ 16400 13350
+NoConn ~ 16400 13650
+NoConn ~ 16400 13750
+NoConn ~ 16400 13950
+NoConn ~ 16400 14050
+NoConn ~ 16400 14350
+NoConn ~ 16400 14550
+NoConn ~ 16400 14250
+NoConn ~ 16400 14650
+NoConn ~ 16400 13450
+$Comp
+L power:PWR_FLAG #FLG012
+U 1 1 5B30CF3A
+P 13400 13700
+F 0 "#FLG012" H 13400 13775 50  0001 C CNN
+F 1 "PWR_FLAG" H 13400 13874 50  0000 C CNN
+F 2 "" H 13400 13700 50  0001 C CNN
+F 3 "~" H 13400 13700 50  0001 C CNN
+	1    13400 13700
+	1    0    0    -1  
+$EndComp
+Connection ~ 13400 13700
+Wire Wire Line
+	13400 13700 13150 13700
+$Comp
+L power:PWR_FLAG #FLG01
+U 1 1 5B31317E
+P 1400 14350
+F 0 "#FLG01" H 1400 14425 50  0001 C CNN
+F 1 "PWR_FLAG" H 1400 14524 50  0000 C CNN
+F 2 "" H 1400 14350 50  0001 C CNN
+F 3 "~" H 1400 14350 50  0001 C CNN
+	1    1400 14350
+	1    0    0    -1  
+$EndComp
+NoConn ~ 13550 14600
+NoConn ~ 16400 12850
+NoConn ~ 16400 13050
+Wire Wire Line
+	4100 13700 4100 14550
+Connection ~ 16300 12050
+Wire Wire Line
+	16300 12050 16150 12050
+Wire Wire Line
+	16400 12050 16300 12050
+Wire Notes Line width 20
+	18550 11450 18550 15800
+Wire Notes Line width 20
+	18550 15800 800  15800
+Wire Notes Line width 20
+	800  15800 800  11450
+Wire Notes Line width 20
+	800  11450 18550 11450
+Text Notes 950  11850 0    197  ~ 39
+CONTROL BOARD
+Wire Notes Line width 20
+	18550 11100 18550 850 
+Wire Notes Line width 20
+	18550 850  800  850 
+Wire Notes Line width 20
+	800  850  800  11100
+Wire Notes Line width 20
+	800  11100 18550 11100
+Text Notes 1000 1300 0    197  ~ 39
+MAIN BOARD
+$EndSCHEMATC

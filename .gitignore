@@ -1,0 +1,16 @@
+# Python / KiCad caches
+__pycache__/
+*.pyc
+fp-info-cache
+
+# stage5: third-party git clones of the open-source boards (~1 GB, not used by the code;
+# the prepared boards are in open_boards/train, validate and test) and source archives
+MasterThesis/stage5/open_boards/downloads/
+MasterThesis/stage5/Raw_Circuits/*.zip
+
+# stage5: intermediate model checkpoints (final_model.zip of every run is kept)
+MasterThesis/stage5/code/multicircuit/runs/**/checkpoints/
+
+# stage4: training outputs (4.6 GB)
+MasterThesis/stage4_updated_comments/code/outputs_buck_ppo_dynamic/
+MasterThesis/stage4_updated_comments/code/outputs_boost_ppo_dynamic/

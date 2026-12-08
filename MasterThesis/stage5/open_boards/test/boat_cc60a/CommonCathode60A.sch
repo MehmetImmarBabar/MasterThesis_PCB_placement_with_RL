@@ -1,0 +1,845 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A3 16535 11693
+encoding utf-8
+Sheet 1 1
+Title "60A Common Cathode Addon Latching Relay Board"
+Date "2020-07-09"
+Rev "1"
+Comp "Rugludallur"
+Comment1 "www.dallur.com"
+Comment2 "boatcontrol@dallur.com"
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L power:GND #PWR0101
+U 1 1 E1098DA6
+P 5600 5100
+AR Path="/E1098DA6" Ref="#PWR0101"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DA6" Ref="#PWR?"  Part="1" 
+AR Path="/E171B338/E1098DA6" Ref="#PWR?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DA6" Ref="#PWR05001"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DA6" Ref="#PWR?"  Part="1" 
+F 0 "#PWR0101" H 5600 4850 50  0001 C CNN
+F 1 "GND" H 5800 5100 50  0000 R CNN
+F 2 "" H 5600 5100 50  0001 C CNN
+F 3 "" H 5600 5100 50  0001 C CNN
+	1    5600 5100
+	0    1    1    0   
+$EndComp
+$Comp
+L power:GND #PWR0102
+U 1 1 E1098DAC
+P 6650 5100
+AR Path="/E1098DAC" Ref="#PWR0102"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DAC" Ref="#PWR?"  Part="1" 
+AR Path="/E171B338/E1098DAC" Ref="#PWR?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DAC" Ref="#PWR05002"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DAC" Ref="#PWR?"  Part="1" 
+F 0 "#PWR0102" H 6650 4850 50  0001 C CNN
+F 1 "GND" H 6850 5100 50  0000 R CNN
+F 2 "" H 6650 5100 50  0001 C CNN
+F 3 "" H 6650 5100 50  0001 C CNN
+	1    6650 5100
+	0    1    1    0   
+$EndComp
+$Comp
+L power:GND #PWR0103
+U 1 1 E1098DB2
+P 7700 5100
+AR Path="/E1098DB2" Ref="#PWR0103"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DB2" Ref="#PWR?"  Part="1" 
+AR Path="/E171B338/E1098DB2" Ref="#PWR?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DB2" Ref="#PWR05003"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DB2" Ref="#PWR?"  Part="1" 
+F 0 "#PWR0103" H 7700 4850 50  0001 C CNN
+F 1 "GND" H 7900 5100 50  0000 R CNN
+F 2 "" H 7700 5100 50  0001 C CNN
+F 3 "" H 7700 5100 50  0001 C CNN
+	1    7700 5100
+	0    1    1    0   
+$EndComp
+$Comp
+L power:GND #PWR0104
+U 1 1 E1098DB8
+P 8750 5100
+AR Path="/E1098DB8" Ref="#PWR0104"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DB8" Ref="#PWR?"  Part="1" 
+AR Path="/E171B338/E1098DB8" Ref="#PWR?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DB8" Ref="#PWR05004"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DB8" Ref="#PWR?"  Part="1" 
+F 0 "#PWR0104" H 8750 4850 50  0001 C CNN
+F 1 "GND" H 8950 5100 50  0000 R CNN
+F 2 "" H 8750 5100 50  0001 C CNN
+F 3 "" H 8750 5100 50  0001 C CNN
+	1    8750 5100
+	0    1    1    0   
+$EndComp
+$Comp
+L power:GND #PWR0105
+U 1 1 E1098DC4
+P 10850 5100
+AR Path="/E1098DC4" Ref="#PWR0105"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DC4" Ref="#PWR?"  Part="1" 
+AR Path="/E171B338/E1098DC4" Ref="#PWR?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DC4" Ref="#PWR05006"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DC4" Ref="#PWR?"  Part="1" 
+F 0 "#PWR0105" H 10850 4850 50  0001 C CNN
+F 1 "GND" H 11050 5100 50  0000 R CNN
+F 2 "" H 10850 5100 50  0001 C CNN
+F 3 "" H 10850 5100 50  0001 C CNN
+	1    10850 5100
+	0    1    1    0   
+$EndComp
+$Comp
+L power:GND #PWR0106
+U 1 1 E1098DCA
+P 11900 5100
+AR Path="/E1098DCA" Ref="#PWR0106"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DCA" Ref="#PWR?"  Part="1" 
+AR Path="/E171B338/E1098DCA" Ref="#PWR?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DCA" Ref="#PWR05007"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DCA" Ref="#PWR?"  Part="1" 
+F 0 "#PWR0106" H 11900 4850 50  0001 C CNN
+F 1 "GND" H 12100 5100 50  0000 R CNN
+F 2 "" H 11900 5100 50  0001 C CNN
+F 3 "" H 11900 5100 50  0001 C CNN
+	1    11900 5100
+	0    1    1    0   
+$EndComp
+$Comp
+L power:GND #PWR0107
+U 1 1 E1098DD0
+P 12950 5100
+AR Path="/E1098DD0" Ref="#PWR0107"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DD0" Ref="#PWR?"  Part="1" 
+AR Path="/E171B338/E1098DD0" Ref="#PWR?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DD0" Ref="#PWR05008"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DD0" Ref="#PWR?"  Part="1" 
+F 0 "#PWR0107" H 12950 4850 50  0001 C CNN
+F 1 "GND" H 13150 5100 50  0000 R CNN
+F 2 "" H 12950 5100 50  0001 C CNN
+F 3 "" H 12950 5100 50  0001 C CNN
+	1    12950 5100
+	0    1    1    0   
+$EndComp
+$Comp
+L BoatControl:TBL008V-1000-08BE J103
+U 1 1 E1098DD9
+P 9700 6400
+AR Path="/E1098DD9" Ref="J103"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DD9" Ref="J?"  Part="1" 
+AR Path="/E171B338/E1098DD9" Ref="J?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DD9" Ref="J5003"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DD9" Ref="J?"  Part="1" 
+F 0 "J103" V 9546 5972 50  0000 R CNN
+F 1 "TBL008V-1000-08BE" V 9800 6850 50  0000 R CNN
+F 2 "CUI_TBL008V-1000-08BE" H 9700 6400 50  0001 L BNN
+F 3 "CUI" H 9700 6400 50  0001 L BNN
+F 4 "31.3mm" H 9700 6400 50  0001 L BNN "Field4"
+F 5 "Manufacturer recommendations" H 9700 6400 50  0001 L BNN "Field5"
+F 6 "" H 9700 6400 50  0001 L BNN "Field6"
+	1    9700 6400
+	0    1    1    0   
+$EndComp
+$Comp
+L BoatControl:TBL008V-1000-08BE J102
+U 1 1 E1098DE2
+P 9700 3850
+AR Path="/E1098DE2" Ref="J102"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DE2" Ref="J?"  Part="1" 
+AR Path="/E171B338/E1098DE2" Ref="J?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DE2" Ref="J5001"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DE2" Ref="J?"  Part="1" 
+F 0 "J102" V 9546 3422 50  0000 R CNN
+F 1 "TBL008V-1000-08BE" V 9800 4300 50  0000 R CNN
+F 2 "CUI_TBL008V-1000-08BE" H 9700 3850 50  0001 L BNN
+F 3 "CUI" H 9700 3850 50  0001 L BNN
+F 4 "31.3mm" H 9700 3850 50  0001 L BNN "Field4"
+F 5 "Manufacturer recommendations" H 9700 3850 50  0001 L BNN "Field5"
+F 6 "" H 9700 3850 50  0001 L BNN "Field6"
+	1    9700 3850
+	0    1    -1   0   
+$EndComp
+$Comp
+L BoatControl:EW60-1A3-CL12D04 K102
+U 1 1 E1098DE8
+P 7150 5050
+AR Path="/E1098DE8" Ref="K102"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DE8" Ref="K?"  Part="1" 
+AR Path="/E171B338/E1098DE8" Ref="K?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DE8" Ref="K5001"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DE8" Ref="K?"  Part="1" 
+F 0 "K102" V 7200 4900 50  0000 L CNN
+F 1 "EW60-1A3-CL12D04" V 6950 4650 50  0000 L CNN
+F 2 "BoatControl:TE_2071366-2" H 7150 5450 50  0001 L BNN
+F 3 "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EW60_Datasheet_07042016&DocType=DS&DocLang=English" H 8150 5550 50  0001 L BNN
+	1    7150 5050
+	0    1    1    0   
+$EndComp
+$Comp
+L BoatControl:EW60-1A3-CL12D04 K104
+U 1 1 E1098DF4
+P 9250 5050
+AR Path="/E1098DF4" Ref="K104"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DF4" Ref="K?"  Part="1" 
+AR Path="/E171B338/E1098DF4" Ref="K?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DF4" Ref="K5002"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DF4" Ref="K?"  Part="1" 
+F 0 "K104" V 9300 4900 50  0000 L CNN
+F 1 "EW60-1A3-CL12D04" V 9050 4650 50  0000 L CNN
+F 2 "BoatControl:TE_2071366-2" H 9250 5450 50  0001 L BNN
+F 3 "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EW60_Datasheet_07042016&DocType=DS&DocLang=English" H 10250 5550 50  0001 L BNN
+	1    9250 5050
+	0    1    1    0   
+$EndComp
+$Comp
+L BoatControl:EW60-1A3-CL12D04 K106
+U 1 1 E1098E00
+P 11350 5050
+AR Path="/E1098E00" Ref="K106"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098E00" Ref="K?"  Part="1" 
+AR Path="/E171B338/E1098E00" Ref="K?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098E00" Ref="K5003"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098E00" Ref="K?"  Part="1" 
+F 0 "K106" V 11400 4900 50  0000 L CNN
+F 1 "EW60-1A3-CL12D04" V 11150 4650 50  0000 L CNN
+F 2 "BoatControl:TE_2071366-2" H 11350 5450 50  0001 L BNN
+F 3 "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EW60_Datasheet_07042016&DocType=DS&DocLang=English" H 12350 5550 50  0001 L BNN
+	1    11350 5050
+	0    1    1    0   
+$EndComp
+$Comp
+L BoatControl:EW60-1A3-CL12D04 K108
+U 1 1 E1098E0C
+P 13450 5050
+AR Path="/E1098E0C" Ref="K108"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098E0C" Ref="K?"  Part="1" 
+AR Path="/E171B338/E1098E0C" Ref="K?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098E0C" Ref="K5004"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098E0C" Ref="K?"  Part="1" 
+F 0 "K108" V 13500 4900 50  0000 L CNN
+F 1 "EW60-1A3-CL12D04" V 13250 4600 50  0000 L CNN
+F 2 "BoatControl:TE_2071366-2" H 13450 5450 50  0001 L BNN
+F 3 "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EW60_Datasheet_07042016&DocType=DS&DocLang=English" H 14450 5550 50  0001 L BNN
+	1    13450 5050
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	9400 4250 6150 4250
+Wire Wire Line
+	6100 4650 6150 4650
+Connection ~ 6150 4650
+Wire Wire Line
+	6200 4650 6150 4650
+Wire Wire Line
+	9500 4250 9500 4300
+Wire Wire Line
+	9500 4300 7200 4300
+Wire Wire Line
+	7200 4300 7200 4650
+Wire Wire Line
+	7150 4650 7200 4650
+Connection ~ 7200 4650
+Wire Wire Line
+	7250 4650 7200 4650
+Wire Wire Line
+	8200 4650 8250 4650
+Wire Wire Line
+	8300 4650 8250 4650
+Connection ~ 8250 4650
+Wire Wire Line
+	9600 4250 9600 4350
+Wire Wire Line
+	9600 4350 8250 4350
+Wire Wire Line
+	9700 4250 9700 4400
+Wire Wire Line
+	9700 4400 9300 4400
+Wire Wire Line
+	9300 4400 9300 4650
+Wire Wire Line
+	9250 4650 9300 4650
+Connection ~ 9300 4650
+Wire Wire Line
+	9350 4650 9300 4650
+Wire Wire Line
+	10100 4250 13500 4250
+Wire Wire Line
+	13500 4250 13500 4650
+Wire Wire Line
+	13550 4650 13500 4650
+Connection ~ 13500 4650
+Wire Wire Line
+	13500 4650 13450 4650
+Wire Wire Line
+	10000 4250 10000 4300
+Wire Wire Line
+	10000 4300 12450 4300
+Wire Wire Line
+	12500 4650 12450 4650
+Connection ~ 12450 4650
+Wire Wire Line
+	12400 4650 12450 4650
+Wire Wire Line
+	11400 4650 11450 4650
+Wire Wire Line
+	11400 4650 11350 4650
+Connection ~ 11400 4650
+Wire Wire Line
+	11400 4650 11400 4350
+Wire Wire Line
+	11400 4350 9900 4350
+Wire Wire Line
+	9900 4350 9900 4250
+Wire Wire Line
+	10350 4400 9800 4400
+Wire Wire Line
+	9800 4400 9800 4250
+Wire Wire Line
+	10350 4650 10400 4650
+Connection ~ 10350 4650
+Wire Wire Line
+	10350 4650 10300 4650
+Wire Wire Line
+	9350 5550 9300 5550
+Wire Wire Line
+	9250 5550 9300 5550
+Connection ~ 9300 5550
+Wire Wire Line
+	10350 5550 10400 5550
+Wire Wire Line
+	10300 5550 10350 5550
+Connection ~ 10350 5550
+Wire Wire Line
+	13550 5550 13500 5550
+Wire Wire Line
+	13450 5550 13500 5550
+Connection ~ 13500 5550
+Wire Wire Line
+	13500 5550 13500 6000
+Wire Wire Line
+	13500 6000 10100 6000
+Wire Wire Line
+	6100 5550 6150 5550
+Wire Wire Line
+	6200 5550 6150 5550
+Connection ~ 6150 5550
+Wire Wire Line
+	6150 5550 6150 6000
+Wire Wire Line
+	6150 6000 9400 6000
+Wire Wire Line
+	7150 5550 7200 5550
+Wire Wire Line
+	7250 5550 7200 5550
+Connection ~ 7200 5550
+Wire Wire Line
+	7200 5550 7200 5950
+Wire Wire Line
+	7200 5950 9500 5950
+Wire Wire Line
+	9500 5950 9500 6000
+Wire Wire Line
+	8200 5550 8250 5550
+Wire Wire Line
+	8300 5550 8250 5550
+Connection ~ 8250 5550
+Wire Wire Line
+	8250 5900 9600 5900
+Wire Wire Line
+	9600 5900 9600 6000
+Wire Wire Line
+	8250 5550 8250 5900
+Wire Wire Line
+	9300 5550 9300 5850
+Wire Wire Line
+	9300 5850 9700 5850
+Wire Wire Line
+	9700 5850 9700 6000
+Wire Wire Line
+	12500 5550 12450 5550
+Wire Wire Line
+	12400 5550 12450 5550
+Connection ~ 12450 5550
+Wire Wire Line
+	12450 5550 12450 5950
+Wire Wire Line
+	12450 5950 10000 5950
+Wire Wire Line
+	10000 5950 10000 6000
+Wire Wire Line
+	9900 6000 9900 5900
+Wire Wire Line
+	9900 5900 11400 5900
+Wire Wire Line
+	11400 5900 11400 5550
+Wire Wire Line
+	11450 5550 11400 5550
+Connection ~ 11400 5550
+Wire Wire Line
+	11350 5550 11400 5550
+Wire Wire Line
+	10350 5850 9800 5850
+Wire Wire Line
+	9800 5850 9800 6000
+Wire Wire Line
+	10350 5550 10350 5850
+Wire Wire Line
+	6850 5450 6850 5600
+Wire Wire Line
+	6850 4800 6850 4600
+Wire Wire Line
+	8950 4800 8950 4500
+Wire Wire Line
+	8950 5450 8950 5700
+Wire Wire Line
+	11050 5450 11050 6650
+Wire Wire Line
+	11050 4800 11050 3600
+Wire Wire Line
+	13150 5450 13150 6750
+$Comp
+L power:GND #PWR0108
+U 1 1 5F4F4DC8
+P 9800 5100
+AR Path="/5F4F4DC8" Ref="#PWR0108"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/5F4F4DC8" Ref="#PWR?"  Part="1" 
+AR Path="/E171B338/5F4F4DC8" Ref="#PWR?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/5F4F4DC8" Ref="#PWR05005"  Part="1" 
+AR Path="/601318CC/5F80BAC6/5F4F4DC8" Ref="#PWR?"  Part="1" 
+F 0 "#PWR0108" H 9800 4850 50  0001 C CNN
+F 1 "GND" H 10000 5100 50  0000 R CNN
+F 2 "" H 9800 5100 50  0001 C CNN
+F 3 "" H 9800 5100 50  0001 C CNN
+	1    9800 5100
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	13150 3500 13150 4800
+$Comp
+L Mechanical:MountingHole H103
+U 1 1 E1098E86
+P 4750 4950
+AR Path="/E1098E86" Ref="H103"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098E86" Ref="H?"  Part="1" 
+AR Path="/E171B338/E1098E86" Ref="H?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098E86" Ref="H5002"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098E86" Ref="H?"  Part="1" 
+F 0 "H103" H 4850 4996 50  0000 L CNN
+F 1 "MountingHole" H 4850 4905 50  0000 L CNN
+F 2 "MountingHole:MountingHole_3mm" H 4750 4950 50  0001 C CNN
+F 3 "~" H 4750 4950 50  0001 C CNN
+	1    4750 4950
+	1    0    0    -1  
+$EndComp
+$Comp
+L Mechanical:MountingHole H104
+U 1 1 E1098E80
+P 4750 5300
+AR Path="/E1098E80" Ref="H104"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098E80" Ref="H?"  Part="1" 
+AR Path="/E171B338/E1098E80" Ref="H?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098E80" Ref="H5004"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098E80" Ref="H?"  Part="1" 
+F 0 "H104" H 4850 5346 50  0000 L CNN
+F 1 "MountingHole" H 4850 5255 50  0000 L CNN
+F 2 "MountingHole:MountingHole_3mm" H 4750 5300 50  0001 C CNN
+F 3 "~" H 4750 5300 50  0001 C CNN
+	1    4750 5300
+	1    0    0    -1  
+$EndComp
+$Comp
+L Mechanical:MountingHole H102
+U 1 1 E1098E7A
+P 2450 5300
+AR Path="/E1098E7A" Ref="H102"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098E7A" Ref="H?"  Part="1" 
+AR Path="/E171B338/E1098E7A" Ref="H?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098E7A" Ref="H5003"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098E7A" Ref="H?"  Part="1" 
+F 0 "H102" H 2550 5346 50  0000 L CNN
+F 1 "MountingHole" H 2550 5255 50  0000 L CNN
+F 2 "MountingHole:MountingHole_3mm" H 2450 5300 50  0001 C CNN
+F 3 "~" H 2450 5300 50  0001 C CNN
+	1    2450 5300
+	-1   0    0    1   
+$EndComp
+$Comp
+L Mechanical:MountingHole H101
+U 1 1 E1098E74
+P 2450 4950
+AR Path="/E1098E74" Ref="H101"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098E74" Ref="H?"  Part="1" 
+AR Path="/E171B338/E1098E74" Ref="H?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098E74" Ref="H5001"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098E74" Ref="H?"  Part="1" 
+F 0 "H101" H 2550 4996 50  0000 L CNN
+F 1 "MountingHole" H 2550 4905 50  0000 L CNN
+F 2 "MountingHole:MountingHole_3mm" H 2450 4950 50  0001 C CNN
+F 3 "~" H 2450 4950 50  0001 C CNN
+	1    2450 4950
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	4550 4700 5800 4700
+$Comp
+L BoatControl:EW60-1A3-CL12D04 K107
+U 1 1 E1098E06
+P 12400 5150
+AR Path="/E1098E06" Ref="K107"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098E06" Ref="K?"  Part="1" 
+AR Path="/E171B338/E1098E06" Ref="K?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098E06" Ref="K5008"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098E06" Ref="K?"  Part="1" 
+F 0 "K107" V 12450 5000 50  0000 L CNN
+F 1 "EW60-1A3-CL12D04" V 12200 4750 50  0000 L CNN
+F 2 "BoatControl:TE_2071366-2" H 12400 5550 50  0001 L BNN
+F 3 "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EW60_Datasheet_07042016&DocType=DS&DocLang=English" H 13400 5650 50  0001 L BNN
+	1    12400 5150
+	0    1    -1   0   
+$EndComp
+Wire Wire Line
+	12450 4300 12450 4650
+Wire Wire Line
+	12100 3550 12100 4750
+$Comp
+L BoatControl:EW60-1A3-CL12D04 K105
+U 1 1 E1098DFA
+P 10300 5150
+AR Path="/E1098DFA" Ref="K105"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DFA" Ref="K?"  Part="1" 
+AR Path="/E171B338/E1098DFA" Ref="K?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DFA" Ref="K5007"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DFA" Ref="K?"  Part="1" 
+F 0 "K105" V 10350 5000 50  0000 L CNN
+F 1 "EW60-1A3-CL12D04" V 10100 4750 50  0000 L CNN
+F 2 "BoatControl:TE_2071366-2" H 10300 5550 50  0001 L BNN
+F 3 "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EW60_Datasheet_07042016&DocType=DS&DocLang=English" H 11300 5650 50  0001 L BNN
+	1    10300 5150
+	0    1    -1   0   
+$EndComp
+Wire Wire Line
+	10350 4400 10350 4650
+Wire Wire Line
+	10000 4450 10000 4750
+$Comp
+L BoatControl:EW60-1A3-CL12D04 K103
+U 1 1 E1098DEE
+P 8200 5150
+AR Path="/E1098DEE" Ref="K103"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098DEE" Ref="K?"  Part="1" 
+AR Path="/E171B338/E1098DEE" Ref="K?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098DEE" Ref="K5006"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098DEE" Ref="K?"  Part="1" 
+F 0 "K103" V 8250 5000 50  0000 L CNN
+F 1 "EW60-1A3-CL12D04" V 8000 4750 50  0000 L CNN
+F 2 "BoatControl:TE_2071366-2" H 8200 5550 50  0001 L BNN
+F 3 "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EW60_Datasheet_07042016&DocType=DS&DocLang=English" H 9200 5650 50  0001 L BNN
+	1    8200 5150
+	0    1    -1   0   
+$EndComp
+Wire Wire Line
+	8250 4350 8250 4650
+Wire Wire Line
+	7900 4550 7900 4750
+$Comp
+L BoatControl:EW60-1A3-CL12D04 K101
+U 1 1 E1098E92
+P 6100 5150
+AR Path="/E1098E92" Ref="K101"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098E92" Ref="K?"  Part="1" 
+AR Path="/E171B338/E1098E92" Ref="K?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098E92" Ref="K5005"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098E92" Ref="K?"  Part="1" 
+F 0 "K101" V 6150 5000 50  0000 L CNN
+F 1 "EW60-1A3-CL12D04" V 5900 4750 50  0000 L CNN
+F 2 "BoatControl:TE_2071366-2" H 6100 5550 50  0001 L BNN
+F 3 "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EW60_Datasheet_07042016&DocType=DS&DocLang=English" H 7100 5650 50  0001 L BNN
+F 4 "TE Connectivit" V 6100 5150 50  0001 C CNN "Manufacturer"
+	1    6100 5150
+	0    1    -1   0   
+$EndComp
+Wire Wire Line
+	5800 4700 5800 4750
+Wire Wire Line
+	6150 4250 6150 4650
+Wire Wire Line
+	5800 5400 5800 5500
+Wire Wire Line
+	7900 5400 7900 5650
+Wire Wire Line
+	10000 5400 10000 5750
+Wire Wire Line
+	12100 5400 12100 6700
+Wire Wire Line
+	2750 5350 2850 5350
+Connection ~ 2750 5350
+Wire Wire Line
+	2650 5350 2750 5350
+Wire Wire Line
+	2850 5350 2950 5350
+Connection ~ 2850 5350
+Wire Wire Line
+	2950 4850 2850 4850
+Wire Wire Line
+	2850 4850 2750 4850
+Connection ~ 2850 4850
+Wire Wire Line
+	2750 4850 2650 4850
+Connection ~ 2750 4850
+$Comp
+L Connector_Generic:Conn_02x20_Odd_Even J101
+U 1 1 E1098E6E
+P 3650 5050
+AR Path="/E1098E6E" Ref="J101"  Part="1" 
+AR Path="/E0EE2714/E107FCD3/E1098E6E" Ref="J?"  Part="1" 
+AR Path="/E171B338/E1098E6E" Ref="J?"  Part="1" 
+AR Path="/E171B33C/5F80BAC6/E1098E6E" Ref="J5002"  Part="1" 
+AR Path="/601318CC/5F80BAC6/E1098E6E" Ref="J?"  Part="1" 
+F 0 "J101" V 3746 3963 50  0000 R CNN
+F 1 "Conn_02x20_Odd_Even Header" V 3700 5500 50  0000 R CNN
+F 2 "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical" H 3650 5050 50  0001 C CNN
+F 3 "~" H 3650 5050 50  0001 C CNN
+	1    3650 5050
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	4550 4700 4550 4850
+Wire Wire Line
+	3050 6750 3050 5350
+Wire Wire Line
+	3050 5350 3050 4850
+Connection ~ 3050 5350
+Wire Wire Line
+	3150 3500 3150 4850
+Wire Wire Line
+	3150 4850 3150 5350
+Connection ~ 3150 4850
+Wire Wire Line
+	3150 3500 13150 3500
+Wire Wire Line
+	3050 6750 13150 6750
+Wire Wire Line
+	3250 6700 3250 5350
+Wire Wire Line
+	3250 5350 3250 4850
+Connection ~ 3250 5350
+Wire Wire Line
+	3250 6700 12100 6700
+Wire Wire Line
+	3350 3550 3350 4850
+Wire Wire Line
+	3350 5350 3350 4850
+Connection ~ 3350 4850
+Wire Wire Line
+	3350 3550 12100 3550
+Wire Wire Line
+	3450 5350 3450 6650
+Wire Wire Line
+	3450 5350 3450 4850
+Connection ~ 3450 5350
+Wire Wire Line
+	3450 6650 11050 6650
+Wire Wire Line
+	3550 4850 3550 3600
+Wire Wire Line
+	3550 3600 11050 3600
+Wire Wire Line
+	3650 5750 3650 5350
+Wire Wire Line
+	3650 5350 3650 4850
+Connection ~ 3650 5350
+Wire Wire Line
+	3550 5350 3550 4850
+Connection ~ 3550 4850
+Wire Wire Line
+	3650 5750 10000 5750
+Wire Wire Line
+	3750 4450 3750 4850
+Wire Wire Line
+	3750 5350 3750 4850
+Connection ~ 3750 4850
+Wire Wire Line
+	3750 4450 10000 4450
+Wire Wire Line
+	3850 5700 3850 5350
+Wire Wire Line
+	3850 5350 3850 4850
+Connection ~ 3850 5350
+Wire Wire Line
+	3850 5700 8950 5700
+Wire Wire Line
+	3950 4500 3950 4850
+Wire Wire Line
+	3950 5350 3950 4850
+Connection ~ 3950 4850
+Wire Wire Line
+	4050 5650 4050 5350
+Wire Wire Line
+	4050 5350 4050 4850
+Connection ~ 4050 5350
+Wire Wire Line
+	4050 5650 7900 5650
+Wire Wire Line
+	4150 4550 4150 4850
+Wire Wire Line
+	4150 4850 4150 5350
+Connection ~ 4150 4850
+Wire Wire Line
+	4150 4550 7900 4550
+Wire Wire Line
+	4250 5600 4250 5350
+Wire Wire Line
+	4250 5350 4250 4850
+Connection ~ 4250 5350
+Wire Wire Line
+	4250 5600 6850 5600
+Wire Wire Line
+	4350 4600 4350 4850
+Wire Wire Line
+	4350 4850 4350 5350
+Connection ~ 4350 4850
+Wire Wire Line
+	4450 5500 4450 5350
+Wire Wire Line
+	4450 5350 4450 4850
+Connection ~ 4450 5350
+Wire Wire Line
+	4450 5500 5800 5500
+Wire Wire Line
+	4550 4850 4550 5350
+Connection ~ 4550 4850
+Wire Wire Line
+	2650 4850 2650 5350
+Connection ~ 2650 4850
+Connection ~ 2650 5350
+$Comp
+L power:GND #PWR05009
+U 1 1 60E5FB29
+P 2650 5350
+AR Path="/E171B33C/5F80BAC6/60E5FB29" Ref="#PWR05009"  Part="1" 
+AR Path="/601318CC/5F80BAC6/60E5FB29" Ref="#PWR?"  Part="1" 
+AR Path="/60E5FB29" Ref="#PWR0109"  Part="1" 
+F 0 "#PWR0109" H 2650 5100 50  0001 C CNN
+F 1 "GND" H 2655 5177 50  0000 C CNN
+F 2 "" H 2650 5350 50  0001 C CNN
+F 3 "" H 2650 5350 50  0001 C CNN
+	1    2650 5350
+	1    0    0    -1  
+$EndComp
+Text Label 7200 4400 0    50   ~ 0
+K2_IN
+Text Label 6150 4400 0    50   ~ 0
+K1_IN
+Text Label 8250 4600 0    50   ~ 0
+K3_IN
+Text Label 9300 4600 0    50   ~ 0
+K4_IN
+Text Label 10350 4600 0    50   ~ 0
+K5_IN
+Text Label 11400 4600 0    50   ~ 0
+K6_IN
+Text Label 12450 4600 0    50   ~ 0
+K7_IN
+Text Label 13500 4600 0    50   ~ 0
+K8_IN
+Text Label 6150 5900 0    50   ~ 0
+K1_OUT
+Text Label 7200 5900 0    50   ~ 0
+K2_OUT
+Text Label 8250 5850 0    50   ~ 0
+K3_OUT
+Text Label 9300 5700 0    50   ~ 0
+K4_OUT
+Text Label 10350 5700 0    50   ~ 0
+K5_OUT
+Text Label 11400 5700 0    50   ~ 0
+K6_OUT
+Text Label 12450 5700 0    50   ~ 0
+K7_OUT
+Text Label 13500 5700 0    50   ~ 0
+K8_OUT
+Text Label 6850 5550 2    50   ~ 0
+K2_COIL_OFF
+Text Label 7900 5550 2    50   ~ 0
+K3_COIL_OFF
+Text Label 8950 5550 2    50   ~ 0
+K4_COIL_OFF
+Text Label 6850 4750 2    50   ~ 0
+K2_COIL_ON
+Text Label 7900 4750 2    50   ~ 0
+K3_COIL_ON
+Text Label 8950 4750 2    50   ~ 0
+K4_COIL_ON
+Text Label 10000 4750 2    50   ~ 0
+K5_COIL_ON
+Text Label 10000 5550 2    50   ~ 0
+K5_COIL_OFF
+Text Label 11050 5550 2    50   ~ 0
+K6_COIL_OFF
+Text Label 11050 4750 2    50   ~ 0
+K6_COIL_ON
+Text Label 12100 5550 2    50   ~ 0
+K7_COIL_OFF
+Text Label 12100 4750 2    50   ~ 0
+K7_COIL_ON
+Text Label 13150 4750 2    50   ~ 0
+K8_COIL_ON
+Text Label 13150 5550 2    50   ~ 0
+K8_COIL_OFF
+Text Label 5800 4700 2    50   ~ 0
+K1_COIL_ON
+Text Label 5800 5500 2    50   ~ 0
+K1_COIL_OFF
+$Comp
+L BoatControl:LOGO_ANT G102
+U 1 1 5FEDC7A5
+P 11400 10700
+F 0 "G102" H 11400 10370 60  0001 C CNN
+F 1 "LOGO_ANT" H 11400 11030 60  0001 C CNN
+F 2 "BoatControl:Ant_Logo_SilkScreen" H 11400 10700 50  0001 C CNN
+F 3 "" H 11400 10700 50  0001 C CNN
+	1    11400 10700
+	1    0    0    -1  
+$EndComp
+$Comp
+L BoatControl:LOGO_RUGLUDALLUR G101
+U 1 1 5FEDF965
+P 10550 10650
+F 0 "G101" H 10550 10340 60  0001 C CNN
+F 1 "LOGO_RUGLUDALLUR" H 10550 10960 60  0001 C CNN
+F 2 "BoatControl:Rugludallur-Logo_SilkScreen" H 10550 10650 50  0001 C CNN
+F 3 "" H 10550 10650 50  0001 C CNN
+	1    10550 10650
+	1    0    0    -1  
+$EndComp
+$Comp
+L Graphic:Logo_Open_Hardware_Large LOGO102
+U 1 1 5FEE13EB
+P 9600 10700
+F 0 "LOGO102" H 9600 11200 50  0001 C CNN
+F 1 "Logo_Open_Hardware_Large" H 9600 10300 50  0001 C CNN
+F 2 "Symbol:OSHW-Logo2_24.3x20mm_SilkScreen" H 9600 10700 50  0001 C CNN
+F 3 "~" H 9600 10700 50  0001 C CNN
+	1    9600 10700
+	1    0    0    -1  
+$EndComp
+$Comp
+L Graphic:Logo_Open_Hardware_Large LOGO101
+U 1 1 5FEE2062
+P 8650 10700
+F 0 "LOGO101" H 8650 11200 50  0001 C CNN
+F 1 "Logo_Open_Hardware_Large" H 8650 10300 50  0001 C CNN
+F 2 "Symbol:KiCad-Logo2_20mm_SilkScreen" H 8650 10700 50  0001 C CNN
+F 3 "~" H 8650 10700 50  0001 C CNN
+	1    8650 10700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6850 4600 4350 4600
+Wire Wire Line
+	8950 4500 3950 4500
+$EndSCHEMATC

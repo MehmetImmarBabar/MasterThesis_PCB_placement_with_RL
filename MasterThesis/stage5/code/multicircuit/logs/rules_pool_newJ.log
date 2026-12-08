@@ -1,0 +1,18 @@
+[rules] pool for 14 boards in 375s -> C:\Users\ekung\Desktop\KU Lueven\Master Thesis\github\MasterThesis_PCB_placement_with_RL\MasterThesis\stage5\code\multicircuit\results\rules\pool_newJ.pkl
+board             old J vs old SA new J vs old SA new J vs NEW SA   best NEW-SA layout vs expert (new J)
+stm32                        0.77            1.00            0.77   3.746 vs 4.596
+stimulator                   0.77            0.77            0.46   4.916 vs 5.715
+anavi_flex                   0.15            0.92            0.46   3.534 vs 5.085
+anavi_infrared               0.46            0.69            0.31   5.566 vs 6.820
+nucleo2usb                   0.31            0.92            0.46   7.406 vs 8.350
+nuco_v                       0.92            1.00            0.46   3.076 vs 3.833
+ilda_dac                     1.00            1.00            0.46   2.614 vs 3.258
+open_smartwatch              0.30            1.00            0.42   4.511 vs 5.128
+anavi_light                  0.46            0.92            0.46   4.967 vs 6.146
+anavi_light_ctrl             0.46            0.38            0.31   5.509 vs 6.335
+driverino_bldc               0.46            0.31            0.15   2.500 vs 7.733
+boat_cc60a                   0.62            0.54            0.15   4.651 vs 5.379
+boat_relay30a                1.00            1.00            0.46   3.010 vs 3.441
+buck12                       0.38            0.38            0.31   5.600 vs 6.501
+mean fit                     0.56            0.86            0.46
+mean check                   0.62            0.56            0.27

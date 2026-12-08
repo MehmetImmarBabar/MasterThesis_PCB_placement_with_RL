@@ -1,0 +1,12 @@
+{
+  "wall_s": 3871.3,
+  "timesteps": 500000,
+  "steps_per_s": 129.2,
+  "n_envs": 8,
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cpu_count": 16,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "device": "cuda",
+  "torch": "2.5.1+cu121",
+  "python": "3.11.3"
+}

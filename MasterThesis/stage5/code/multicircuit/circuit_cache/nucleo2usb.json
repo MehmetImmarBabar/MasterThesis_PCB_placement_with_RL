@@ -1,0 +1,4101 @@
+{
+ "name": "nucleo2usb",
+ "topology": "shield",
+ "description": "USB OTG shield for NUCLEO-64 (power switches, ESD)",
+ "source_sch": "",
+ "source_pcb": "..\\open_boards\\train\\nucleo2usb\\Nucleo2USB_prep.kicad_pcb",
+ "expert": false,
+ "component_data": {
+  "board": {
+   "width_mm": 70.05,
+   "height_mm": 53.05,
+   "origin_x_mm": 84.975,
+   "origin_y_mm": 104.975
+  },
+  "components": {
+   "C5": {
+    "ref": "C5",
+    "value": "0.1uF",
+    "footprint": "SMD-0603C",
+    "footprint_full": "SMD-CMN:SMD-0603C",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "+5V0": "1",
+     "AGND": "2"
+    },
+    "net_pin_roles": {
+     "+5V0": "",
+     "AGND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "+5V0",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "+5V0",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "U3": {
+    "ref": "U3",
+    "value": "ESDAxxSC6",
+    "footprint": "SOT-23-6",
+    "footprint_full": "SMD-SOT:SOT-23-6",
+    "footprint_lib": "SMD-SOT",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.76,
+     "x_max": 1.76,
+     "y_min": -1.96,
+     "y_max": 1.96,
+     "width": 3.52,
+     "height": 3.92,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGFS_DN": "1",
+     "AGND": "5",
+     "OTGFS_VBUS": "3",
+     "OTGFS_ID": "4",
+     "OTGFS_DP": "6"
+    },
+    "net_pin_roles": {
+     "OTGFS_DN": "",
+     "AGND": "",
+     "OTGFS_VBUS": "",
+     "OTGFS_ID": "",
+     "OTGFS_DP": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGFS_DN",
+     "area_mm2": 0.6,
+     "width_mm": 0.6,
+     "height_mm": 1.0,
+     "x_offset": -0.95,
+     "y_offset": 1.2
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGFS_DN",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.95,
+      "y_offset": 1.2
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.0,
+      "y_offset": 1.2
+     },
+     {
+      "number": "3",
+      "net": "OTGFS_VBUS",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.95,
+      "y_offset": 1.2
+     },
+     {
+      "number": "4",
+      "net": "OTGFS_ID",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.95,
+      "y_offset": -1.2
+     },
+     {
+      "number": "5",
+      "net": "AGND",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.0,
+      "y_offset": -1.2
+     },
+     {
+      "number": "6",
+      "net": "OTGFS_DP",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.95,
+      "y_offset": -1.2
+     }
+    ]
+   },
+   "U4": {
+    "ref": "U4",
+    "value": "ESDAxxSC6",
+    "footprint": "SOT-23-6",
+    "footprint_full": "SMD-SOT:SOT-23-6",
+    "footprint_lib": "SMD-SOT",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.76,
+     "x_max": 1.76,
+     "y_min": -1.96,
+     "y_max": 1.96,
+     "width": 3.52,
+     "height": 3.92,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGHS_DN": "1",
+     "AGND": "5",
+     "OTGHS_VBUS": "3",
+     "OTGHS_ID": "4",
+     "OTGHS_DP": "6"
+    },
+    "net_pin_roles": {
+     "OTGHS_DN": "",
+     "AGND": "",
+     "OTGHS_VBUS": "",
+     "OTGHS_ID": "",
+     "OTGHS_DP": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGHS_DN",
+     "area_mm2": 0.6,
+     "width_mm": 0.6,
+     "height_mm": 1.0,
+     "x_offset": -0.95,
+     "y_offset": 1.2
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGHS_DN",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.95,
+      "y_offset": 1.2
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.0,
+      "y_offset": 1.2
+     },
+     {
+      "number": "3",
+      "net": "OTGHS_VBUS",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.95,
+      "y_offset": 1.2
+     },
+     {
+      "number": "4",
+      "net": "OTGHS_ID",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.95,
+      "y_offset": -1.2
+     },
+     {
+      "number": "5",
+      "net": "AGND",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.0,
+      "y_offset": -1.2
+     },
+     {
+      "number": "6",
+      "net": "OTGHS_DP",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.95,
+      "y_offset": -1.2
+     }
+    ]
+   },
+   "X1": {
+    "ref": "X1",
+    "value": "USB-OTG",
+    "footprint": "AMP10118194-0001LF",
+    "footprint_full": "CONNECTORS:AMP10118194-0001LF",
+    "footprint_lib": "CONNECTORS",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.389,
+     "x_max": 2.361,
+     "y_min": 4.042,
+     "y_max": 4.192,
+     "width": 4.75,
+     "height": 0.15,
+     "x_offset": -0.014,
+     "y_offset": 4.117,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGFS_VBUS": "1",
+     "OTGFS_DN": "2",
+     "OTGFS_DP": "3",
+     "OTGFS_ID": "4",
+     "AGND": "S"
+    },
+    "net_pin_roles": {
+     "OTGFS_VBUS": "",
+     "OTGFS_DN": "",
+     "OTGFS_DP": "",
+     "OTGFS_ID": "",
+     "AGND": ""
+    },
+    "largest_pad": {
+     "number": "S",
+     "net": "AGND",
+     "area_mm2": 2.24,
+     "width_mm": 1.4,
+     "height_mm": 1.6,
+     "x_offset": -2.8,
+     "y_offset": 2.7
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGFS_VBUS",
+      "area_mm2": 0.56,
+      "width_mm": 0.4,
+      "height_mm": 1.4,
+      "x_offset": -1.3,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "OTGFS_DN",
+      "area_mm2": 0.56,
+      "width_mm": 0.4,
+      "height_mm": 1.4,
+      "x_offset": -0.65,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "OTGFS_DP",
+      "area_mm2": 0.56,
+      "width_mm": 0.4,
+      "height_mm": 1.4,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "4",
+      "net": "OTGFS_ID",
+      "area_mm2": 0.56,
+      "width_mm": 0.4,
+      "height_mm": 1.4,
+      "x_offset": 0.65,
+      "y_offset": 0.0
+     },
+     {
+      "number": "5",
+      "net": "AGND",
+      "area_mm2": 0.56,
+      "width_mm": 0.4,
+      "height_mm": 1.4,
+      "x_offset": 1.3,
+      "y_offset": 0.0
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 1.6,
+      "width_mm": 1.0,
+      "height_mm": 1.6,
+      "x_offset": -3.5,
+      "y_offset": 2.7
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 2.24,
+      "width_mm": 1.4,
+      "height_mm": 1.6,
+      "x_offset": -2.8,
+      "y_offset": 2.7
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 1.1875,
+      "width_mm": 1.25,
+      "height_mm": 0.95,
+      "x_offset": -2.5,
+      "y_offset": 0.0
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 2.24,
+      "width_mm": 1.4,
+      "height_mm": 1.6,
+      "x_offset": -0.9,
+      "y_offset": 2.7
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 2.24,
+      "width_mm": 1.4,
+      "height_mm": 1.6,
+      "x_offset": 0.9,
+      "y_offset": 2.7
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 1.1875,
+      "width_mm": 1.25,
+      "height_mm": 0.95,
+      "x_offset": 2.5,
+      "y_offset": 0.0
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 2.24,
+      "width_mm": 1.4,
+      "height_mm": 1.6,
+      "x_offset": 2.8,
+      "y_offset": 2.7
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 1.6,
+      "width_mm": 1.0,
+      "height_mm": 1.6,
+      "x_offset": 3.5,
+      "y_offset": 2.7
+     }
+    ]
+   },
+   "X2": {
+    "ref": "X2",
+    "value": "USB-OTG",
+    "footprint": "AMP10118194-0001LF",
+    "footprint_full": "CONNECTORS:AMP10118194-0001LF",
+    "footprint_lib": "CONNECTORS",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.389,
+     "x_max": 2.361,
+     "y_min": 4.042,
+     "y_max": 4.192,
+     "width": 4.75,
+     "height": 0.15,
+     "x_offset": -0.014,
+     "y_offset": 4.117,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGHS_VBUS": "1",
+     "OTGHS_DN": "2",
+     "OTGHS_DP": "3",
+     "OTGHS_ID": "4",
+     "AGND": "S"
+    },
+    "net_pin_roles": {
+     "OTGHS_VBUS": "",
+     "OTGHS_DN": "",
+     "OTGHS_DP": "",
+     "OTGHS_ID": "",
+     "AGND": ""
+    },
+    "largest_pad": {
+     "number": "S",
+     "net": "AGND",
+     "area_mm2": 2.24,
+     "width_mm": 1.4,
+     "height_mm": 1.6,
+     "x_offset": -2.8,
+     "y_offset": 2.7
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGHS_VBUS",
+      "area_mm2": 0.56,
+      "width_mm": 0.4,
+      "height_mm": 1.4,
+      "x_offset": -1.3,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "OTGHS_DN",
+      "area_mm2": 0.56,
+      "width_mm": 0.4,
+      "height_mm": 1.4,
+      "x_offset": -0.65,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "OTGHS_DP",
+      "area_mm2": 0.56,
+      "width_mm": 0.4,
+      "height_mm": 1.4,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "4",
+      "net": "OTGHS_ID",
+      "area_mm2": 0.56,
+      "width_mm": 0.4,
+      "height_mm": 1.4,
+      "x_offset": 0.65,
+      "y_offset": 0.0
+     },
+     {
+      "number": "5",
+      "net": "AGND",
+      "area_mm2": 0.56,
+      "width_mm": 0.4,
+      "height_mm": 1.4,
+      "x_offset": 1.3,
+      "y_offset": 0.0
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 1.6,
+      "width_mm": 1.0,
+      "height_mm": 1.6,
+      "x_offset": -3.5,
+      "y_offset": 2.7
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 2.24,
+      "width_mm": 1.4,
+      "height_mm": 1.6,
+      "x_offset": -2.8,
+      "y_offset": 2.7
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 1.1875,
+      "width_mm": 1.25,
+      "height_mm": 0.95,
+      "x_offset": -2.5,
+      "y_offset": 0.0
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 2.24,
+      "width_mm": 1.4,
+      "height_mm": 1.6,
+      "x_offset": -0.9,
+      "y_offset": 2.7
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 2.24,
+      "width_mm": 1.4,
+      "height_mm": 1.6,
+      "x_offset": 0.9,
+      "y_offset": 2.7
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 1.1875,
+      "width_mm": 1.25,
+      "height_mm": 0.95,
+      "x_offset": 2.5,
+      "y_offset": 0.0
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 2.24,
+      "width_mm": 1.4,
+      "height_mm": 1.6,
+      "x_offset": 2.8,
+      "y_offset": 2.7
+     },
+     {
+      "number": "S",
+      "net": "AGND",
+      "area_mm2": 1.6,
+      "width_mm": 1.0,
+      "height_mm": 1.6,
+      "x_offset": 3.5,
+      "y_offset": 2.7
+     }
+    ]
+   },
+   "X3": {
+    "ref": "X3",
+    "value": "ST-MORPHO-CN7",
+    "footprint": "DS1023-04-2X19A11",
+    "footprint_full": "CONNFLY:DS1023-04-2X19A11",
+    "footprint_lib": "CONNFLY",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -24.455,
+     "x_max": 24.455,
+     "y_min": -2.865,
+     "y_max": 2.865,
+     "width": 48.91,
+     "height": 5.73,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "fab+pads"
+    },
+    "nets": {
+     "Net-(X3-Pad1)": "1",
+     "Net-(X3-Pad2)": "2",
+     "Net-(X3-Pad3)": "3",
+     "Net-(X3-Pad4)": "4",
+     "Net-(X3-Pad5)": "5",
+     "+5V0": "6",
+     "Net-(X3-Pad7)": "7",
+     "AGND": "22",
+     "Net-(X3-Pad9)": "9",
+     "Net-(X3-Pad10)": "10",
+     "Net-(X3-Pad11)": "11",
+     "Net-(X3-Pad12)": "12",
+     "Net-(X3-Pad13)": "13",
+     "Net-(X3-Pad14)": "14",
+     "Net-(X3-Pad15)": "15",
+     "+3V3": "16",
+     "Net-(X3-Pad17)": "17",
+     "Net-(X3-Pad18)": "18",
+     "Net-(X3-Pad19)": "19",
+     "Net-(X3-Pad21)": "21",
+     "Net-(X3-Pad23)": "23",
+     "Net-(X3-Pad24)": "24",
+     "Net-(X3-Pad25)": "25",
+     "Net-(X3-Pad26)": "26",
+     "Net-(X3-Pad27)": "27",
+     "PA0": "28",
+     "Net-(X3-Pad29)": "29",
+     "PA1": "30",
+     "Net-(X3-Pad31)": "31",
+     "Net-(X3-Pad32)": "32",
+     "Net-(X3-Pad33)": "33",
+     "Net-(X3-Pad34)": "34",
+     "Net-(X3-Pad35)": "35",
+     "Net-(X3-Pad36)": "36",
+     "Net-(X3-Pad37)": "37",
+     "Net-(X3-Pad38)": "38"
+    },
+    "net_pin_roles": {
+     "Net-(X3-Pad1)": "",
+     "Net-(X3-Pad2)": "",
+     "Net-(X3-Pad3)": "",
+     "Net-(X3-Pad4)": "",
+     "Net-(X3-Pad5)": "",
+     "+5V0": "",
+     "Net-(X3-Pad7)": "",
+     "AGND": "",
+     "Net-(X3-Pad9)": "",
+     "Net-(X3-Pad10)": "",
+     "Net-(X3-Pad11)": "",
+     "Net-(X3-Pad12)": "",
+     "Net-(X3-Pad13)": "",
+     "Net-(X3-Pad14)": "",
+     "Net-(X3-Pad15)": "",
+     "+3V3": "",
+     "Net-(X3-Pad17)": "",
+     "Net-(X3-Pad18)": "",
+     "Net-(X3-Pad19)": "",
+     "Net-(X3-Pad21)": "",
+     "Net-(X3-Pad23)": "",
+     "Net-(X3-Pad24)": "",
+     "Net-(X3-Pad25)": "",
+     "Net-(X3-Pad26)": "",
+     "Net-(X3-Pad27)": "",
+     "PA0": "",
+     "Net-(X3-Pad29)": "",
+     "PA1": "",
+     "Net-(X3-Pad31)": "",
+     "Net-(X3-Pad32)": "",
+     "Net-(X3-Pad33)": "",
+     "Net-(X3-Pad34)": "",
+     "Net-(X3-Pad35)": "",
+     "Net-(X3-Pad36)": "",
+     "Net-(X3-Pad37)": "",
+     "Net-(X3-Pad38)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(X3-Pad1)",
+     "area_mm2": 2.25,
+     "width_mm": 1.5,
+     "height_mm": 1.5,
+     "x_offset": -22.86,
+     "y_offset": -1.27
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(X3-Pad1)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -22.86,
+      "y_offset": -1.27
+     },
+     {
+      "number": "2",
+      "net": "Net-(X3-Pad2)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -22.86,
+      "y_offset": 1.27
+     },
+     {
+      "number": "3",
+      "net": "Net-(X3-Pad3)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -20.32,
+      "y_offset": -1.27
+     },
+     {
+      "number": "4",
+      "net": "Net-(X3-Pad4)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -20.32,
+      "y_offset": 1.27
+     },
+     {
+      "number": "5",
+      "net": "Net-(X3-Pad5)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -17.78,
+      "y_offset": -1.27
+     },
+     {
+      "number": "6",
+      "net": "+5V0",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -17.78,
+      "y_offset": 1.27
+     },
+     {
+      "number": "7",
+      "net": "Net-(X3-Pad7)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -15.24,
+      "y_offset": -1.27
+     },
+     {
+      "number": "8",
+      "net": "AGND",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -15.24,
+      "y_offset": 1.27
+     },
+     {
+      "number": "9",
+      "net": "Net-(X3-Pad9)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -12.7,
+      "y_offset": -1.27
+     },
+     {
+      "number": "10",
+      "net": "Net-(X3-Pad10)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -12.7,
+      "y_offset": 1.27
+     },
+     {
+      "number": "11",
+      "net": "Net-(X3-Pad11)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -10.16,
+      "y_offset": -1.27
+     },
+     {
+      "number": "12",
+      "net": "Net-(X3-Pad12)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -10.16,
+      "y_offset": 1.27
+     },
+     {
+      "number": "13",
+      "net": "Net-(X3-Pad13)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -7.62,
+      "y_offset": -1.27
+     },
+     {
+      "number": "14",
+      "net": "Net-(X3-Pad14)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -7.62,
+      "y_offset": 1.27
+     },
+     {
+      "number": "15",
+      "net": "Net-(X3-Pad15)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -5.08,
+      "y_offset": -1.27
+     },
+     {
+      "number": "16",
+      "net": "+3V3",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -5.08,
+      "y_offset": 1.27
+     },
+     {
+      "number": "17",
+      "net": "Net-(X3-Pad17)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -2.54,
+      "y_offset": -1.27
+     },
+     {
+      "number": "18",
+      "net": "Net-(X3-Pad18)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -2.54,
+      "y_offset": 1.27
+     },
+     {
+      "number": "19",
+      "net": "Net-(X3-Pad19)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 0.0,
+      "y_offset": -1.27
+     },
+     {
+      "number": "20",
+      "net": "AGND",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -0.0,
+      "y_offset": 1.27
+     },
+     {
+      "number": "21",
+      "net": "Net-(X3-Pad21)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 2.54,
+      "y_offset": -1.27
+     },
+     {
+      "number": "22",
+      "net": "AGND",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 2.54,
+      "y_offset": 1.27
+     },
+     {
+      "number": "23",
+      "net": "Net-(X3-Pad23)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 5.08,
+      "y_offset": -1.27
+     },
+     {
+      "number": "24",
+      "net": "Net-(X3-Pad24)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 5.08,
+      "y_offset": 1.27
+     },
+     {
+      "number": "25",
+      "net": "Net-(X3-Pad25)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 7.62,
+      "y_offset": -1.27
+     },
+     {
+      "number": "26",
+      "net": "Net-(X3-Pad26)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 7.62,
+      "y_offset": 1.27
+     },
+     {
+      "number": "27",
+      "net": "Net-(X3-Pad27)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 10.16,
+      "y_offset": -1.27
+     },
+     {
+      "number": "28",
+      "net": "PA0",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 10.16,
+      "y_offset": 1.27
+     },
+     {
+      "number": "29",
+      "net": "Net-(X3-Pad29)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 12.7,
+      "y_offset": -1.27
+     },
+     {
+      "number": "30",
+      "net": "PA1",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 12.7,
+      "y_offset": 1.27
+     },
+     {
+      "number": "31",
+      "net": "Net-(X3-Pad31)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 15.24,
+      "y_offset": -1.27
+     },
+     {
+      "number": "32",
+      "net": "Net-(X3-Pad32)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 15.24,
+      "y_offset": 1.27
+     },
+     {
+      "number": "33",
+      "net": "Net-(X3-Pad33)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 17.78,
+      "y_offset": -1.27
+     },
+     {
+      "number": "34",
+      "net": "Net-(X3-Pad34)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 17.78,
+      "y_offset": 1.27
+     },
+     {
+      "number": "35",
+      "net": "Net-(X3-Pad35)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 20.32,
+      "y_offset": -1.27
+     },
+     {
+      "number": "36",
+      "net": "Net-(X3-Pad36)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 20.32,
+      "y_offset": 1.27
+     },
+     {
+      "number": "37",
+      "net": "Net-(X3-Pad37)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 22.86,
+      "y_offset": -1.27
+     },
+     {
+      "number": "38",
+      "net": "Net-(X3-Pad38)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 22.86,
+      "y_offset": 1.27
+     }
+    ]
+   },
+   "X4": {
+    "ref": "X4",
+    "value": "ST-MORPHO-CN10",
+    "footprint": "DS1023-04-2X19A11",
+    "footprint_full": "CONNFLY:DS1023-04-2X19A11",
+    "footprint_lib": "CONNFLY",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -24.455,
+     "x_max": 24.455,
+     "y_min": -2.865,
+     "y_max": 2.865,
+     "width": 48.91,
+     "height": 5.73,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "fab+pads"
+    },
+    "nets": {
+     "Net-(X4-Pad1)": "1",
+     "Net-(X4-Pad2)": "2",
+     "Net-(X4-Pad3)": "3",
+     "Net-(X4-Pad4)": "4",
+     "Net-(X4-Pad5)": "5",
+     "Net-(X4-Pad6)": "6",
+     "Net-(X4-Pad7)": "7",
+     "U5V": "8",
+     "AGND": "20",
+     "Net-(X4-Pad10)": "10",
+     "Net-(X4-Pad11)": "11",
+     "PA12": "12",
+     "Net-(X4-Pad13)": "13",
+     "PA11": "14",
+     "Net-(X4-Pad15)": "15",
+     "PB12": "16",
+     "Net-(X4-Pad17)": "17",
+     "Net-(X4-Pad18)": "18",
+     "Net-(X4-Pad19)": "19",
+     "PA9": "21",
+     "Net-(X4-Pad22)": "22",
+     "Net-(X4-Pad23)": "23",
+     "Net-(X4-Pad24)": "24",
+     "Net-(X4-Pad25)": "25",
+     "PB15": "26",
+     "Net-(X4-Pad27)": "27",
+     "PB14": "28",
+     "Net-(X4-Pad29)": "29",
+     "PB13": "30",
+     "Net-(X4-Pad31)": "31",
+     "Net-(X4-Pad32)": "32",
+     "PA10": "33",
+     "Net-(X4-Pad34)": "34",
+     "PA2": "35",
+     "Net-(X4-Pad36)": "36",
+     "PA3": "37",
+     "Net-(X4-Pad38)": "38"
+    },
+    "net_pin_roles": {
+     "Net-(X4-Pad1)": "",
+     "Net-(X4-Pad2)": "",
+     "Net-(X4-Pad3)": "",
+     "Net-(X4-Pad4)": "",
+     "Net-(X4-Pad5)": "",
+     "Net-(X4-Pad6)": "",
+     "Net-(X4-Pad7)": "",
+     "U5V": "",
+     "AGND": "",
+     "Net-(X4-Pad10)": "",
+     "Net-(X4-Pad11)": "",
+     "PA12": "",
+     "Net-(X4-Pad13)": "",
+     "PA11": "",
+     "Net-(X4-Pad15)": "",
+     "PB12": "",
+     "Net-(X4-Pad17)": "",
+     "Net-(X4-Pad18)": "",
+     "Net-(X4-Pad19)": "",
+     "PA9": "",
+     "Net-(X4-Pad22)": "",
+     "Net-(X4-Pad23)": "",
+     "Net-(X4-Pad24)": "",
+     "Net-(X4-Pad25)": "",
+     "PB15": "",
+     "Net-(X4-Pad27)": "",
+     "PB14": "",
+     "Net-(X4-Pad29)": "",
+     "PB13": "",
+     "Net-(X4-Pad31)": "",
+     "Net-(X4-Pad32)": "",
+     "PA10": "",
+     "Net-(X4-Pad34)": "",
+     "PA2": "",
+     "Net-(X4-Pad36)": "",
+     "PA3": "",
+     "Net-(X4-Pad38)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(X4-Pad1)",
+     "area_mm2": 2.25,
+     "width_mm": 1.5,
+     "height_mm": 1.5,
+     "x_offset": -22.86,
+     "y_offset": -1.27
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(X4-Pad1)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -22.86,
+      "y_offset": -1.27
+     },
+     {
+      "number": "2",
+      "net": "Net-(X4-Pad2)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -22.86,
+      "y_offset": 1.27
+     },
+     {
+      "number": "3",
+      "net": "Net-(X4-Pad3)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -20.32,
+      "y_offset": -1.27
+     },
+     {
+      "number": "4",
+      "net": "Net-(X4-Pad4)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -20.32,
+      "y_offset": 1.27
+     },
+     {
+      "number": "5",
+      "net": "Net-(X4-Pad5)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -17.78,
+      "y_offset": -1.27
+     },
+     {
+      "number": "6",
+      "net": "Net-(X4-Pad6)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -17.78,
+      "y_offset": 1.27
+     },
+     {
+      "number": "7",
+      "net": "Net-(X4-Pad7)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -15.24,
+      "y_offset": -1.27
+     },
+     {
+      "number": "8",
+      "net": "U5V",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -15.24,
+      "y_offset": 1.27
+     },
+     {
+      "number": "9",
+      "net": "AGND",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -12.7,
+      "y_offset": -1.27
+     },
+     {
+      "number": "10",
+      "net": "Net-(X4-Pad10)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -12.7,
+      "y_offset": 1.27
+     },
+     {
+      "number": "11",
+      "net": "Net-(X4-Pad11)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -10.16,
+      "y_offset": -1.27
+     },
+     {
+      "number": "12",
+      "net": "PA12",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -10.16,
+      "y_offset": 1.27
+     },
+     {
+      "number": "13",
+      "net": "Net-(X4-Pad13)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -7.62,
+      "y_offset": -1.27
+     },
+     {
+      "number": "14",
+      "net": "PA11",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -7.62,
+      "y_offset": 1.27
+     },
+     {
+      "number": "15",
+      "net": "Net-(X4-Pad15)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -5.08,
+      "y_offset": -1.27
+     },
+     {
+      "number": "16",
+      "net": "PB12",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -5.08,
+      "y_offset": 1.27
+     },
+     {
+      "number": "17",
+      "net": "Net-(X4-Pad17)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -2.54,
+      "y_offset": -1.27
+     },
+     {
+      "number": "18",
+      "net": "Net-(X4-Pad18)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -2.54,
+      "y_offset": 1.27
+     },
+     {
+      "number": "19",
+      "net": "Net-(X4-Pad19)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 0.0,
+      "y_offset": -1.27
+     },
+     {
+      "number": "20",
+      "net": "AGND",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -0.0,
+      "y_offset": 1.27
+     },
+     {
+      "number": "21",
+      "net": "PA9",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 2.54,
+      "y_offset": -1.27
+     },
+     {
+      "number": "22",
+      "net": "Net-(X4-Pad22)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 2.54,
+      "y_offset": 1.27
+     },
+     {
+      "number": "23",
+      "net": "Net-(X4-Pad23)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 5.08,
+      "y_offset": -1.27
+     },
+     {
+      "number": "24",
+      "net": "Net-(X4-Pad24)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 5.08,
+      "y_offset": 1.27
+     },
+     {
+      "number": "25",
+      "net": "Net-(X4-Pad25)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 7.62,
+      "y_offset": -1.27
+     },
+     {
+      "number": "26",
+      "net": "PB15",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 7.62,
+      "y_offset": 1.27
+     },
+     {
+      "number": "27",
+      "net": "Net-(X4-Pad27)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 10.16,
+      "y_offset": -1.27
+     },
+     {
+      "number": "28",
+      "net": "PB14",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 10.16,
+      "y_offset": 1.27
+     },
+     {
+      "number": "29",
+      "net": "Net-(X4-Pad29)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 12.7,
+      "y_offset": -1.27
+     },
+     {
+      "number": "30",
+      "net": "PB13",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 12.7,
+      "y_offset": 1.27
+     },
+     {
+      "number": "31",
+      "net": "Net-(X4-Pad31)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 15.24,
+      "y_offset": -1.27
+     },
+     {
+      "number": "32",
+      "net": "Net-(X4-Pad32)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 15.24,
+      "y_offset": 1.27
+     },
+     {
+      "number": "33",
+      "net": "PA10",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 17.78,
+      "y_offset": -1.27
+     },
+     {
+      "number": "34",
+      "net": "Net-(X4-Pad34)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 17.78,
+      "y_offset": 1.27
+     },
+     {
+      "number": "35",
+      "net": "PA2",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 20.32,
+      "y_offset": -1.27
+     },
+     {
+      "number": "36",
+      "net": "Net-(X4-Pad36)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 20.32,
+      "y_offset": 1.27
+     },
+     {
+      "number": "37",
+      "net": "PA3",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 22.86,
+      "y_offset": -1.27
+     },
+     {
+      "number": "38",
+      "net": "Net-(X4-Pad38)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 22.86,
+      "y_offset": 1.27
+     }
+    ]
+   },
+   "D1": {
+    "ref": "D1",
+    "value": "PMEG2010EJ",
+    "footprint": "SOD-323F",
+    "footprint_full": "SMD-SOT:SOD-323F",
+    "footprint_lib": "SMD-SOT",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.56,
+     "x_max": 1.56,
+     "y_min": -0.76,
+     "y_max": 0.76,
+     "width": 3.12,
+     "height": 1.52,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "+5V0": "1",
+     "OTGFS_VBUS": "2"
+    },
+    "net_pin_roles": {
+     "+5V0": "",
+     "OTGFS_VBUS": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "+5V0",
+     "area_mm2": 0.35,
+     "width_mm": 0.7,
+     "height_mm": 0.5,
+     "x_offset": -1.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "+5V0",
+      "area_mm2": 0.35,
+      "width_mm": 0.7,
+      "height_mm": 0.5,
+      "x_offset": -1.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "OTGFS_VBUS",
+      "area_mm2": 0.35,
+      "width_mm": 0.7,
+      "height_mm": 0.5,
+      "x_offset": 1.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "D2": {
+    "ref": "D2",
+    "value": "PMEG2010EJ",
+    "footprint": "SOD-323F",
+    "footprint_full": "SMD-SOT:SOD-323F",
+    "footprint_lib": "SMD-SOT",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.56,
+     "x_max": 1.56,
+     "y_min": -0.76,
+     "y_max": 0.76,
+     "width": 3.12,
+     "height": 1.52,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "+5V0": "1",
+     "OTGHS_VBUS": "2"
+    },
+    "net_pin_roles": {
+     "+5V0": "",
+     "OTGHS_VBUS": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "+5V0",
+     "area_mm2": 0.35,
+     "width_mm": 0.7,
+     "height_mm": 0.5,
+     "x_offset": -1.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "+5V0",
+      "area_mm2": 0.35,
+      "width_mm": 0.7,
+      "height_mm": 0.5,
+      "x_offset": -1.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "OTGHS_VBUS",
+      "area_mm2": 0.35,
+      "width_mm": 0.7,
+      "height_mm": 0.5,
+      "x_offset": 1.0,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "D3": {
+    "ref": "D3",
+    "value": "PMEG2010EJ",
+    "footprint": "SOD-323F",
+    "footprint_full": "SMD-SOT:SOD-323F",
+    "footprint_lib": "SMD-SOT",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.56,
+     "x_max": 1.56,
+     "y_min": -0.76,
+     "y_max": 0.76,
+     "width": 3.12,
+     "height": 1.52,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "+5V0": "1",
+     "U5V": "2"
+    },
+    "net_pin_roles": {
+     "+5V0": "",
+     "U5V": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "+5V0",
+     "area_mm2": 0.35,
+     "width_mm": 0.7,
+     "height_mm": 0.5,
+     "x_offset": -1.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "+5V0",
+      "area_mm2": 0.35,
+      "width_mm": 0.7,
+      "height_mm": 0.5,
+      "x_offset": -1.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "U5V",
+      "area_mm2": 0.35,
+      "width_mm": 0.7,
+      "height_mm": 0.5,
+      "x_offset": 1.0,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R1": {
+    "ref": "R1",
+    "value": "22",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "PA3": "1",
+     "Net-(R1-Pad2)": "2"
+    },
+    "net_pin_roles": {
+     "PA3": "",
+     "Net-(R1-Pad2)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "PA3",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "PA3",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(R1-Pad2)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R2": {
+    "ref": "R2",
+    "value": "22",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "PA2": "1",
+     "Net-(R2-Pad2)": "2"
+    },
+    "net_pin_roles": {
+     "PA2": "",
+     "Net-(R2-Pad2)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "PA2",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "PA2",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(R2-Pad2)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R3": {
+    "ref": "R3",
+    "value": "22",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "PA1": "1",
+     "Net-(R3-Pad2)": "2"
+    },
+    "net_pin_roles": {
+     "PA1": "",
+     "Net-(R3-Pad2)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "PA1",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "PA1",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(R3-Pad2)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R4": {
+    "ref": "R4",
+    "value": "22",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "PA0": "1",
+     "Net-(R4-Pad2)": "2"
+    },
+    "net_pin_roles": {
+     "PA0": "",
+     "Net-(R4-Pad2)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "PA0",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "PA0",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(R4-Pad2)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R5": {
+    "ref": "R5",
+    "value": "10k",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "+3V3": "1",
+     "Net-(R4-Pad2)": "2"
+    },
+    "net_pin_roles": {
+     "+3V3": "",
+     "Net-(R4-Pad2)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "+3V3",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "+3V3",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(R4-Pad2)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R6": {
+    "ref": "R6",
+    "value": "10k",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "+3V3": "1",
+     "Net-(R3-Pad2)": "2"
+    },
+    "net_pin_roles": {
+     "+3V3": "",
+     "Net-(R3-Pad2)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "+3V3",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "+3V3",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(R3-Pad2)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R7": {
+    "ref": "R7",
+    "value": "10k",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(R7-Pad1)": "1",
+     "OTGFS_VBUS": "2"
+    },
+    "net_pin_roles": {
+     "Net-(R7-Pad1)": "",
+     "OTGFS_VBUS": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(R7-Pad1)",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(R7-Pad1)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "OTGFS_VBUS",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R8": {
+    "ref": "R8",
+    "value": "10k",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "+3V3": "1",
+     "Net-(R2-Pad2)": "2"
+    },
+    "net_pin_roles": {
+     "+3V3": "",
+     "Net-(R2-Pad2)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "+3V3",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "+3V3",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(R2-Pad2)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R9": {
+    "ref": "R9",
+    "value": "10k",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "+3V3": "1",
+     "Net-(R1-Pad2)": "2"
+    },
+    "net_pin_roles": {
+     "+3V3": "",
+     "Net-(R1-Pad2)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "+3V3",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "+3V3",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(R1-Pad2)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R10": {
+    "ref": "R10",
+    "value": "10k",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(R10-Pad1)": "1",
+     "OTGHS_VBUS": "2"
+    },
+    "net_pin_roles": {
+     "Net-(R10-Pad1)": "",
+     "OTGHS_VBUS": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(R10-Pad1)",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(R10-Pad1)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "OTGHS_VBUS",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R11": {
+    "ref": "R11",
+    "value": "10k",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(R11-Pad1)": "1",
+     "U5V": "2"
+    },
+    "net_pin_roles": {
+     "Net-(R11-Pad1)": "",
+     "U5V": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(R11-Pad1)",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(R11-Pad1)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "U5V",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R12": {
+    "ref": "R12",
+    "value": "22",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGFS_VBUS": "1",
+     "PB13": "2"
+    },
+    "net_pin_roles": {
+     "OTGFS_VBUS": "",
+     "PB13": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGFS_VBUS",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGFS_VBUS",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "PB13",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R13": {
+    "ref": "R13",
+    "value": "22",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGFS_DN": "1",
+     "PB14": "2"
+    },
+    "net_pin_roles": {
+     "OTGFS_DN": "",
+     "PB14": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGFS_DN",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGFS_DN",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "PB14",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R14": {
+    "ref": "R14",
+    "value": "22",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGFS_DP": "1",
+     "PB15": "2"
+    },
+    "net_pin_roles": {
+     "OTGFS_DP": "",
+     "PB15": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGFS_DP",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGFS_DP",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "PB15",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R15": {
+    "ref": "R15",
+    "value": "22",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGFS_ID": "1",
+     "PB12": "2"
+    },
+    "net_pin_roles": {
+     "OTGFS_ID": "",
+     "PB12": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGFS_ID",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGFS_ID",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "PB12",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R16": {
+    "ref": "R16",
+    "value": "22",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGHS_VBUS": "1",
+     "PA9": "2"
+    },
+    "net_pin_roles": {
+     "OTGHS_VBUS": "",
+     "PA9": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGHS_VBUS",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGHS_VBUS",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "PA9",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R17": {
+    "ref": "R17",
+    "value": "22",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGHS_DN": "1",
+     "PA11": "2"
+    },
+    "net_pin_roles": {
+     "OTGHS_DN": "",
+     "PA11": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGHS_DN",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGHS_DN",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "PA11",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R18": {
+    "ref": "R18",
+    "value": "22",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGHS_DP": "1",
+     "PA12": "2"
+    },
+    "net_pin_roles": {
+     "OTGHS_DP": "",
+     "PA12": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGHS_DP",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGHS_DP",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "PA12",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R19": {
+    "ref": "R19",
+    "value": "22",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGHS_ID": "1",
+     "PA10": "2"
+    },
+    "net_pin_roles": {
+     "OTGHS_ID": "",
+     "PA10": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGHS_ID",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGHS_ID",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "PA10",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R20": {
+    "ref": "R20",
+    "value": "1k5",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "+3V3": "1",
+     "Net-(R20-Pad2)": "2"
+    },
+    "net_pin_roles": {
+     "+3V3": "",
+     "Net-(R20-Pad2)": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "+3V3",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "+3V3",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(R20-Pad2)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "U1": {
+    "ref": "U1",
+    "value": "LM3526L",
+    "footprint": "SO127P050X039-8",
+    "footprint_full": "SMD-QFN:SO127P050X039-8",
+    "footprint_lib": "SMD-QFN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.76,
+     "x_max": 2.76,
+     "y_min": -3.66,
+     "y_max": 3.76,
+     "width": 5.52,
+     "height": 7.42,
+     "x_offset": 0.0,
+     "y_offset": 0.05,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(R1-Pad2)": "1",
+     "Net-(R2-Pad2)": "2",
+     "Net-(R3-Pad2)": "3",
+     "Net-(R4-Pad2)": "4",
+     "OTGHS_VBUS": "5",
+     "AGND": "6",
+     "+5V0": "7",
+     "OTGFS_VBUS": "8"
+    },
+    "net_pin_roles": {
+     "Net-(R1-Pad2)": "",
+     "Net-(R2-Pad2)": "",
+     "Net-(R3-Pad2)": "",
+     "Net-(R4-Pad2)": "",
+     "OTGHS_VBUS": "",
+     "AGND": "",
+     "+5V0": "",
+     "OTGFS_VBUS": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(R1-Pad2)",
+     "area_mm2": 0.9,
+     "width_mm": 0.6,
+     "height_mm": 1.5,
+     "x_offset": -1.905,
+     "y_offset": 2.7
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(R1-Pad2)",
+      "area_mm2": 0.9,
+      "width_mm": 0.6,
+      "height_mm": 1.5,
+      "x_offset": -1.905,
+      "y_offset": 2.7
+     },
+     {
+      "number": "2",
+      "net": "Net-(R2-Pad2)",
+      "area_mm2": 0.9,
+      "width_mm": 0.6,
+      "height_mm": 1.5,
+      "x_offset": -0.635,
+      "y_offset": 2.7
+     },
+     {
+      "number": "3",
+      "net": "Net-(R3-Pad2)",
+      "area_mm2": 0.9,
+      "width_mm": 0.6,
+      "height_mm": 1.5,
+      "x_offset": 0.635,
+      "y_offset": 2.7
+     },
+     {
+      "number": "4",
+      "net": "Net-(R4-Pad2)",
+      "area_mm2": 0.9,
+      "width_mm": 0.6,
+      "height_mm": 1.5,
+      "x_offset": 1.905,
+      "y_offset": 2.7
+     },
+     {
+      "number": "5",
+      "net": "OTGHS_VBUS",
+      "area_mm2": 0.9,
+      "width_mm": 0.6,
+      "height_mm": 1.5,
+      "x_offset": 1.905,
+      "y_offset": -2.7
+     },
+     {
+      "number": "6",
+      "net": "AGND",
+      "area_mm2": 0.9,
+      "width_mm": 0.6,
+      "height_mm": 1.5,
+      "x_offset": 0.635,
+      "y_offset": -2.7
+     },
+     {
+      "number": "7",
+      "net": "+5V0",
+      "area_mm2": 0.9,
+      "width_mm": 0.6,
+      "height_mm": 1.5,
+      "x_offset": -0.635,
+      "y_offset": -2.7
+     },
+     {
+      "number": "8",
+      "net": "OTGFS_VBUS",
+      "area_mm2": 0.9,
+      "width_mm": 0.6,
+      "height_mm": 1.5,
+      "x_offset": -1.905,
+      "y_offset": -2.7
+     }
+    ]
+   },
+   "U5": {
+    "ref": "U5",
+    "value": "MAX40200AUK",
+    "footprint": "SOT-23-5",
+    "footprint_full": "SMD-SOT:SOT-23-5",
+    "footprint_lib": "SMD-SOT",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.76,
+     "x_max": 1.76,
+     "y_min": -1.96,
+     "y_max": 1.96,
+     "width": 3.52,
+     "height": 3.92,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGFS_VBUS": "1",
+     "AGND": "2",
+     "Net-(R7-Pad1)": "3",
+     "+5V0": "5"
+    },
+    "net_pin_roles": {
+     "OTGFS_VBUS": "",
+     "AGND": "",
+     "Net-(R7-Pad1)": "",
+     "+5V0": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGFS_VBUS",
+     "area_mm2": 0.6,
+     "width_mm": 0.6,
+     "height_mm": 1.0,
+     "x_offset": -0.95,
+     "y_offset": 1.2
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGFS_VBUS",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.95,
+      "y_offset": 1.2
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.0,
+      "y_offset": 1.2
+     },
+     {
+      "number": "3",
+      "net": "Net-(R7-Pad1)",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.95,
+      "y_offset": 1.2
+     },
+     {
+      "number": "4",
+      "net": "",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.95,
+      "y_offset": -1.2
+     },
+     {
+      "number": "5",
+      "net": "+5V0",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.95,
+      "y_offset": -1.2
+     }
+    ]
+   },
+   "U6": {
+    "ref": "U6",
+    "value": "MAX40200AUK",
+    "footprint": "SOT-23-5",
+    "footprint_full": "SMD-SOT:SOT-23-5",
+    "footprint_lib": "SMD-SOT",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.76,
+     "x_max": 1.76,
+     "y_min": -1.96,
+     "y_max": 1.96,
+     "width": 3.52,
+     "height": 3.92,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGHS_VBUS": "1",
+     "AGND": "2",
+     "Net-(R10-Pad1)": "3",
+     "+5V0": "5"
+    },
+    "net_pin_roles": {
+     "OTGHS_VBUS": "",
+     "AGND": "",
+     "Net-(R10-Pad1)": "",
+     "+5V0": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGHS_VBUS",
+     "area_mm2": 0.6,
+     "width_mm": 0.6,
+     "height_mm": 1.0,
+     "x_offset": -0.95,
+     "y_offset": 1.2
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGHS_VBUS",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.95,
+      "y_offset": 1.2
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.0,
+      "y_offset": 1.2
+     },
+     {
+      "number": "3",
+      "net": "Net-(R10-Pad1)",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.95,
+      "y_offset": 1.2
+     },
+     {
+      "number": "4",
+      "net": "",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.95,
+      "y_offset": -1.2
+     },
+     {
+      "number": "5",
+      "net": "+5V0",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.95,
+      "y_offset": -1.2
+     }
+    ]
+   },
+   "U7": {
+    "ref": "U7",
+    "value": "MAX40200AUK",
+    "footprint": "SOT-23-5",
+    "footprint_full": "SMD-SOT:SOT-23-5",
+    "footprint_lib": "SMD-SOT",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.76,
+     "x_max": 1.76,
+     "y_min": -1.96,
+     "y_max": 1.96,
+     "width": 3.52,
+     "height": 3.92,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "U5V": "1",
+     "AGND": "2",
+     "Net-(R11-Pad1)": "3",
+     "+5V0": "5"
+    },
+    "net_pin_roles": {
+     "U5V": "",
+     "AGND": "",
+     "Net-(R11-Pad1)": "",
+     "+5V0": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "U5V",
+     "area_mm2": 0.6,
+     "width_mm": 0.6,
+     "height_mm": 1.0,
+     "x_offset": -0.95,
+     "y_offset": 1.2
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "U5V",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.95,
+      "y_offset": 1.2
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.0,
+      "y_offset": 1.2
+     },
+     {
+      "number": "3",
+      "net": "Net-(R11-Pad1)",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.95,
+      "y_offset": 1.2
+     },
+     {
+      "number": "4",
+      "net": "",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": 0.95,
+      "y_offset": -1.2
+     },
+     {
+      "number": "5",
+      "net": "+5V0",
+      "area_mm2": 0.6,
+      "width_mm": 0.6,
+      "height_mm": 1.0,
+      "x_offset": -0.95,
+      "y_offset": -1.2
+     }
+    ]
+   },
+   "C3": {
+    "ref": "C3",
+    "value": "0.1uF",
+    "footprint": "SMD-0603C",
+    "footprint_full": "SMD-CMN:SMD-0603C",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGFS_VBUS": "1",
+     "AGND": "2"
+    },
+    "net_pin_roles": {
+     "OTGFS_VBUS": "",
+     "AGND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGFS_VBUS",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGFS_VBUS",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "C2": {
+    "ref": "C2",
+    "value": "0.1uF",
+    "footprint": "SMD-0603C",
+    "footprint_full": "SMD-CMN:SMD-0603C",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "+5V0": "1",
+     "AGND": "2"
+    },
+    "net_pin_roles": {
+     "+5V0": "",
+     "AGND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "+5V0",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "+5V0",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "C1": {
+    "ref": "C1",
+    "value": "0.1uF",
+    "footprint": "SMD-0603C",
+    "footprint_full": "SMD-CMN:SMD-0603C",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGHS_VBUS": "1",
+     "AGND": "2"
+    },
+    "net_pin_roles": {
+     "OTGHS_VBUS": "",
+     "AGND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "OTGHS_VBUS",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "OTGHS_VBUS",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "X5": {
+    "ref": "X5",
+    "value": "CONN-03P1L",
+    "footprint": "DS1021-1X03S61",
+    "footprint_full": "CONNFLY:DS1021-1X03S61",
+    "footprint_lib": "CONNFLY",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -4.124,
+     "x_max": 4.124,
+     "y_min": -1.584,
+     "y_max": 1.584,
+     "width": 8.248,
+     "height": 3.168,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "PA11": "1",
+     "Net-(R20-Pad2)": "2",
+     "PA12": "3"
+    },
+    "net_pin_roles": {
+     "PA11": "",
+     "Net-(R20-Pad2)": "",
+     "PA12": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "PA11",
+     "area_mm2": 2.25,
+     "width_mm": 1.5,
+     "height_mm": 1.5,
+     "x_offset": -2.54,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "PA11",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": -2.54,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "Net-(R20-Pad2)",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "PA12",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 2.54,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "C4": {
+    "ref": "C4",
+    "value": "0.1uF",
+    "footprint": "SMD-0603C",
+    "footprint_full": "SMD-CMN:SMD-0603C",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "+3V3": "1",
+     "AGND": "2"
+    },
+    "net_pin_roles": {
+     "+3V3": "",
+     "AGND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "+3V3",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "+3V3",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "C6": {
+    "ref": "C6",
+    "value": "0.1uF",
+    "footprint": "SMD-0603C",
+    "footprint_full": "SMD-CMN:SMD-0603C",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "U5V": "1",
+     "AGND": "2"
+    },
+    "net_pin_roles": {
+     "U5V": "",
+     "AGND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "U5V",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "U5V",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "D5": {
+    "ref": "D5",
+    "value": "0603Y",
+    "footprint": "LED-0603",
+    "footprint_full": "OPTOEL:LED-0603",
+    "footprint_lib": "OPTOEL",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.86,
+     "x_max": 0.86,
+     "y_min": -0.46,
+     "y_max": 0.46,
+     "width": 1.72,
+     "height": 0.92,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGFS_VBUS": "A",
+     "Net-(D5-PadK)": "K"
+    },
+    "net_pin_roles": {
+     "OTGFS_VBUS": "",
+     "Net-(D5-PadK)": ""
+    },
+    "largest_pad": {
+     "number": "A",
+     "net": "OTGFS_VBUS",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": 0.8,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "A",
+      "net": "OTGFS_VBUS",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     },
+     {
+      "number": "K",
+      "net": "Net-(D5-PadK)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R21": {
+    "ref": "R21",
+    "value": "470",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(D4-PadK)": "1",
+     "AGND": "2"
+    },
+    "net_pin_roles": {
+     "Net-(D4-PadK)": "",
+     "AGND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(D4-PadK)",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(D4-PadK)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R22": {
+    "ref": "R22",
+    "value": "470",
+    "footprint": "SMD-0603R",
+    "footprint_full": "SMD-CMN:SMD-0603R",
+    "footprint_lib": "SMD-CMN",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.36,
+     "x_max": 1.36,
+     "y_min": -0.66,
+     "y_max": 0.66,
+     "width": 2.72,
+     "height": 1.32,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(D5-PadK)": "1",
+     "AGND": "2"
+    },
+    "net_pin_roles": {
+     "Net-(D5-PadK)": "",
+     "AGND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(D5-PadK)",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": -0.8,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(D5-PadK)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "AGND",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "D4": {
+    "ref": "D4",
+    "value": "0603Y",
+    "footprint": "LED-0603",
+    "footprint_full": "OPTOEL:LED-0603",
+    "footprint_lib": "OPTOEL",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.86,
+     "x_max": 0.86,
+     "y_min": -0.46,
+     "y_max": 0.46,
+     "width": 1.72,
+     "height": 0.92,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "OTGHS_VBUS": "A",
+     "Net-(D4-PadK)": "K"
+    },
+    "net_pin_roles": {
+     "OTGHS_VBUS": "",
+     "Net-(D4-PadK)": ""
+    },
+    "largest_pad": {
+     "number": "A",
+     "net": "OTGHS_VBUS",
+     "area_mm2": 0.48,
+     "width_mm": 0.6,
+     "height_mm": 0.8,
+     "x_offset": 0.8,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "A",
+      "net": "OTGHS_VBUS",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": 0.8,
+      "y_offset": -0.0
+     },
+     {
+      "number": "K",
+      "net": "Net-(D4-PadK)",
+      "area_mm2": 0.48,
+      "width_mm": 0.6,
+      "height_mm": 0.8,
+      "x_offset": -0.8,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "XX1": {
+    "ref": "XX1",
+    "value": "KiCad Logo",
+    "footprint": "KiCad-Logo_Copper_11mmx5mm",
+    "footprint_full": "logo:KiCad-Logo_Copper_11mmx5mm",
+    "footprint_lib": "logo",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.87,
+     "x_max": -1.47,
+     "y_min": -2.19,
+     "y_max": -0.79,
+     "width": 1.4,
+     "height": 1.4,
+     "x_offset": -2.17,
+     "y_offset": -1.49,
+     "source": "fab+pads"
+    },
+    "nets": {},
+    "net_pin_roles": {},
+    "largest_pad": {
+     "number": "1",
+     "net": "",
+     "area_mm2": 0.81,
+     "width_mm": 0.9,
+     "height_mm": 0.9,
+     "x_offset": -2.17,
+     "y_offset": -1.49
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "",
+      "area_mm2": 0.81,
+      "width_mm": 0.9,
+      "height_mm": 0.9,
+      "x_offset": -2.17,
+      "y_offset": -1.49
+     }
+    ]
+   }
+  }
+ },
+ "human_placement": {
+  "C5": {
+   "x": 26.325,
+   "y": 43.125,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "U3": {
+   "x": 37.025,
+   "y": 42.025,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "U4": {
+   "x": 17.025,
+   "y": 44.025,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "X1": {
+   "x": 36.025,
+   "y": 49.025,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "X2": {
+   "x": 18.525,
+   "y": 49.025,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "X3": {
+   "x": 4.545,
+   "y": 25.025,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "X4": {
+   "x": 65.505,
+   "y": 25.025,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "D1": {
+   "x": 32.525,
+   "y": 45.025,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "D2": {
+   "x": 21.525,
+   "y": 39.025,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "D3": {
+   "x": 45.525,
+   "y": 31.025,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "R1": {
+   "x": 59.525,
+   "y": 47.925,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "R2": {
+   "x": 59.525,
+   "y": 45.225,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "R3": {
+   "x": 11.425,
+   "y": 37.725,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "R4": {
+   "x": 11.425,
+   "y": 35.225,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "R5": {
+   "x": 24.925,
+   "y": 29.925,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "R6": {
+   "x": 26.325,
+   "y": 29.925,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "R7": {
+   "x": 33.325,
+   "y": 39.025,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "R8": {
+   "x": 27.725,
+   "y": 29.925,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "R9": {
+   "x": 29.125,
+   "y": 29.925,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "R10": {
+   "x": 21.525,
+   "y": 45.025,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "R11": {
+   "x": 42.525,
+   "y": 27.525,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "R12": {
+   "x": 55.425,
+   "y": 35.325,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "R13": {
+   "x": 59.325,
+   "y": 35.325,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "R14": {
+   "x": 60.725,
+   "y": 35.325,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "R15": {
+   "x": 56.825,
+   "y": 35.325,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "R16": {
+   "x": 52.425,
+   "y": 35.425,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "R17": {
+   "x": 49.725,
+   "y": 21.925,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "R18": {
+   "x": 51.125,
+   "y": 21.925,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "R19": {
+   "x": 59.525,
+   "y": 42.625,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "R20": {
+   "x": 50.425,
+   "y": 19.825,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "U1": {
+   "x": 27.025,
+   "y": 36.525,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "U5": {
+   "x": 32.525,
+   "y": 42.025,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "U6": {
+   "x": 21.525,
+   "y": 42.025,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "U7": {
+   "x": 42.525,
+   "y": 31.025,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "C3": {
+   "x": 29.125,
+   "y": 43.125,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "C2": {
+   "x": 27.725,
+   "y": 43.125,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "C1": {
+   "x": 24.925,
+   "y": 43.125,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "X5": {
+   "x": 54.025,
+   "y": 19.525,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "C4": {
+   "x": 30.525,
+   "y": 29.925,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "C6": {
+   "x": 48.525,
+   "y": 30.025,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "D5": {
+   "x": 30.025,
+   "y": 50.525,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "R21": {
+   "x": 26.625,
+   "y": 50.525,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "R22": {
+   "x": 28.025,
+   "y": 50.525,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "D4": {
+   "x": 24.525,
+   "y": 50.525,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "XX1": {
+   "x": 16.325,
+   "y": 28.625,
+   "rotation": 0.0,
+   "side": "front"
+  }
+ },
+ "human_source": "..\\open_boards\\train\\nucleo2usb\\Nucleo2USB_prep.kicad_pcb",
+ "kicad_courtyards": {},
+ "role_overrides": {
+  "rules": {
+   "courtyard_clearance": 0.0,
+   "min_gap": 0.0,
+   "edge_clearance": 0.3,
+   "connectors_from_expert": true
+  },
+  "fixed": [
+   "X3",
+   "X4"
+  ],
+  "extra_connectors": [
+   "X1",
+   "X2"
+  ],
+  "loops": {
+   "USB_ESD_FS": [
+    "X1",
+    "U3"
+   ],
+   "USB_ESD_HS": [
+    "X2",
+    "U4"
+   ],
+   "DECAP_C5": [
+    "U6",
+    "C5"
+   ],
+   "DECAP_C3": [
+    "U5",
+    "C3"
+   ],
+   "DECAP_C2": [
+    "U5",
+    "C2"
+   ],
+   "DECAP_C1": [
+    "U6",
+    "C1"
+   ],
+   "DECAP_C6": [
+    "U7",
+    "C6"
+   ]
+  }
+ },
+ "auto_loops": [
+  "DECAP_C1",
+  "DECAP_C2",
+  "DECAP_C3",
+  "DECAP_C5",
+  "DECAP_C6"
+ ],
+ "split": "train"
+}

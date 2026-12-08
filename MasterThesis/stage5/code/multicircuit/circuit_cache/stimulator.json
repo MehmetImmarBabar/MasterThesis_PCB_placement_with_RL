@@ -1,0 +1,3226 @@
+{
+ "name": "stimulator",
+ "topology": "ttype",
+ "description": "T-type stimulator power stage, top side (expert placement)",
+ "source_sch": "",
+ "source_pcb": "..\\experts_circuits\\Yuqian_TType_Stimulator\\PCB1_toponly.kicad_pcb",
+ "expert": true,
+ "component_data": {
+  "board": {
+   "width_mm": 140.77,
+   "height_mm": 74.22,
+   "origin_x_mm": 78.118,
+   "origin_y_mm": 67.895
+  },
+  "components": {
+   "C39": {
+    "ref": "C39",
+    "value": "C1005X7S2A103K050BB",
+    "footprint": "FP-C1005-050-0_05-IPC_B",
+    "footprint_full": "Vault:FP-C1005-050-0_05-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.9862,
+     "x_max": 0.9862,
+     "y_min": -0.5362,
+     "y_max": 0.5362,
+     "width": 1.9724,
+     "height": 1.0724,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "MIDPOINT": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "MIDPOINT": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "MIDPOINT",
+     "area_mm2": 0.366,
+     "width_mm": 0.6393,
+     "height_mm": 0.5725,
+     "x_offset": -0.4166,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "MIDPOINT",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": -0.4166,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": 0.4166,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R6": {
+    "ref": "R6",
+    "value": "filter res",
+    "footprint": "RESC0402(1005)_L",
+    "footprint_full": "Vault:RESC0402(1005)_L",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.875,
+     "x_max": 0.875,
+     "y_min": -0.475,
+     "y_max": 0.475,
+     "width": 1.75,
+     "height": 0.95,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetJ1_2": "1",
+     "NetR6_2": "2"
+    },
+    "net_pin_roles": {
+     "NetJ1_2": "",
+     "NetR6_2": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "NetJ1_2",
+     "area_mm2": 0.275,
+     "width_mm": 0.55,
+     "height_mm": 0.5,
+     "x_offset": -0.45,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetJ1_2",
+      "area_mm2": 0.275,
+      "width_mm": 0.55,
+      "height_mm": 0.5,
+      "x_offset": -0.45,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "NetR6_2",
+      "area_mm2": 0.275,
+      "width_mm": 0.55,
+      "height_mm": 0.5,
+      "x_offset": 0.45,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R12": {
+    "ref": "R12",
+    "value": "filter res",
+    "footprint": "RESC0402(1005)_L",
+    "footprint_full": "Vault:RESC0402(1005)_L",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.875,
+     "x_max": 0.875,
+     "y_min": -0.475,
+     "y_max": 0.475,
+     "width": 1.75,
+     "height": 0.95,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "MIDPOINT": "1",
+     "NetR12_2": "2"
+    },
+    "net_pin_roles": {
+     "MIDPOINT": "",
+     "NetR12_2": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "MIDPOINT",
+     "area_mm2": 0.275,
+     "width_mm": 0.55,
+     "height_mm": 0.5,
+     "x_offset": -0.45,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "MIDPOINT",
+      "area_mm2": 0.275,
+      "width_mm": 0.55,
+      "height_mm": 0.5,
+      "x_offset": -0.45,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "NetR12_2",
+      "area_mm2": 0.275,
+      "width_mm": 0.55,
+      "height_mm": 0.5,
+      "x_offset": 0.45,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "TP4": {
+    "ref": "TP4",
+    "value": "5018",
+    "footprint": "TP470X343",
+    "footprint_full": "SamacSys:TP470X343",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.625,
+     "x_max": 2.625,
+     "y_min": -1.99,
+     "y_max": 1.99,
+     "width": 5.25,
+     "height": 3.98,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "GND": "TP"
+    },
+    "net_pin_roles": {
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "TP",
+     "net": "GND",
+     "area_mm2": 16.121,
+     "width_mm": 4.7,
+     "height_mm": 3.43,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "TP",
+      "net": "GND",
+      "area_mm2": 16.121,
+      "width_mm": 4.7,
+      "height_mm": 3.43,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "C36": {
+    "ref": "C36",
+    "value": "C1005X7S2A103K050BB",
+    "footprint": "FP-C1005-050-0_05-IPC_B",
+    "footprint_full": "Vault:FP-C1005-050-0_05-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.9862,
+     "x_max": 0.9862,
+     "y_min": -0.5362,
+     "y_max": 0.5362,
+     "width": 1.9724,
+     "height": 1.0724,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "MIDPOINT": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "MIDPOINT": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "MIDPOINT",
+     "area_mm2": 0.366,
+     "width_mm": 0.6393,
+     "height_mm": 0.5725,
+     "x_offset": -0.4166,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "MIDPOINT",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": -0.4166,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": 0.4166,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "TP2": {
+    "ref": "TP2",
+    "value": "5018",
+    "footprint": "TP470X343",
+    "footprint_full": "SamacSys:TP470X343",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.625,
+     "x_max": 2.625,
+     "y_min": -1.99,
+     "y_max": 1.99,
+     "width": 5.25,
+     "height": 3.98,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "SW": "TP"
+    },
+    "net_pin_roles": {
+     "SW": ""
+    },
+    "largest_pad": {
+     "number": "TP",
+     "net": "SW",
+     "area_mm2": 16.121,
+     "width_mm": 4.7,
+     "height_mm": 3.43,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "TP",
+      "net": "SW",
+      "area_mm2": 16.121,
+      "width_mm": 4.7,
+      "height_mm": 3.43,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "C34": {
+    "ref": "C34",
+    "value": "C1005X7S2A103K050BB",
+    "footprint": "FP-C1005-050-0_05-IPC_B",
+    "footprint_full": "Vault:FP-C1005-050-0_05-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.9862,
+     "x_max": 0.9862,
+     "y_min": -0.5362,
+     "y_max": 0.5362,
+     "width": 1.9724,
+     "height": 1.0724,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "VDC": "1",
+     "MIDPOINT": "2"
+    },
+    "net_pin_roles": {
+     "VDC": "",
+     "MIDPOINT": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "VDC",
+     "area_mm2": 0.366,
+     "width_mm": 0.6393,
+     "height_mm": 0.5725,
+     "x_offset": -0.4166,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "VDC",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": -0.4166,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "MIDPOINT",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": 0.4166,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "TP3": {
+    "ref": "TP3",
+    "value": "5018",
+    "footprint": "TP470X343",
+    "footprint_full": "SamacSys:TP470X343",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.625,
+     "x_max": 2.625,
+     "y_min": -1.99,
+     "y_max": 1.99,
+     "width": 5.25,
+     "height": 3.98,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "MIDPOINT": "TP"
+    },
+    "net_pin_roles": {
+     "MIDPOINT": ""
+    },
+    "largest_pad": {
+     "number": "TP",
+     "net": "MIDPOINT",
+     "area_mm2": 16.121,
+     "width_mm": 4.7,
+     "height_mm": 3.43,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "TP",
+      "net": "MIDPOINT",
+      "area_mm2": 16.121,
+      "width_mm": 4.7,
+      "height_mm": 3.43,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R5": {
+    "ref": "R5",
+    "value": "WSR5R1000FEA",
+    "footprint": "RESM11670X254N",
+    "footprint_full": "SamacSys:RESM11670X254N",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -6.95,
+     "x_max": 6.95,
+     "y_min": -3.829,
+     "y_max": 3.829,
+     "width": 13.9,
+     "height": 7.658,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetJ1_2": "1",
+     "MIDPOINT": "2"
+    },
+    "net_pin_roles": {
+     "NetJ1_2": "",
+     "MIDPOINT": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "NetJ1_2",
+     "area_mm2": 22.275,
+     "width_mm": 5.5,
+     "height_mm": 4.05,
+     "x_offset": -4.65,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetJ1_2",
+      "area_mm2": 22.275,
+      "width_mm": 5.5,
+      "height_mm": 4.05,
+      "x_offset": -4.65,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "MIDPOINT",
+      "area_mm2": 22.275,
+      "width_mm": 5.5,
+      "height_mm": 4.05,
+      "x_offset": 4.65,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R7": {
+    "ref": "R7",
+    "value": "filter res",
+    "footprint": "RESC0402(1005)_L",
+    "footprint_full": "Vault:RESC0402(1005)_L",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.875,
+     "x_max": 0.875,
+     "y_min": -0.475,
+     "y_max": 0.475,
+     "width": 1.75,
+     "height": 0.95,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetR6_2": "1",
+     "NetC10_1": "2"
+    },
+    "net_pin_roles": {
+     "NetR6_2": "",
+     "NetC10_1": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "NetR6_2",
+     "area_mm2": 0.275,
+     "width_mm": 0.55,
+     "height_mm": 0.5,
+     "x_offset": -0.45,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetR6_2",
+      "area_mm2": 0.275,
+      "width_mm": 0.55,
+      "height_mm": 0.5,
+      "x_offset": -0.45,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "NetC10_1",
+      "area_mm2": 0.275,
+      "width_mm": 0.55,
+      "height_mm": 0.5,
+      "x_offset": 0.45,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "C28": {
+    "ref": "C28",
+    "value": "GRM21BD72A225ME01K",
+    "footprint": "FP-GRM21B-0_2-e0_2_0_7-IPC_B",
+    "footprint_full": "Vault:FP-GRM21B-0_2-e0_2_0_7-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.8031,
+     "x_max": 1.8031,
+     "y_min": -1.0781,
+     "y_max": 1.0781,
+     "width": 3.6062,
+     "height": 2.1562,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "VDC": "1",
+     "MIDPOINT": "2"
+    },
+    "net_pin_roles": {
+     "VDC": "",
+     "MIDPOINT": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "VDC",
+     "area_mm2": 1.827,
+     "width_mm": 1.2546,
+     "height_mm": 1.4562,
+     "x_offset": -0.8258,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "VDC",
+      "area_mm2": 1.827,
+      "width_mm": 1.2546,
+      "height_mm": 1.4562,
+      "x_offset": -0.8258,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "MIDPOINT",
+      "area_mm2": 1.827,
+      "width_mm": 1.2546,
+      "height_mm": 1.4562,
+      "x_offset": 0.8258,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "R13": {
+    "ref": "R13",
+    "value": "filter res",
+    "footprint": "RESC0402(1005)_L",
+    "footprint_full": "Vault:RESC0402(1005)_L",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.875,
+     "x_max": 0.875,
+     "y_min": -0.475,
+     "y_max": 0.475,
+     "width": 1.75,
+     "height": 0.95,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetR12_2": "1",
+     "NetC10_2": "2"
+    },
+    "net_pin_roles": {
+     "NetR12_2": "",
+     "NetC10_2": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "NetR12_2",
+     "area_mm2": 0.275,
+     "width_mm": 0.55,
+     "height_mm": 0.5,
+     "x_offset": -0.45,
+     "y_offset": -0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetR12_2",
+      "area_mm2": 0.275,
+      "width_mm": 0.55,
+      "height_mm": 0.5,
+      "x_offset": -0.45,
+      "y_offset": -0.0
+     },
+     {
+      "number": "2",
+      "net": "NetC10_2",
+      "area_mm2": 0.275,
+      "width_mm": 0.55,
+      "height_mm": 0.5,
+      "x_offset": 0.45,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "Q3": {
+    "ref": "Q3",
+    "value": "IGC037S12S1",
+    "footprint": "IFX-PG-TSON-6-2-V",
+    "footprint_full": "SamacSys:IFX-PG-TSON-6-2-V",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -3.45,
+     "x_max": 3.45,
+     "y_min": -2.25,
+     "y_max": 2.75,
+     "width": 6.9,
+     "height": 5.0,
+     "x_offset": 0.0,
+     "y_offset": 0.25,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetQ3_1": "1",
+     "MIDPOINT": "4",
+     "NetQ3_3": "6"
+    },
+    "net_pin_roles": {
+     "NetQ3_1": "",
+     "MIDPOINT": "",
+     "NetQ3_3": ""
+    },
+    "largest_pad": {
+     "number": "5",
+     "net": "NetQ3_3",
+     "area_mm2": 1.696,
+     "width_mm": 0.53,
+     "height_mm": 3.2,
+     "x_offset": 2.24,
+     "y_offset": 0.275
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetQ3_1",
+      "area_mm2": 0.4505,
+      "width_mm": 0.53,
+      "height_mm": 0.85,
+      "x_offset": -2.24,
+      "y_offset": -0.9
+     },
+     {
+      "number": "2",
+      "net": "MIDPOINT",
+      "area_mm2": 1.12,
+      "width_mm": 0.35,
+      "height_mm": 3.2,
+      "x_offset": -1.075,
+      "y_offset": 0.275
+     },
+     {
+      "number": "3",
+      "net": "NetQ3_3",
+      "area_mm2": 1.12,
+      "width_mm": 0.35,
+      "height_mm": 3.2,
+      "x_offset": 0.0,
+      "y_offset": 0.275
+     },
+     {
+      "number": "4",
+      "net": "MIDPOINT",
+      "area_mm2": 1.12,
+      "width_mm": 0.35,
+      "height_mm": 3.2,
+      "x_offset": 1.075,
+      "y_offset": 0.275
+     },
+     {
+      "number": "5",
+      "net": "NetQ3_3",
+      "area_mm2": 1.696,
+      "width_mm": 0.53,
+      "height_mm": 3.2,
+      "x_offset": 2.24,
+      "y_offset": 0.275
+     },
+     {
+      "number": "6",
+      "net": "NetQ3_3",
+      "area_mm2": 1.0335,
+      "width_mm": 0.53,
+      "height_mm": 1.95,
+      "x_offset": -2.24,
+      "y_offset": 0.9
+     }
+    ]
+   },
+   "C32": {
+    "ref": "C32",
+    "value": "C1005X7S2A103K050BB",
+    "footprint": "FP-C1005-050-0_05-IPC_B",
+    "footprint_full": "Vault:FP-C1005-050-0_05-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.9862,
+     "x_max": 0.9862,
+     "y_min": -0.5362,
+     "y_max": 0.5362,
+     "width": 1.9724,
+     "height": 1.0724,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "VDC": "1",
+     "MIDPOINT": "2"
+    },
+    "net_pin_roles": {
+     "VDC": "",
+     "MIDPOINT": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "VDC",
+     "area_mm2": 0.366,
+     "width_mm": 0.6393,
+     "height_mm": 0.5725,
+     "x_offset": -0.4166,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "VDC",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": -0.4166,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "MIDPOINT",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": 0.4166,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "Q4": {
+    "ref": "Q4",
+    "value": "IGC037S12S1",
+    "footprint": "IFX-PG-TSON-6-2-V",
+    "footprint_full": "SamacSys:IFX-PG-TSON-6-2-V",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -3.45,
+     "x_max": 3.45,
+     "y_min": -2.25,
+     "y_max": 2.75,
+     "width": 6.9,
+     "height": 5.0,
+     "x_offset": 0.0,
+     "y_offset": 0.25,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetQ3_1": "1",
+     "SW": "4",
+     "NetQ3_3": "6"
+    },
+    "net_pin_roles": {
+     "NetQ3_1": "",
+     "SW": "",
+     "NetQ3_3": ""
+    },
+    "largest_pad": {
+     "number": "5",
+     "net": "NetQ3_3",
+     "area_mm2": 1.696,
+     "width_mm": 0.53,
+     "height_mm": 3.2,
+     "x_offset": 2.24,
+     "y_offset": 0.275
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetQ3_1",
+      "area_mm2": 0.4505,
+      "width_mm": 0.53,
+      "height_mm": 0.85,
+      "x_offset": -2.24,
+      "y_offset": -0.9
+     },
+     {
+      "number": "2",
+      "net": "SW",
+      "area_mm2": 1.12,
+      "width_mm": 0.35,
+      "height_mm": 3.2,
+      "x_offset": -1.075,
+      "y_offset": 0.275
+     },
+     {
+      "number": "3",
+      "net": "NetQ3_3",
+      "area_mm2": 1.12,
+      "width_mm": 0.35,
+      "height_mm": 3.2,
+      "x_offset": 0.0,
+      "y_offset": 0.275
+     },
+     {
+      "number": "4",
+      "net": "SW",
+      "area_mm2": 1.12,
+      "width_mm": 0.35,
+      "height_mm": 3.2,
+      "x_offset": 1.075,
+      "y_offset": 0.275
+     },
+     {
+      "number": "5",
+      "net": "NetQ3_3",
+      "area_mm2": 1.696,
+      "width_mm": 0.53,
+      "height_mm": 3.2,
+      "x_offset": 2.24,
+      "y_offset": 0.275
+     },
+     {
+      "number": "6",
+      "net": "NetQ3_3",
+      "area_mm2": 1.0335,
+      "width_mm": 0.53,
+      "height_mm": 1.95,
+      "x_offset": -2.24,
+      "y_offset": 0.9
+     }
+    ]
+   },
+   "C30": {
+    "ref": "C30",
+    "value": "GRM21BD72A225ME01K",
+    "footprint": "FP-GRM21B-0_2-e0_2_0_7-IPC_B",
+    "footprint_full": "Vault:FP-GRM21B-0_2-e0_2_0_7-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.8031,
+     "x_max": 1.8031,
+     "y_min": -1.0781,
+     "y_max": 1.0781,
+     "width": 3.6062,
+     "height": 2.1562,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "MIDPOINT": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "MIDPOINT": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "MIDPOINT",
+     "area_mm2": 1.827,
+     "width_mm": 1.2546,
+     "height_mm": 1.4562,
+     "x_offset": -0.8258,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "MIDPOINT",
+      "area_mm2": 1.827,
+      "width_mm": 1.2546,
+      "height_mm": 1.4562,
+      "x_offset": -0.8258,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 1.827,
+      "width_mm": 1.2546,
+      "height_mm": 1.4562,
+      "x_offset": 0.8258,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "Q2": {
+    "ref": "Q2",
+    "value": "IGC037S12S1",
+    "footprint": "IFX-PG-TSON-6-2-V",
+    "footprint_full": "SamacSys:IFX-PG-TSON-6-2-V",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -3.45,
+     "x_max": 3.45,
+     "y_min": -2.25,
+     "y_max": 2.75,
+     "width": 6.9,
+     "height": 5.0,
+     "x_offset": 0.0,
+     "y_offset": 0.25,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetQ2_1": "1",
+     "SW": "4",
+     "GND": "6"
+    },
+    "net_pin_roles": {
+     "NetQ2_1": "",
+     "SW": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "5",
+     "net": "GND",
+     "area_mm2": 1.696,
+     "width_mm": 0.53,
+     "height_mm": 3.2,
+     "x_offset": 2.24,
+     "y_offset": 0.275
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetQ2_1",
+      "area_mm2": 0.4505,
+      "width_mm": 0.53,
+      "height_mm": 0.85,
+      "x_offset": -2.24,
+      "y_offset": -0.9
+     },
+     {
+      "number": "2",
+      "net": "SW",
+      "area_mm2": 1.12,
+      "width_mm": 0.35,
+      "height_mm": 3.2,
+      "x_offset": -1.075,
+      "y_offset": 0.275
+     },
+     {
+      "number": "3",
+      "net": "GND",
+      "area_mm2": 1.12,
+      "width_mm": 0.35,
+      "height_mm": 3.2,
+      "x_offset": 0.0,
+      "y_offset": 0.275
+     },
+     {
+      "number": "4",
+      "net": "SW",
+      "area_mm2": 1.12,
+      "width_mm": 0.35,
+      "height_mm": 3.2,
+      "x_offset": 1.075,
+      "y_offset": 0.275
+     },
+     {
+      "number": "5",
+      "net": "GND",
+      "area_mm2": 1.696,
+      "width_mm": 0.53,
+      "height_mm": 3.2,
+      "x_offset": 2.24,
+      "y_offset": 0.275
+     },
+     {
+      "number": "6",
+      "net": "GND",
+      "area_mm2": 1.0335,
+      "width_mm": 0.53,
+      "height_mm": 1.95,
+      "x_offset": -2.24,
+      "y_offset": 0.9
+     }
+    ]
+   },
+   "C11": {
+    "ref": "C11",
+    "value": "fitler cap",
+    "footprint": "FP-CGA2B-IPC_B",
+    "footprint_full": "Vault:FP-CGA2B-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.9862,
+     "x_max": 0.9862,
+     "y_min": -0.5362,
+     "y_max": 0.5362,
+     "width": 1.9724,
+     "height": 1.0724,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetC10_1": "1",
+     "NetC10_2": "2"
+    },
+    "net_pin_roles": {
+     "NetC10_1": "",
+     "NetC10_2": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "NetC10_1",
+     "area_mm2": 0.2132,
+     "width_mm": 0.3725,
+     "height_mm": 0.5725,
+     "x_offset": -0.55,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetC10_1",
+      "area_mm2": 0.2132,
+      "width_mm": 0.3725,
+      "height_mm": 0.5725,
+      "x_offset": -0.55,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "NetC10_2",
+      "area_mm2": 0.2132,
+      "width_mm": 0.3725,
+      "height_mm": 0.5725,
+      "x_offset": 0.55,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "J1": {
+    "ref": "J1",
+    "value": "1935776",
+    "footprint": "CONN_1935776_PXC",
+    "footprint_full": "SamacSys:CONN_1935776_PXC",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.8302,
+     "x_max": 7.8302,
+     "y_min": -4.8302,
+     "y_max": 4.8302,
+     "width": 10.6604,
+     "height": 9.6604,
+     "x_offset": 2.5,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetC1_2": "1",
+     "NetJ1_2": "2"
+    },
+    "net_pin_roles": {
+     "NetC1_2": "",
+     "NetJ1_2": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "NetC1_2",
+     "area_mm2": 3.2523,
+     "width_mm": 1.8034,
+     "height_mm": 1.8034,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetC1_2",
+      "area_mm2": 3.2523,
+      "width_mm": 1.8034,
+      "height_mm": 1.8034,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "NetJ1_2",
+      "area_mm2": 3.2523,
+      "width_mm": 1.8034,
+      "height_mm": 1.8034,
+      "x_offset": 5.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "C1": {
+    "ref": "C1",
+    "value": "R60EW61005000K",
+    "footprint": "FP-R60EW61005000K-MFG",
+    "footprint_full": "Vault:FP-R60EW61005000K-MFG",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -21.1,
+     "x_max": 21.1,
+     "y_min": -10.35,
+     "y_max": 10.35,
+     "width": 42.2,
+     "height": 20.7,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "SW": "1",
+     "NetC1_2": "2"
+    },
+    "net_pin_roles": {
+     "SW": "",
+     "NetC1_2": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "SW",
+     "area_mm2": 3.4225,
+     "width_mm": 1.85,
+     "height_mm": 1.85,
+     "x_offset": -18.75,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "SW",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": -18.75,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "NetC1_2",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 18.75,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "P4": {
+    "ref": "P4",
+    "value": "FCR7350B",
+    "footprint": "FP-FCR7350B-MFG",
+    "footprint_full": "Vault:FP-FCR7350B-MFG",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -16.7,
+     "x_max": 16.7,
+     "y_min": -6.205,
+     "y_max": 6.205,
+     "width": 33.4,
+     "height": 12.41,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "GND": "1"
+    },
+    "net_pin_roles": {
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "GND",
+     "area_mm2": 11.2225,
+     "width_mm": 3.35,
+     "height_mm": 3.35,
+     "x_offset": 11.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "GND",
+      "area_mm2": 11.2225,
+      "width_mm": 3.35,
+      "height_mm": 3.35,
+      "x_offset": 11.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 4.64,
+      "y_offset": -5.08
+     },
+     {
+      "number": "3",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 14.8,
+      "y_offset": -5.08
+     },
+     {
+      "number": "4",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 4.64,
+      "y_offset": 5.08
+     },
+     {
+      "number": "5",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 14.8,
+      "y_offset": 5.08
+     }
+    ]
+   },
+   "C38": {
+    "ref": "C38",
+    "value": "C1005X7S2A103K050BB",
+    "footprint": "FP-C1005-050-0_05-IPC_B",
+    "footprint_full": "Vault:FP-C1005-050-0_05-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.9862,
+     "x_max": 0.9862,
+     "y_min": -0.5362,
+     "y_max": 0.5362,
+     "width": 1.9724,
+     "height": 1.0724,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "MIDPOINT": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "MIDPOINT": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "MIDPOINT",
+     "area_mm2": 0.366,
+     "width_mm": 0.6393,
+     "height_mm": 0.5725,
+     "x_offset": -0.4166,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "MIDPOINT",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": -0.4166,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": 0.4166,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "C9": {
+    "ref": "C9",
+    "value": "EKYB101ELL102MM40S",
+    "footprint": "CAPPRD750W80D1825H4150",
+    "footprint_full": "SamacSys:CAPPRD750W80D1825H4150",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -5.9,
+     "x_max": 13.4,
+     "y_min": -9.65,
+     "y_max": 9.65,
+     "width": 19.3,
+     "height": 19.3,
+     "x_offset": 3.75,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "MIDPOINT": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "MIDPOINT": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "MIDPOINT",
+     "area_mm2": 2.25,
+     "width_mm": 1.5,
+     "height_mm": 1.5,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "MIDPOINT",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 7.5,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R3": {
+    "ref": "R3",
+    "value": "RMCF2010FT20K0",
+    "footprint": "RES_RMCF2010_STP",
+    "footprint_full": "SamacSys:RES_RMCF2010_STP",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -3.2893,
+     "x_max": 3.2893,
+     "y_min": -1.6764,
+     "y_max": 1.6764,
+     "width": 6.5786,
+     "height": 3.3528,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "GND": "1",
+     "MIDPOINT": "2"
+    },
+    "net_pin_roles": {
+     "GND": "",
+     "MIDPOINT": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "GND",
+     "area_mm2": 3.5561,
+     "width_mm": 1.3208,
+     "height_mm": 2.6924,
+     "x_offset": -2.2987,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "GND",
+      "area_mm2": 3.5561,
+      "width_mm": 1.3208,
+      "height_mm": 2.6924,
+      "x_offset": -2.2987,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "MIDPOINT",
+      "area_mm2": 3.5561,
+      "width_mm": 1.3208,
+      "height_mm": 2.6924,
+      "x_offset": 2.2987,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "C10": {
+    "ref": "C10",
+    "value": "fitler cap",
+    "footprint": "FP-CGA2B-IPC_B",
+    "footprint_full": "Vault:FP-CGA2B-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.9862,
+     "x_max": 0.9862,
+     "y_min": -0.5362,
+     "y_max": 0.5362,
+     "width": 1.9724,
+     "height": 1.0724,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetC10_1": "1",
+     "NetC10_2": "2"
+    },
+    "net_pin_roles": {
+     "NetC10_1": "",
+     "NetC10_2": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "NetC10_1",
+     "area_mm2": 0.2132,
+     "width_mm": 0.3725,
+     "height_mm": 0.5725,
+     "x_offset": -0.55,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetC10_1",
+      "area_mm2": 0.2132,
+      "width_mm": 0.3725,
+      "height_mm": 0.5725,
+      "x_offset": -0.55,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "NetC10_2",
+      "area_mm2": 0.2132,
+      "width_mm": 0.3725,
+      "height_mm": 0.5725,
+      "x_offset": 0.55,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "C12": {
+    "ref": "C12",
+    "value": "fitler cap",
+    "footprint": "FP-CGA2B-IPC_B",
+    "footprint_full": "Vault:FP-CGA2B-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.9862,
+     "x_max": 0.9862,
+     "y_min": -0.5362,
+     "y_max": 0.5362,
+     "width": 1.9724,
+     "height": 1.0724,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetC10_1": "1",
+     "NetC10_2": "2"
+    },
+    "net_pin_roles": {
+     "NetC10_1": "",
+     "NetC10_2": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "NetC10_1",
+     "area_mm2": 0.2132,
+     "width_mm": 0.3725,
+     "height_mm": 0.5725,
+     "x_offset": -0.55,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetC10_1",
+      "area_mm2": 0.2132,
+      "width_mm": 0.3725,
+      "height_mm": 0.5725,
+      "x_offset": -0.55,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "NetC10_2",
+      "area_mm2": 0.2132,
+      "width_mm": 0.3725,
+      "height_mm": 0.5725,
+      "x_offset": 0.55,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "C31": {
+    "ref": "C31",
+    "value": "C2012X5R2A475K125AC",
+    "footprint": "FP-GRM21B-0_2-e0_2_0_7-IPC_B",
+    "footprint_full": "Vault:FP-GRM21B-0_2-e0_2_0_7-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.8031,
+     "x_max": 1.8031,
+     "y_min": -1.0781,
+     "y_max": 1.0781,
+     "width": 3.6062,
+     "height": 2.1562,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "MIDPOINT": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "MIDPOINT": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "MIDPOINT",
+     "area_mm2": 1.827,
+     "width_mm": 1.2546,
+     "height_mm": 1.4562,
+     "x_offset": -0.8258,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "MIDPOINT",
+      "area_mm2": 1.827,
+      "width_mm": 1.2546,
+      "height_mm": 1.4562,
+      "x_offset": -0.8258,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 1.827,
+      "width_mm": 1.2546,
+      "height_mm": 1.4562,
+      "x_offset": 0.8258,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "C8": {
+    "ref": "C8",
+    "value": "EKYB101ELL102MM40S",
+    "footprint": "CAPPRD750W80D1825H4150",
+    "footprint_full": "SamacSys:CAPPRD750W80D1825H4150",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -5.9,
+     "x_max": 13.4,
+     "y_min": -9.65,
+     "y_max": 9.65,
+     "width": 19.3,
+     "height": 19.3,
+     "x_offset": 3.75,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "VDC": "1",
+     "MIDPOINT": "2"
+    },
+    "net_pin_roles": {
+     "VDC": "",
+     "MIDPOINT": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "VDC",
+     "area_mm2": 2.25,
+     "width_mm": 1.5,
+     "height_mm": 1.5,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "VDC",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "MIDPOINT",
+      "area_mm2": 2.25,
+      "width_mm": 1.5,
+      "height_mm": 1.5,
+      "x_offset": 7.5,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "P5": {
+    "ref": "P5",
+    "value": "61300511121",
+    "footprint": "61300511121",
+    "footprint_full": "Vault:61300511121",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -6.725,
+     "x_max": 6.725,
+     "y_min": -1.57,
+     "y_max": 1.57,
+     "width": 13.45,
+     "height": 3.14,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetP5_1": "1",
+     "NetP5_2": "2",
+     "NetP5_4": "4",
+     "GND": "5"
+    },
+    "net_pin_roles": {
+     "NetP5_1": "",
+     "NetP5_2": "",
+     "NetP5_4": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "NetP5_1",
+     "area_mm2": 2.56,
+     "width_mm": 1.6,
+     "height_mm": 1.6,
+     "x_offset": -5.08,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetP5_1",
+      "area_mm2": 2.56,
+      "width_mm": 1.6,
+      "height_mm": 1.6,
+      "x_offset": -5.08,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "NetP5_2",
+      "area_mm2": 2.56,
+      "width_mm": 1.6,
+      "height_mm": 1.6,
+      "x_offset": -2.54,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "",
+      "area_mm2": 2.56,
+      "width_mm": 1.6,
+      "height_mm": 1.6,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "4",
+      "net": "NetP5_4",
+      "area_mm2": 2.56,
+      "width_mm": 1.6,
+      "height_mm": 1.6,
+      "x_offset": 2.54,
+      "y_offset": 0.0
+     },
+     {
+      "number": "5",
+      "net": "GND",
+      "area_mm2": 2.56,
+      "width_mm": 1.6,
+      "height_mm": 1.6,
+      "x_offset": 5.08,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "MH6": {
+    "ref": "MH6",
+    "value": "MountingHole",
+    "footprint": "",
+    "footprint_full": "",
+    "footprint_lib": "",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.25,
+     "x_max": 2.25,
+     "y_min": -2.25,
+     "y_max": 2.25,
+     "width": 4.5,
+     "height": 4.5,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "fab+pads"
+    },
+    "nets": {},
+    "net_pin_roles": {},
+    "largest_pad": {
+     "number": "1",
+     "net": "",
+     "area_mm2": 16.0,
+     "width_mm": 4.0,
+     "height_mm": 4.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "",
+      "area_mm2": 16.0,
+      "width_mm": 4.0,
+      "height_mm": 4.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "MH3": {
+    "ref": "MH3",
+    "value": "MountingHole",
+    "footprint": "",
+    "footprint_full": "",
+    "footprint_lib": "",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.84,
+     "x_max": 1.84,
+     "y_min": -1.84,
+     "y_max": 1.84,
+     "width": 3.68,
+     "height": 3.68,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "fab+pads"
+    },
+    "nets": {
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "2",
+     "net": "GND",
+     "area_mm2": 2.3226,
+     "width_mm": 1.524,
+     "height_mm": 1.524,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 2.3226,
+      "width_mm": 1.524,
+      "height_mm": 1.524,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "MH5": {
+    "ref": "MH5",
+    "value": "MountingHole",
+    "footprint": "",
+    "footprint_full": "",
+    "footprint_lib": "",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.25,
+     "x_max": 2.25,
+     "y_min": -2.25,
+     "y_max": 2.25,
+     "width": 4.5,
+     "height": 4.5,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "fab+pads"
+    },
+    "nets": {},
+    "net_pin_roles": {},
+    "largest_pad": {
+     "number": "1",
+     "net": "",
+     "area_mm2": 16.0,
+     "width_mm": 4.0,
+     "height_mm": 4.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "",
+      "area_mm2": 16.0,
+      "width_mm": 4.0,
+      "height_mm": 4.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "P1": {
+    "ref": "P1",
+    "value": "FCR7350R",
+    "footprint": "FP-FCR7350B-MFG",
+    "footprint_full": "Vault:FP-FCR7350B-MFG",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -16.7,
+     "x_max": 16.7,
+     "y_min": -6.205,
+     "y_max": 6.205,
+     "width": 33.4,
+     "height": 12.41,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "+5": "1"
+    },
+    "net_pin_roles": {
+     "+5": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "+5",
+     "area_mm2": 11.2225,
+     "width_mm": 3.35,
+     "height_mm": 3.35,
+     "x_offset": 11.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "+5",
+      "area_mm2": 11.2225,
+      "width_mm": 3.35,
+      "height_mm": 3.35,
+      "x_offset": 11.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 4.64,
+      "y_offset": -5.08
+     },
+     {
+      "number": "3",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 14.8,
+      "y_offset": -5.08
+     },
+     {
+      "number": "4",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 4.64,
+      "y_offset": 5.08
+     },
+     {
+      "number": "5",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 14.8,
+      "y_offset": 5.08
+     }
+    ]
+   },
+   "C29": {
+    "ref": "C29",
+    "value": "C2012X5R2A475K125AC",
+    "footprint": "FP-GRM21B-0_2-e0_2_0_7-IPC_B",
+    "footprint_full": "Vault:FP-GRM21B-0_2-e0_2_0_7-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.8031,
+     "x_max": 1.8031,
+     "y_min": -1.0781,
+     "y_max": 1.0781,
+     "width": 3.6062,
+     "height": 2.1562,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "VDC": "1",
+     "MIDPOINT": "2"
+    },
+    "net_pin_roles": {
+     "VDC": "",
+     "MIDPOINT": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "VDC",
+     "area_mm2": 1.827,
+     "width_mm": 1.2546,
+     "height_mm": 1.4562,
+     "x_offset": -0.8258,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "VDC",
+      "area_mm2": 1.827,
+      "width_mm": 1.2546,
+      "height_mm": 1.4562,
+      "x_offset": -0.8258,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "MIDPOINT",
+      "area_mm2": 1.827,
+      "width_mm": 1.2546,
+      "height_mm": 1.4562,
+      "x_offset": 0.8258,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "C35": {
+    "ref": "C35",
+    "value": "C1005X7S2A103K050BB",
+    "footprint": "FP-C1005-050-0_05-IPC_B",
+    "footprint_full": "Vault:FP-C1005-050-0_05-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.9862,
+     "x_max": 0.9862,
+     "y_min": -0.5362,
+     "y_max": 0.5362,
+     "width": 1.9724,
+     "height": 1.0724,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "VDC": "1",
+     "MIDPOINT": "2"
+    },
+    "net_pin_roles": {
+     "VDC": "",
+     "MIDPOINT": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "VDC",
+     "area_mm2": 0.366,
+     "width_mm": 0.6393,
+     "height_mm": 0.5725,
+     "x_offset": -0.4166,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "VDC",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": -0.4166,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "MIDPOINT",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": 0.4166,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "MH2": {
+    "ref": "MH2",
+    "value": "MountingHole",
+    "footprint": "",
+    "footprint_full": "",
+    "footprint_lib": "",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.25,
+     "x_max": 2.25,
+     "y_min": -2.25,
+     "y_max": 2.25,
+     "width": 4.5,
+     "height": 4.5,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "fab+pads"
+    },
+    "nets": {},
+    "net_pin_roles": {},
+    "largest_pad": {
+     "number": "1",
+     "net": "",
+     "area_mm2": 16.0,
+     "width_mm": 4.0,
+     "height_mm": 4.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "",
+      "area_mm2": 16.0,
+      "width_mm": 4.0,
+      "height_mm": 4.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "MH4": {
+    "ref": "MH4",
+    "value": "MountingHole",
+    "footprint": "",
+    "footprint_full": "",
+    "footprint_lib": "",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.84,
+     "x_max": 1.84,
+     "y_min": -1.84,
+     "y_max": 1.84,
+     "width": 3.68,
+     "height": 3.68,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "fab+pads"
+    },
+    "nets": {
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "2",
+     "net": "GND",
+     "area_mm2": 2.3226,
+     "width_mm": 1.524,
+     "height_mm": 1.524,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 2.3226,
+      "width_mm": 1.524,
+      "height_mm": 1.524,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "J2": {
+    "ref": "J2",
+    "value": "66012102111404",
+    "footprint": "66012102111404",
+    "footprint_full": "Vault:66012102111404",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.33,
+     "x_max": 2.33,
+     "y_min": -2.335,
+     "y_max": 2.335,
+     "width": 4.66,
+     "height": 4.67,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetC10_1": "1",
+     "NetC10_2": "3"
+    },
+    "net_pin_roles": {
+     "NetC10_1": "",
+     "NetC10_2": ""
+    },
+    "largest_pad": {
+     "number": "2",
+     "net": "NetC10_2",
+     "area_mm2": 3.36,
+     "width_mm": 0.8,
+     "height_mm": 4.2,
+     "x_offset": -1.7,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "",
+      "net": "",
+      "area_mm2": 0.0,
+      "width_mm": 0.0,
+      "height_mm": 0.0,
+      "x_offset": -2.105,
+      "y_offset": 2.11
+     },
+     {
+      "number": "",
+      "net": "",
+      "area_mm2": 0.0,
+      "width_mm": 0.0,
+      "height_mm": 0.0,
+      "x_offset": 2.105,
+      "y_offset": 2.11
+     },
+     {
+      "number": "1",
+      "net": "NetC10_1",
+      "area_mm2": 2.1609,
+      "width_mm": 1.47,
+      "height_mm": 1.47,
+      "x_offset": -0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "NetC10_2",
+      "area_mm2": 3.36,
+      "width_mm": 0.8,
+      "height_mm": 4.2,
+      "x_offset": -1.7,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "NetC10_2",
+      "area_mm2": 3.36,
+      "width_mm": 0.8,
+      "height_mm": 4.2,
+      "x_offset": 1.7,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "C33": {
+    "ref": "C33",
+    "value": "C1005X7S2A103K050BB",
+    "footprint": "FP-C1005-050-0_05-IPC_B",
+    "footprint_full": "Vault:FP-C1005-050-0_05-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.9862,
+     "x_max": 0.9862,
+     "y_min": -0.5362,
+     "y_max": 0.5362,
+     "width": 1.9724,
+     "height": 1.0724,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "VDC": "1",
+     "MIDPOINT": "2"
+    },
+    "net_pin_roles": {
+     "VDC": "",
+     "MIDPOINT": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "VDC",
+     "area_mm2": 0.366,
+     "width_mm": 0.6393,
+     "height_mm": 0.5725,
+     "x_offset": -0.4166,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "VDC",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": -0.4166,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "MIDPOINT",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": 0.4166,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "Q1": {
+    "ref": "Q1",
+    "value": "IGC037S12S1",
+    "footprint": "IFX-PG-TSON-6-2-V",
+    "footprint_full": "SamacSys:IFX-PG-TSON-6-2-V",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -3.45,
+     "x_max": 3.45,
+     "y_min": -2.25,
+     "y_max": 2.75,
+     "width": 6.9,
+     "height": 5.0,
+     "x_offset": 0.0,
+     "y_offset": 0.25,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetQ1_1": "1",
+     "VDC": "4",
+     "SW": "6"
+    },
+    "net_pin_roles": {
+     "NetQ1_1": "",
+     "VDC": "",
+     "SW": ""
+    },
+    "largest_pad": {
+     "number": "5",
+     "net": "SW",
+     "area_mm2": 1.696,
+     "width_mm": 0.53,
+     "height_mm": 3.2,
+     "x_offset": 2.24,
+     "y_offset": 0.275
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetQ1_1",
+      "area_mm2": 0.4505,
+      "width_mm": 0.53,
+      "height_mm": 0.85,
+      "x_offset": -2.24,
+      "y_offset": -0.9
+     },
+     {
+      "number": "2",
+      "net": "VDC",
+      "area_mm2": 1.12,
+      "width_mm": 0.35,
+      "height_mm": 3.2,
+      "x_offset": -1.075,
+      "y_offset": 0.275
+     },
+     {
+      "number": "3",
+      "net": "SW",
+      "area_mm2": 1.12,
+      "width_mm": 0.35,
+      "height_mm": 3.2,
+      "x_offset": 0.0,
+      "y_offset": 0.275
+     },
+     {
+      "number": "4",
+      "net": "VDC",
+      "area_mm2": 1.12,
+      "width_mm": 0.35,
+      "height_mm": 3.2,
+      "x_offset": 1.075,
+      "y_offset": 0.275
+     },
+     {
+      "number": "5",
+      "net": "SW",
+      "area_mm2": 1.696,
+      "width_mm": 0.53,
+      "height_mm": 3.2,
+      "x_offset": 2.24,
+      "y_offset": 0.275
+     },
+     {
+      "number": "6",
+      "net": "SW",
+      "area_mm2": 1.0335,
+      "width_mm": 0.53,
+      "height_mm": 1.95,
+      "x_offset": -2.24,
+      "y_offset": 0.9
+     }
+    ]
+   },
+   "TP7": {
+    "ref": "TP7",
+    "value": "5018",
+    "footprint": "TP470X343",
+    "footprint_full": "SamacSys:TP470X343",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.625,
+     "x_max": 2.625,
+     "y_min": -1.99,
+     "y_max": 1.99,
+     "width": 5.25,
+     "height": 3.98,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "GND": "TP"
+    },
+    "net_pin_roles": {
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "TP",
+     "net": "GND",
+     "area_mm2": 16.121,
+     "width_mm": 4.7,
+     "height_mm": 3.43,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "TP",
+      "net": "GND",
+      "area_mm2": 16.121,
+      "width_mm": 4.7,
+      "height_mm": 3.43,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "C13": {
+    "ref": "C13",
+    "value": "fitler cap",
+    "footprint": "FP-CGA2B-IPC_B",
+    "footprint_full": "Vault:FP-CGA2B-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.9862,
+     "x_max": 0.9862,
+     "y_min": -0.5362,
+     "y_max": 0.5362,
+     "width": 1.9724,
+     "height": 1.0724,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "NetC10_1": "1",
+     "NetC10_2": "2"
+    },
+    "net_pin_roles": {
+     "NetC10_1": "",
+     "NetC10_2": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "NetC10_1",
+     "area_mm2": 0.2132,
+     "width_mm": 0.3725,
+     "height_mm": 0.5725,
+     "x_offset": -0.55,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "NetC10_1",
+      "area_mm2": 0.2132,
+      "width_mm": 0.3725,
+      "height_mm": 0.5725,
+      "x_offset": -0.55,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "NetC10_2",
+      "area_mm2": 0.2132,
+      "width_mm": 0.3725,
+      "height_mm": 0.5725,
+      "x_offset": 0.55,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "C37": {
+    "ref": "C37",
+    "value": "C1005X7S2A103K050BB",
+    "footprint": "FP-C1005-050-0_05-IPC_B",
+    "footprint_full": "Vault:FP-C1005-050-0_05-IPC_B",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -0.9862,
+     "x_max": 0.9862,
+     "y_min": -0.5362,
+     "y_max": 0.5362,
+     "width": 1.9724,
+     "height": 1.0724,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "MIDPOINT": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "MIDPOINT": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "MIDPOINT",
+     "area_mm2": 0.366,
+     "width_mm": 0.6393,
+     "height_mm": 0.5725,
+     "x_offset": -0.4166,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "MIDPOINT",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": -0.4166,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 0.366,
+      "width_mm": 0.6393,
+      "height_mm": 0.5725,
+      "x_offset": 0.4166,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "P2": {
+    "ref": "P2",
+    "value": "FCR7350B",
+    "footprint": "FP-FCR7350B-MFG",
+    "footprint_full": "Vault:FP-FCR7350B-MFG",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -16.7,
+     "x_max": 16.7,
+     "y_min": -6.205,
+     "y_max": 6.205,
+     "width": 33.4,
+     "height": 12.41,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "GND": "1"
+    },
+    "net_pin_roles": {
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "GND",
+     "area_mm2": 11.2225,
+     "width_mm": 3.35,
+     "height_mm": 3.35,
+     "x_offset": 11.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "GND",
+      "area_mm2": 11.2225,
+      "width_mm": 3.35,
+      "height_mm": 3.35,
+      "x_offset": 11.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 4.64,
+      "y_offset": -5.08
+     },
+     {
+      "number": "3",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 14.8,
+      "y_offset": -5.08
+     },
+     {
+      "number": "4",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 4.64,
+      "y_offset": 5.08
+     },
+     {
+      "number": "5",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 14.8,
+      "y_offset": 5.08
+     }
+    ]
+   },
+   "TP1": {
+    "ref": "TP1",
+    "value": "5018",
+    "footprint": "TP470X343",
+    "footprint_full": "SamacSys:TP470X343",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.625,
+     "x_max": 2.625,
+     "y_min": -1.99,
+     "y_max": 1.99,
+     "width": 5.25,
+     "height": 3.98,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "VDC": "TP"
+    },
+    "net_pin_roles": {
+     "VDC": ""
+    },
+    "largest_pad": {
+     "number": "TP",
+     "net": "VDC",
+     "area_mm2": 16.121,
+     "width_mm": 4.7,
+     "height_mm": 3.43,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "TP",
+      "net": "VDC",
+      "area_mm2": 16.121,
+      "width_mm": 4.7,
+      "height_mm": 3.43,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "MH1": {
+    "ref": "MH1",
+    "value": "MountingHole",
+    "footprint": "",
+    "footprint_full": "",
+    "footprint_lib": "",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.25,
+     "x_max": 2.25,
+     "y_min": -2.25,
+     "y_max": 2.25,
+     "width": 4.5,
+     "height": 4.5,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "fab+pads"
+    },
+    "nets": {},
+    "net_pin_roles": {},
+    "largest_pad": {
+     "number": "1",
+     "net": "",
+     "area_mm2": 16.0,
+     "width_mm": 4.0,
+     "height_mm": 4.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "",
+      "area_mm2": 16.0,
+      "width_mm": 4.0,
+      "height_mm": 4.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R2": {
+    "ref": "R2",
+    "value": "RMCF2010FT20K0",
+    "footprint": "RES_RMCF2010_STP",
+    "footprint_full": "SamacSys:RES_RMCF2010_STP",
+    "footprint_lib": "SamacSys",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -3.2893,
+     "x_max": 3.2893,
+     "y_min": -1.6764,
+     "y_max": 1.6764,
+     "width": 6.5786,
+     "height": 3.3528,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "MIDPOINT": "1",
+     "VDC": "2"
+    },
+    "net_pin_roles": {
+     "MIDPOINT": "",
+     "VDC": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "MIDPOINT",
+     "area_mm2": 3.5561,
+     "width_mm": 1.3208,
+     "height_mm": 2.6924,
+     "x_offset": -2.2987,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "MIDPOINT",
+      "area_mm2": 3.5561,
+      "width_mm": 1.3208,
+      "height_mm": 2.6924,
+      "x_offset": -2.2987,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "VDC",
+      "area_mm2": 3.5561,
+      "width_mm": 1.3208,
+      "height_mm": 2.6924,
+      "x_offset": 2.2987,
+      "y_offset": -0.0
+     }
+    ]
+   },
+   "P3": {
+    "ref": "P3",
+    "value": "FCR7350R",
+    "footprint": "FP-FCR7350B-MFG",
+    "footprint_full": "Vault:FP-FCR7350B-MFG",
+    "footprint_lib": "Vault",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -16.7,
+     "x_max": 16.7,
+     "y_min": -6.205,
+     "y_max": 6.205,
+     "width": 33.4,
+     "height": 12.41,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "VDC": "1"
+    },
+    "net_pin_roles": {
+     "VDC": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "VDC",
+     "area_mm2": 11.2225,
+     "width_mm": 3.35,
+     "height_mm": 3.35,
+     "x_offset": 11.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "VDC",
+      "area_mm2": 11.2225,
+      "width_mm": 3.35,
+      "height_mm": 3.35,
+      "x_offset": 11.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 4.64,
+      "y_offset": -5.08
+     },
+     {
+      "number": "3",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 14.8,
+      "y_offset": -5.08
+     },
+     {
+      "number": "4",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 4.64,
+      "y_offset": 5.08
+     },
+     {
+      "number": "5",
+      "net": "",
+      "area_mm2": 3.4225,
+      "width_mm": 1.85,
+      "height_mm": 1.85,
+      "x_offset": 14.8,
+      "y_offset": 5.08
+     }
+    ]
+   }
+  }
+ },
+ "human_placement": {
+  "C39": {
+   "x": 62.2799,
+   "y": 43.0952,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "R6": {
+   "x": 99.974,
+   "y": 49.301,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "R12": {
+   "x": 99.212,
+   "y": 49.301,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "TP4": {
+   "x": 24.409,
+   "y": 60.985,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "C36": {
+   "x": 62.2799,
+   "y": 48.0482,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "TP2": {
+   "x": 72.8093,
+   "y": 23.901,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "C34": {
+   "x": 62.2799,
+   "y": 27.457,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "TP3": {
+   "x": 17.297,
+   "y": 36.601,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "R5": {
+   "x": 99.593,
+   "y": 43.586,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "R7": {
+   "x": 99.974,
+   "y": 51.206,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "C28": {
+   "x": 61.493,
+   "y": 21.361,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "R13": {
+   "x": 99.212,
+   "y": 51.206,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "Q3": {
+   "x": 57.535,
+   "y": 36.855,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "C32": {
+   "x": 62.2799,
+   "y": 30.505,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "Q4": {
+   "x": 61.726,
+   "y": 36.855,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "C30": {
+   "x": 61.4879,
+   "y": 50.0747,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "Q2": {
+   "x": 66.827,
+   "y": 39.522,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "C11": {
+   "x": 99.593,
+   "y": 54.254,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "J1": {
+   "x": 134.0364,
+   "y": 36.8086,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "C1": {
+   "x": 104.927,
+   "y": 22.377,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "P4": {
+   "x": 2.497,
+   "y": 11.709,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "C38": {
+   "x": 62.2799,
+   "y": 44.7462,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "C9": {
+   "x": 36.474,
+   "y": 44.087,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "R3": {
+   "x": 22.504,
+   "y": 48.412,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "C10": {
+   "x": 99.593,
+   "y": 52.857,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "C12": {
+   "x": 99.593,
+   "y": 55.651,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "C31": {
+   "x": 61.4879,
+   "y": 52.6147,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "C8": {
+   "x": 36.474,
+   "y": 21.107,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "P5": {
+   "x": 36.601,
+   "y": 68.605,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "MH6": {
+   "x": 126.263,
+   "y": 69.367,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "MH3": {
+   "x": 49.555,
+   "y": 37.617,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "MH5": {
+   "x": 126.263,
+   "y": 4.597,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "P1": {
+   "x": 2.497,
+   "y": 62.128,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "C29": {
+   "x": 61.493,
+   "y": 23.901,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "C35": {
+   "x": 62.2799,
+   "y": 25.933,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "MH2": {
+   "x": 24.663,
+   "y": 69.367,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "MH4": {
+   "x": 85.4325,
+   "y": 37.617,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "J2": {
+   "x": 99.593,
+   "y": 60.858,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "C33": {
+   "x": 62.2799,
+   "y": 28.981,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "Q1": {
+   "x": 66.827,
+   "y": 33.532,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "TP7": {
+   "x": 36.601,
+   "y": 11.709,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "C13": {
+   "x": 99.593,
+   "y": 57.048,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "C37": {
+   "x": 62.2799,
+   "y": 46.3972,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "P2": {
+   "x": 2.497,
+   "y": 48.793,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "TP1": {
+   "x": 31.013,
+   "y": 11.709,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "MH1": {
+   "x": 24.663,
+   "y": 4.597,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "R2": {
+   "x": 22.504,
+   "y": 24.917,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "P3": {
+   "x": 2.497,
+   "y": 24.917,
+   "rotation": 0.0,
+   "side": "front"
+  }
+ },
+ "human_source": "..\\experts_circuits\\Yuqian_TType_Stimulator\\PCB1_toponly.kicad_pcb",
+ "kicad_courtyards": {},
+ "role_overrides": {
+  "input_nets": [
+   "VDC",
+   "+5"
+  ],
+  "rules": {
+   "courtyard_clearance": 0.0,
+   "min_gap": 0.2,
+   "edge_clearance": 0.3,
+   "connectors_from_expert": true
+  },
+  "output_nets": [
+   "NetC1_2",
+   "NetJ1_2"
+  ],
+  "fixed": [
+   "MH1",
+   "MH2",
+   "MH3",
+   "MH4",
+   "MH5",
+   "MH6"
+  ],
+  "not_connectors": [
+   "J2",
+   "P5"
+  ],
+  "extra_heat": [
+   "R5"
+  ],
+  "loops": {
+   "SW_UPPER": [
+    "Q1",
+    "Q3",
+    "Q4",
+    "C28",
+    "C29",
+    "C32",
+    "C33",
+    "C34",
+    "C35"
+   ],
+   "SW_LOWER": [
+    "Q2",
+    "Q3",
+    "Q4",
+    "C30",
+    "C31",
+    "C36",
+    "C37",
+    "C38",
+    "C39"
+   ]
+  }
+ }
+}

@@ -1,0 +1,781 @@
+{
+ "name": "buck12",
+ "topology": "buck",
+ "description": "12 V -> 5 V buck (paper circuit, fabricated)",
+ "source_sch": "test_circuit\\buck_12V_5V\\Buck_converterjlcpcb.kicad_sch",
+ "source_pcb": "test_circuit\\buck_12V_5V\\Buck_converterjlcpcb.kicad_pcb",
+ "expert": false,
+ "component_data": {
+  "board": {
+   "width_mm": 34.35,
+   "height_mm": 42.55,
+   "origin_x_mm": 118.775,
+   "origin_y_mm": 65.775
+  },
+  "components": {
+   "C2": {
+    "ref": "C2",
+    "value": "1u",
+    "footprint": "C_0805_2012Metric",
+    "footprint_full": "Capacitor_SMD:C_0805_2012Metric",
+    "footprint_lib": "Capacitor_SMD",
+    "loop_group": "SW",
+    "courtyard": {
+     "x_min": -1.725,
+     "x_max": 1.725,
+     "y_min": -1.005,
+     "y_max": 1.005,
+     "width": 3.45,
+     "height": 2.01,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(D1-K)": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "Net-(D1-K)": "-",
+     "GND": "+"
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(D1-K)",
+     "area_mm2": 1.45,
+     "width_mm": 1.0,
+     "height_mm": 1.45,
+     "x_offset": -0.95,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(D1-K)",
+      "area_mm2": 1.45,
+      "width_mm": 1.0,
+      "height_mm": 1.45,
+      "x_offset": -0.95,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 1.45,
+      "width_mm": 1.0,
+      "height_mm": 1.45,
+      "x_offset": 0.95,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "U1": {
+    "ref": "U1",
+    "value": "LM2596S-5",
+    "footprint": "TO-263-5_TabPin3",
+    "footprint_full": "Package_TO_SOT_SMD:TO-263-5_TabPin3",
+    "footprint_lib": "Package_TO_SOT_SMD",
+    "loop_group": "SW",
+    "courtyard": {
+     "x_min": -10.225,
+     "x_max": 6.475,
+     "y_min": -5.675,
+     "y_max": 5.675,
+     "width": 16.7,
+     "height": 11.35,
+     "x_offset": -1.875,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(D1-K)": "1",
+     "Net-(D2-K)": "2",
+     "GND": "5",
+     "V_out": "4"
+    },
+    "net_pin_roles": {
+     "Net-(D1-K)": "VIN",
+     "Net-(D2-K)": "OUT",
+     "GND": "ON_OFF_N",
+     "V_out": "FB"
+    },
+    "largest_pad": {
+     "number": "3",
+     "net": "GND",
+     "area_mm2": 101.52,
+     "width_mm": 9.4,
+     "height_mm": 10.8,
+     "x_offset": 1.5,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "",
+      "net": "",
+      "area_mm2": 23.8875,
+      "width_mm": 4.55,
+      "height_mm": 5.25,
+      "x_offset": -0.925,
+      "y_offset": -2.775
+     },
+     {
+      "number": "",
+      "net": "",
+      "area_mm2": 23.8875,
+      "width_mm": 4.55,
+      "height_mm": 5.25,
+      "x_offset": -0.925,
+      "y_offset": 2.775
+     },
+     {
+      "number": "",
+      "net": "",
+      "area_mm2": 23.8875,
+      "width_mm": 4.55,
+      "height_mm": 5.25,
+      "x_offset": 3.925,
+      "y_offset": -2.775
+     },
+     {
+      "number": "",
+      "net": "",
+      "area_mm2": 23.8875,
+      "width_mm": 4.55,
+      "height_mm": 5.25,
+      "x_offset": 3.925,
+      "y_offset": 2.775
+     },
+     {
+      "number": "1",
+      "net": "Net-(D1-K)",
+      "area_mm2": 5.06,
+      "width_mm": 4.6,
+      "height_mm": 1.1,
+      "x_offset": -7.65,
+      "y_offset": -3.4
+     },
+     {
+      "number": "2",
+      "net": "Net-(D2-K)",
+      "area_mm2": 5.06,
+      "width_mm": 4.6,
+      "height_mm": 1.1,
+      "x_offset": -7.65,
+      "y_offset": -1.7
+     },
+     {
+      "number": "3",
+      "net": "GND",
+      "area_mm2": 5.06,
+      "width_mm": 4.6,
+      "height_mm": 1.1,
+      "x_offset": -7.65,
+      "y_offset": 0.0
+     },
+     {
+      "number": "3",
+      "net": "GND",
+      "area_mm2": 101.52,
+      "width_mm": 9.4,
+      "height_mm": 10.8,
+      "x_offset": 1.5,
+      "y_offset": 0.0
+     },
+     {
+      "number": "4",
+      "net": "V_out",
+      "area_mm2": 5.06,
+      "width_mm": 4.6,
+      "height_mm": 1.1,
+      "x_offset": -7.65,
+      "y_offset": 1.7
+     },
+     {
+      "number": "5",
+      "net": "GND",
+      "area_mm2": 5.06,
+      "width_mm": 4.6,
+      "height_mm": 1.1,
+      "x_offset": -7.65,
+      "y_offset": 3.4
+     }
+    ]
+   },
+   "D3": {
+    "ref": "D3",
+    "value": "LED",
+    "footprint": "LED_0805_2012Metric",
+    "footprint_full": "LED_SMD:LED_0805_2012Metric",
+    "footprint_lib": "LED_SMD",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.705,
+     "x_max": 1.705,
+     "y_min": -0.975,
+     "y_max": 0.975,
+     "width": 3.41,
+     "height": 1.95,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "GND": "1",
+     "/check": "2"
+    },
+    "net_pin_roles": {
+     "GND": "A",
+     "/check": "K"
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "GND",
+     "area_mm2": 1.365,
+     "width_mm": 0.975,
+     "height_mm": 1.4,
+     "x_offset": -0.9375,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "GND",
+      "area_mm2": 1.365,
+      "width_mm": 0.975,
+      "height_mm": 1.4,
+      "x_offset": -0.9375,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "/check",
+      "area_mm2": 1.365,
+      "width_mm": 0.975,
+      "height_mm": 1.4,
+      "x_offset": 0.9375,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "D1": {
+    "ref": "D1",
+    "value": "RS3A",
+    "footprint": "D_SMB",
+    "footprint_full": "Diode_SMD:D_SMB",
+    "footprint_lib": "Diode_SMD",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -3.675,
+     "x_max": 3.675,
+     "y_min": -2.275,
+     "y_max": 2.275,
+     "width": 7.35,
+     "height": 4.55,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(D1-K)": "1",
+     "VDC": "2"
+    },
+    "net_pin_roles": {
+     "Net-(D1-K)": "K",
+     "VDC": "A"
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(D1-K)",
+     "area_mm2": 5.75,
+     "width_mm": 2.5,
+     "height_mm": 2.3,
+     "x_offset": -2.15,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(D1-K)",
+      "area_mm2": 5.75,
+      "width_mm": 2.5,
+      "height_mm": 2.3,
+      "x_offset": -2.15,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "VDC",
+      "area_mm2": 5.75,
+      "width_mm": 2.5,
+      "height_mm": 2.3,
+      "x_offset": 2.15,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "C3": {
+    "ref": "C3",
+    "value": "220u",
+    "footprint": "C_Elec_8x10.2",
+    "footprint_full": "Capacitor_SMD:C_Elec_8x10.2",
+    "footprint_lib": "Capacitor_SMD",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -6.125,
+     "x_max": 6.125,
+     "y_min": -4.425,
+     "y_max": 4.425,
+     "width": 12.25,
+     "height": 8.85,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "V_out": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "V_out": "-",
+     "GND": "+"
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "V_out",
+     "area_mm2": 9.45,
+     "width_mm": 4.5,
+     "height_mm": 2.1,
+     "x_offset": -3.6,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "V_out",
+      "area_mm2": 9.45,
+      "width_mm": 4.5,
+      "height_mm": 2.1,
+      "x_offset": -3.6,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 9.45,
+      "width_mm": 4.5,
+      "height_mm": 2.1,
+      "x_offset": 3.6,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "J1": {
+    "ref": "J1",
+    "value": "Screw_Terminal_01x02",
+    "footprint": "TerminalBlock_bornier-2_P5.08mm",
+    "footprint_full": "TerminalBlock:TerminalBlock_bornier-2_P5.08mm",
+    "footprint_lib": "TerminalBlock",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.735,
+     "x_max": 7.815,
+     "y_min": -4.025,
+     "y_max": 4.025,
+     "width": 10.55,
+     "height": 8.05,
+     "x_offset": 2.54,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "V_out": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "V_out": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "V_out",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "V_out",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 5.08,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "C1": {
+    "ref": "C1",
+    "value": "220u",
+    "footprint": "C_Elec_8x10.2",
+    "footprint_full": "Capacitor_SMD:C_Elec_8x10.2",
+    "footprint_lib": "Capacitor_SMD",
+    "loop_group": "SW",
+    "courtyard": {
+     "x_min": -6.125,
+     "x_max": 6.125,
+     "y_min": -4.425,
+     "y_max": 4.425,
+     "width": 12.25,
+     "height": 8.85,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(D1-K)": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "Net-(D1-K)": "-",
+     "GND": "+"
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(D1-K)",
+     "area_mm2": 9.45,
+     "width_mm": 4.5,
+     "height_mm": 2.1,
+     "x_offset": -3.6,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(D1-K)",
+      "area_mm2": 9.45,
+      "width_mm": 4.5,
+      "height_mm": 2.1,
+      "x_offset": -3.6,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 9.45,
+      "width_mm": 4.5,
+      "height_mm": 2.1,
+      "x_offset": 3.6,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "R1": {
+    "ref": "R1",
+    "value": "1k",
+    "footprint": "R_0805_2012Metric",
+    "footprint_full": "Resistor_SMD:R_0805_2012Metric",
+    "footprint_lib": "Resistor_SMD",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -1.705,
+     "x_max": 1.705,
+     "y_min": -0.975,
+     "y_max": 0.975,
+     "width": 3.41,
+     "height": 1.95,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "V_out": "1",
+     "/check": "2"
+    },
+    "net_pin_roles": {
+     "V_out": "+",
+     "/check": "-"
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "V_out",
+     "area_mm2": 1.435,
+     "width_mm": 1.025,
+     "height_mm": 1.4,
+     "x_offset": -0.9125,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "V_out",
+      "area_mm2": 1.435,
+      "width_mm": 1.025,
+      "height_mm": 1.4,
+      "x_offset": -0.9125,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "/check",
+      "area_mm2": 1.435,
+      "width_mm": 1.025,
+      "height_mm": 1.4,
+      "x_offset": 0.9125,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "D2": {
+    "ref": "D2",
+    "value": "SS34",
+    "footprint": "D_SMA",
+    "footprint_full": "Diode_SMD:D_SMA",
+    "footprint_lib": "Diode_SMD",
+    "loop_group": "SW",
+    "courtyard": {
+     "x_min": -3.525,
+     "x_max": 3.525,
+     "y_min": -1.775,
+     "y_max": 1.775,
+     "width": 7.05,
+     "height": 3.55,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(D2-K)": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "Net-(D2-K)": "K",
+     "GND": "A"
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(D2-K)",
+     "area_mm2": 4.5,
+     "width_mm": 2.5,
+     "height_mm": 1.8,
+     "x_offset": -2.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(D2-K)",
+      "area_mm2": 4.5,
+      "width_mm": 2.5,
+      "height_mm": 1.8,
+      "x_offset": -2.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 4.5,
+      "width_mm": 2.5,
+      "height_mm": 1.8,
+      "x_offset": 2.0,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "J2": {
+    "ref": "J2",
+    "value": "Screw_Terminal_01x02",
+    "footprint": "TerminalBlock_bornier-2_P5.08mm",
+    "footprint_full": "TerminalBlock:TerminalBlock_bornier-2_P5.08mm",
+    "footprint_lib": "TerminalBlock",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -2.735,
+     "x_max": 7.815,
+     "y_min": -4.025,
+     "y_max": 4.025,
+     "width": 10.55,
+     "height": 8.05,
+     "x_offset": 2.54,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "VDC": "1",
+     "GND": "2"
+    },
+    "net_pin_roles": {
+     "VDC": "",
+     "GND": ""
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "VDC",
+     "area_mm2": 9.0,
+     "width_mm": 3.0,
+     "height_mm": 3.0,
+     "x_offset": 0.0,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "VDC",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 0.0,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "GND",
+      "area_mm2": 9.0,
+      "width_mm": 3.0,
+      "height_mm": 3.0,
+      "x_offset": 5.08,
+      "y_offset": 0.0
+     }
+    ]
+   },
+   "L1": {
+    "ref": "L1",
+    "value": "33u",
+    "footprint": "L_12x12mm_H8mm",
+    "footprint_full": "Inductor_SMD:L_12x12mm_H8mm",
+    "footprint_lib": "Inductor_SMD",
+    "loop_group": null,
+    "courtyard": {
+     "x_min": -6.885,
+     "x_max": 6.885,
+     "y_min": -6.625,
+     "y_max": 6.625,
+     "width": 13.77,
+     "height": 13.25,
+     "x_offset": 0.0,
+     "y_offset": 0.0,
+     "source": "courtyard"
+    },
+    "nets": {
+     "Net-(D2-K)": "1",
+     "V_out": "2"
+    },
+    "net_pin_roles": {
+     "Net-(D2-K)": "+",
+     "V_out": "-"
+    },
+    "largest_pad": {
+     "number": "1",
+     "net": "Net-(D2-K)",
+     "area_mm2": 15.66,
+     "width_mm": 2.9,
+     "height_mm": 5.4,
+     "x_offset": -4.95,
+     "y_offset": 0.0
+    },
+    "pads": [
+     {
+      "number": "1",
+      "net": "Net-(D2-K)",
+      "area_mm2": 15.66,
+      "width_mm": 2.9,
+      "height_mm": 5.4,
+      "x_offset": -4.95,
+      "y_offset": 0.0
+     },
+     {
+      "number": "2",
+      "net": "V_out",
+      "area_mm2": 15.66,
+      "width_mm": 2.9,
+      "height_mm": 5.4,
+      "x_offset": 4.95,
+      "y_offset": 0.0
+     }
+    ]
+   }
+  }
+ },
+ "human_placement": {
+  "J1": {
+   "x": 15.525,
+   "y": 38.185,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "C2": {
+   "x": 14.825,
+   "y": 29.005,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "C1": {
+   "x": 29.245,
+   "y": 6.715,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "U1": {
+   "x": 7.45,
+   "y": 20.985,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "D1": {
+   "x": 6.425,
+   "y": 7.1025,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "J2": {
+   "x": 20.595,
+   "y": 4.305,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "L1": {
+   "x": 26.595,
+   "y": 21.125,
+   "rotation": 90.0,
+   "side": "front"
+  },
+  "D2": {
+   "x": 28.6775,
+   "y": 31.475,
+   "rotation": 0.0,
+   "side": "front"
+  },
+  "D3": {
+   "x": 30.635,
+   "y": 39.085,
+   "rotation": 180.0,
+   "side": "front"
+  },
+  "C3": {
+   "x": 6.195,
+   "y": 36.015,
+   "rotation": 270.0,
+   "side": "front"
+  },
+  "R1": {
+   "x": 26.635,
+   "y": 39.045,
+   "rotation": 0.0,
+   "side": "front"
+  }
+ },
+ "human_source": "test_circuit\\buck_12V_5V\\expert_layout.kicad_pcb",
+ "kicad_courtyards": {},
+ "role_overrides": {}
+}

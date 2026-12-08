@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "description": "Conservative pin-name vocabulary. Generic names are hints; device profiles disambiguate them. No package pin-number assumptions.",
+  "roles": {
+    "power_input": {"aliases": ["VIN", "PVIN", "AVIN", "DVIN", "VINA", "VINB", "VBUS", "VSUPPLY", "VINPUT"], "patterns": ["(?:PVIN|AVIN|DVIN|VIN)[0-9]+"]},
+    "power_output": {"aliases": ["VOUT", "VOUTPUT"], "patterns": ["VOUT[0-9]+"]},
+    "switch_node": {"aliases": ["SW", "LX", "PH", "PHASE", "SWOUT"], "patterns": ["(?:SW|LX|PH|PHASE)[0-9]+", "(?:SW|LX)[AB]"]},
+    "gate_drive": {"aliases": ["GATE", "GATEDRV", "GATEDRIVE", "DRV", "DRIVE", "GDRV", "HDRV", "LDRV", "HO", "LO", "HG", "LG", "HGATE", "LGATE", "UGATE", "BGATE", "TG", "BG", "DH", "DL", "GH", "GL", "DRVL", "DRVH"], "patterns": ["(?:GATE|GDRV|HDRV|LDRV|HO|LO|HG|LG|TG|BG|DH|DL|GH|GL|DRVH|DRVL)[0-9]+"]},
+    "current_sense": {"aliases": ["CS", "CSG", "CSP", "CSN", "CS+", "CS-", "ISENSE", "ISENSE+", "ISENSE-", "ISNS", "ISNS+", "ISNS-", "SNS+", "SNS-", "SENSE+", "SENSE-", "CSPIN", "CSNIN", "RSP", "RSN", "ISP", "ISN", "LSP", "LSN"], "patterns": ["(?:CS|CSP|CSN|ISENSE|ISNS)[0-9]+[+-]?"]},
+    "current_program": {"aliases": ["ILIM", "ISET", "IADJ", "CTRL"]},
+    "feedback": {"aliases": ["FB", "VFB", "FEEDBACK", "VSENSE", "VOSNS", "VOSENSE", "VOUTSENSE", "VSNS", "FBN", "FBP"], "patterns": ["(?:FB|VFB|VSENSE|VOSNS)[0-9]+"]},
+    "input_sense": {"aliases": ["VISNS", "VINSNS", "VINSENSE"]},
+    "compensation": {"aliases": ["COMP", "VC", "ITH", "EXTCOMP", "COMPENSATION"], "patterns": ["(?:COMP|ITH|VC)[0-9]+"]},
+    "bias_supply": {"aliases": ["VCC", "VDD", "AVCC", "AVDD", "DVCC", "DVDD", "BIAS", "VBIAS", "VCCX", "VDRV", "DRVCC", "INTVCC", "EXTVCC", "VDDA", "VDDD", "VAUX", "VREG", "REG", "BP", "BYPASS"], "patterns": ["(?:VCC|VDD|BIAS|DRVCC)[0-9]+"]},
+    "ground": {"aliases": ["GND", "AGND", "PGND", "DGND", "SGND", "CGND", "GNDA", "GNDD", "VSS", "AVSS", "DVSS", "GNDPWR", "COM", "RTN", "RETURN"], "patterns": ["(?:GND|AGND|PGND|DGND|SGND|VSS)[0-9]+"]},
+    "thermal_pad": {"aliases": ["EP", "EPAD", "PAD", "DAP", "THERMALPAD", "EXPOSEDPAD", "POWERPAD"]},
+    "bootstrap": {"aliases": ["BOOT", "BST", "CB", "HB", "BOOST", "CBOOT"], "patterns": ["(?:BOOT|BST|CB|HB|CBOOT)[0-9]+"]},
+    "enable": {"aliases": ["EN", "ENABLE", "SHDN", "SHUTDOWN", "SD", "RUN", "ONOFF", "ONOFFN", "ENUVLO", "RUNSS", "RUNUVLO", "UVLO", "UVLOSYNC"], "patterns": ["(?:EN|RUN|SHDN)[0-9]+"]},
+    "soft_start": {"aliases": ["SS", "CSS", "SOFTSTART", "SSTRK", "TRACK", "TRK", "TRACKSS"], "patterns": ["SS[0-9]+"]},
+    "frequency": {"aliases": ["RT", "FREQ", "FREQUENCY", "RTCT", "CT", "OSC", "TON", "RON", "RRT", "RFREQ"]},
+    "synchronization": {"aliases": ["SYNC", "SYNCIN", "SYNCOUT", "CLK", "CLKIN", "CLKOUT", "PLLIN", "PLLOUT", "RTSYNC", "PSSYNC", "PFMSYNC"]},
+    "power_good": {"aliases": ["PG", "PGOOD", "POWERGOOD", "PWRGD", "POR"], "patterns": ["(?:PG|PGOOD)[0-9]+"]},
+    "reference": {"aliases": ["REF", "VREF", "REFOUT", "REFIN", "SSREF"]},
+    "mode": {"aliases": ["MODE", "FPWM", "PFM", "PS", "PSM", "FCCM", "SKIP", "BURST", "DEM", "DCM", "VSEL", "DITH", "SLOPE"]},
+    "adjust": {"aliases": ["ADJ", "ADJUST", "SET", "VSET", "TRIM"]},
+    "protection": {"aliases": ["OVP", "OVLO", "OV", "UVP", "FAULT", "FLT", "TEMP", "TSD", "NTC", "IMON", "TMON"]},
+    "ambiguous_output": {"aliases": ["OUT", "OUTPUT", "OUTA", "OUTB"], "patterns": ["OUT[0-9]+"]},
+    "ambiguous_input": {"aliases": ["IN", "INPUT", "IN+", "IN-", "SENSE", "VS", "HV"]},
+    "unused": {"aliases": ["NC", "DNC", "NOCONNECT", "RESERVED", "RSVD"]}
+  },
+  "device_profiles": [
+    {"id": "LM5155x", "value_pattern": "LM5155(?:1)?(?:[A-Z][A-Z0-9]*)?(?:-[A-Z0-9.]+)*", "component_role": "controller", "pins": {"GATE": "gate_drive", "BIAS": "bias_supply", "VCC": "bias_supply"}, "source": "https://www.ti.com/lit/ds/symlink/lm5155.pdf"},
+    {"id": "LM2596", "value_pattern": "LM2596(?:[A-Z][A-Z0-9]*)?(?:-[A-Z0-9.]+)*", "component_role": "integrated_regulator", "pins": {"OUT": "switch_node", "OUTPUT": "switch_node", "IN": "power_input", "INPUT": "power_input"}, "source": "https://www.ti.com/lit/ds/symlink/lm2596.pdf"},
+    {"id": "LM5146", "value_pattern": "LM5146(?:[A-Z][A-Z0-9]*)?(?:-[A-Z0-9.]+)*", "component_role": "controller", "pins": {"HO": "gate_drive", "LO": "gate_drive", "SW": "switch_node"}, "source": "https://www.ti.com/lit/gpn/lm5146"},
+    {"id": "LM5176", "value_pattern": "LM5176(?:[A-Z][A-Z0-9]*)?(?:-[A-Z0-9.]+)*", "component_role": "controller", "pins": {"HDRV1": "gate_drive", "HDRV2": "gate_drive", "LDRV1": "gate_drive", "LDRV2": "gate_drive", "SW1": "switch_node", "SW2": "switch_node", "VOSNS": "feedback", "VISNS": "input_sense"}, "source": "https://www.ti.com/lit/ds/symlink/lm5176.pdf"},
+    {"id": "TPS63070", "value_pattern": "TPS63070(?:[A-Z][A-Z0-9]*)?(?:-[A-Z0-9.]+)*", "component_role": "integrated_regulator", "pins": {"L1": "switch_node", "L2": "switch_node", "FB2": "feedback", "VAUX": "bias_supply", "VOUT": "power_output"}, "source": "https://www.ti.com/lit/gpn/TPS63070"},
+    {"id": "UCx84x", "value_pattern": "UC[123]84[2345](?:[A-Z][A-Z0-9]*)?(?:-[A-Z0-9.]+)*", "component_role": "controller", "pins": {"OUT": "gate_drive", "OUTPUT": "gate_drive", "ISENSE": "current_sense", "VCC": "bias_supply"}, "source": "https://www.ti.com/lit/ds/symlink/uc3842.pdf"},
+    {"id": "LM317", "value_pattern": "LM317(?:[A-Z][A-Z0-9]*)?(?:-[A-Z0-9.]+)*", "component_role": "linear_regulator", "pins": {"IN": "power_input", "INPUT": "power_input", "OUT": "power_output", "OUTPUT": "power_output", "ADJ": "adjust"}, "source": "https://www.ti.com/lit/ds/symlink/lm317.pdf"},
+    {"id": "LTC3780", "value_pattern": "LTC3780(?:[A-Z][A-Z0-9]*)?(?:[-#][A-Z0-9.]+)*", "component_role": "controller", "pins": {"TG1": "gate_drive", "TG2": "gate_drive", "BG1": "gate_drive", "BG2": "gate_drive", "SW1": "switch_node", "SW2": "switch_node", "VOSENSE": "feedback", "SENSE+": "current_sense", "SENSE-": "current_sense"}, "source": "https://www.analog.com/media/en/technical-documentation/data-sheets/LTC3780.pdf"},
+    {"id": "LT8390", "value_pattern": "LT8390(?:[A-Z][A-Z0-9]*)?(?:[-#][A-Z0-9.]+)*", "component_role": "controller", "pins": {"TG1": "gate_drive", "TG2": "gate_drive", "BG1": "gate_drive", "BG2": "gate_drive", "SW1": "switch_node", "SW2": "switch_node", "LOADTG": "gate_drive", "ISP": "current_sense", "ISN": "current_sense", "ISMON": "protection", "LOADEN": "enable", "CTRL": "current_program", "SYNC/SPRD": "synchronization", "TEST": "unused"}, "source": "https://www.analog.com/media/en/technical-documentation/data-sheets/lt8390.pdf"}
+  ],
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/lm5155.pdf",
+    "https://www.ti.com/lit/ds/symlink/lm2596.pdf",
+    "https://www.ti.com/lit/gpn/lm5146",
+    "https://www.ti.com/lit/ds/symlink/lm5176.pdf",
+    "https://www.ti.com/lit/gpn/TPS63070",
+    "https://www.ti.com/lit/ds/symlink/uc3842.pdf",
+    "https://www.ti.com/lit/ds/symlink/lm317.pdf",
+    "https://www.analog.com/media/en/technical-documentation/data-sheets/LTC3780.pdf",
+    "https://www.analog.com/media/en/technical-documentation/data-sheets/lt8390.pdf"
+  ]
+}

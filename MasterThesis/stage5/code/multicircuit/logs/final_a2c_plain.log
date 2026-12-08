@@ -1,0 +1,124 @@
+[train] C:\Users\ekung\Desktop\KU Lueven\Master Thesis\github\MasterThesis_PCB_placement_with_RL\MasterThesis\stage5\code\multicircuit\runs\final\a2c_mlp_hints_s0  encoder=mlp  train=['buck28', 'boost', 'flyback', 'stm32', 'stimulator', 'anavi_flex', 'anavi_infrared', 'nucleo2usb', 'nuco_v', 'ilda_dac', 'open_smartwatch']  eval=['anavi_light', 'anavi_light_ctrl']  steps=500,000  params=402,434  device=cuda
+[train]         8/500,000     0.1 min      1 sps  eval J: anavi_light=1.191 anavi_light_ctrl=0.906  | train J (recent): 
+[train]    25,000/500,000     3.4 min    123 sps  eval J: anavi_light=1.104 anavi_light_ctrl=0.802  | train J (recent): anavi_flex:1.575 anavi_infrared:1.166 boost:2.255 buck28:1.212 flyback:2.798 ilda_dac:2.101 nucleo2usb:1.819 nuco_v:2.134 open_smartwatch:1.279 stimulator:7.757 stm32:2.362
+[train]    50,000/500,000     5.6 min    150 sps  eval J: anavi_light=1.065 anavi_light_ctrl=0.785  | train J (recent): anavi_flex:1.289 anavi_infrared:1.057 boost:1.874 buck28:1.125 flyback:1.908 ilda_dac:1.554 nucleo2usb:1.563 nuco_v:1.664 open_smartwatch:1.100 stimulator:3.128 stm32:1.626
+[train]    75,000/500,000     7.7 min    162 sps  eval J: anavi_light=0.922 anavi_light_ctrl=0.916  | train J (recent): anavi_flex:1.015 anavi_infrared:0.923 boost:1.444 buck28:0.892 flyback:1.082 ilda_dac:1.047 nucleo2usb:1.152 nuco_v:1.025 open_smartwatch:0.905 stimulator:1.117 stm32:1.095
+[train]   100,000/500,000     9.8 min    170 sps  eval J: anavi_light=0.863 anavi_light_ctrl=0.917  | train J (recent): anavi_flex:0.945 anavi_infrared:0.934 boost:1.384 buck28:0.858 flyback:1.130 ilda_dac:1.026 nucleo2usb:1.146 nuco_v:0.941 open_smartwatch:0.879 stimulator:1.151 stm32:1.096
+[train]   125,000/500,000    12.0 min    174 sps  eval J: anavi_light=1.059 anavi_light_ctrl=0.940  | train J (recent): anavi_flex:0.947 anavi_infrared:0.920 boost:1.396 buck28:0.815 flyback:1.039 ilda_dac:0.989 nucleo2usb:1.142 nuco_v:0.899 open_smartwatch:0.859 stimulator:1.088 stm32:1.093
+[train]   150,000/500,000    14.1 min    177 sps  eval J: anavi_light=1.093 anavi_light_ctrl=0.944  | train J (recent): anavi_flex:0.968 anavi_infrared:0.887 boost:1.271 buck28:0.830 flyback:0.975 ilda_dac:0.936 nucleo2usb:1.156 nuco_v:0.981 open_smartwatch:0.873 stimulator:1.032 stm32:1.067
+[train]   175,000/500,000    16.2 min    180 sps  eval J: anavi_light=1.106 anavi_light_ctrl=0.770  | train J (recent): anavi_flex:0.953 anavi_infrared:0.877 boost:1.352 buck28:0.829 flyback:0.841 ilda_dac:0.914 nucleo2usb:1.142 nuco_v:1.006 open_smartwatch:0.823 stimulator:1.061 stm32:1.069
+[train]   200,000/500,000    18.8 min    177 sps  eval J: anavi_light=1.084 anavi_light_ctrl=0.872  | train J (recent): anavi_flex:0.900 anavi_infrared:0.845 boost:1.273 buck28:0.868 flyback:0.955 ilda_dac:0.966 nucleo2usb:1.163 nuco_v:0.924 open_smartwatch:0.847 stimulator:1.083 stm32:1.076
+[train]   225,000/500,000    21.6 min    174 sps  eval J: anavi_light=1.084 anavi_light_ctrl=0.876  | train J (recent): anavi_flex:0.940 anavi_infrared:0.852 boost:1.243 buck28:0.866 flyback:0.963 ilda_dac:0.943 nucleo2usb:1.159 nuco_v:0.934 open_smartwatch:0.813 stimulator:1.010 stm32:1.061
+[train]   250,000/500,000    24.3 min    172 sps  eval J: anavi_light=1.063 anavi_light_ctrl=0.879  | train J (recent): anavi_flex:0.893 anavi_infrared:0.829 boost:1.238 buck28:0.830 flyback:0.810 ilda_dac:0.927 nucleo2usb:1.168 nuco_v:1.019 open_smartwatch:0.831 stimulator:1.043 stm32:1.052
+[train]   275,000/500,000    27.0 min    170 sps  eval J: anavi_light=1.068 anavi_light_ctrl=0.889  | train J (recent): anavi_flex:0.937 anavi_infrared:0.846 boost:1.238 buck28:0.848 flyback:0.968 ilda_dac:0.938 nucleo2usb:1.157 nuco_v:0.996 open_smartwatch:0.841 stimulator:1.072 stm32:1.070
+[train]   300,000/500,000    29.7 min    168 sps  eval J: anavi_light=1.103 anavi_light_ctrl=0.755  | train J (recent): anavi_flex:0.874 anavi_infrared:0.832 boost:1.229 buck28:0.860 flyback:0.901 ilda_dac:0.945 nucleo2usb:1.159 nuco_v:0.964 open_smartwatch:0.822 stimulator:1.065 stm32:1.040
+[train]   325,000/500,000    32.5 min    167 sps  eval J: anavi_light=1.068 anavi_light_ctrl=0.820  | train J (recent): anavi_flex:0.891 anavi_infrared:0.820 boost:1.262 buck28:0.848 flyback:0.822 ilda_dac:0.924 nucleo2usb:1.162 nuco_v:1.008 open_smartwatch:0.816 stimulator:1.045 stm32:1.057
+[train]   350,000/500,000    35.2 min    165 sps  eval J: anavi_light=1.068 anavi_light_ctrl=0.880  | train J (recent): anavi_flex:0.944 anavi_infrared:0.830 boost:1.231 buck28:0.872 flyback:0.793 ilda_dac:0.930 nucleo2usb:1.171 nuco_v:0.928 open_smartwatch:0.832 stimulator:1.071 stm32:1.062
+[train]   375,000/500,000    38.0 min    164 sps  eval J: anavi_light=1.059 anavi_light_ctrl=0.788  | train J (recent): anavi_flex:0.907 anavi_infrared:0.825 boost:1.250 buck28:0.828 flyback:0.882 ilda_dac:0.931 nucleo2usb:1.180 nuco_v:0.959 open_smartwatch:0.818 stimulator:1.035 stm32:1.054
+[train]   400,000/500,000    40.7 min    164 sps  eval J: anavi_light=1.059 anavi_light_ctrl=0.780  | train J (recent): anavi_flex:0.909 anavi_infrared:0.821 boost:1.198 buck28:0.828 flyback:0.937 ilda_dac:0.940 nucleo2usb:1.147 nuco_v:1.020 open_smartwatch:0.856 stimulator:1.079 stm32:1.034
+[train]   425,000/500,000    43.5 min    163 sps  eval J: anavi_light=1.068 anavi_light_ctrl=0.878  | train J (recent): anavi_flex:0.903 anavi_infrared:0.824 boost:1.198 buck28:0.838 flyback:0.946 ilda_dac:0.910 nucleo2usb:1.156 nuco_v:0.990 open_smartwatch:0.805 stimulator:1.079 stm32:1.052
+[train]   450,000/500,000    46.2 min    162 sps  eval J: anavi_light=1.080 anavi_light_ctrl=0.780  | train J (recent): anavi_flex:0.924 anavi_infrared:0.819 boost:1.245 buck28:0.829 flyback:0.831 ilda_dac:0.904 nucleo2usb:1.159 nuco_v:0.990 open_smartwatch:0.847 stimulator:1.046 stm32:1.045
+[train]   475,000/500,000    49.1 min    161 sps  eval J: anavi_light=1.068 anavi_light_ctrl=0.888  | train J (recent): anavi_flex:0.896 anavi_infrared:0.814 boost:1.247 buck28:0.905 flyback:1.017 ilda_dac:0.908 nucleo2usb:1.156 nuco_v:0.950 open_smartwatch:0.856 stimulator:1.064 stm32:1.019
+[train]   500,000/500,000    51.8 min    161 sps  eval J: anavi_light=1.068 anavi_light_ctrl=0.888  | train J (recent): anavi_flex:0.928 anavi_infrared:0.810 boost:1.204 buck28:0.845 flyback:1.069 ilda_dac:0.961 nucleo2usb:1.170 nuco_v:0.981 open_smartwatch:0.812 stimulator:1.090 stm32:1.062
+[train]   500,224/500,000    51.8 min    161 sps  eval J: anavi_light=1.068 anavi_light_ctrl=0.888  | train J (recent): anavi_flex:0.932 anavi_infrared:0.811 boost:1.205 buck28:0.845 flyback:1.069 ilda_dac:0.961 nucleo2usb:1.170 nuco_v:0.981 open_smartwatch:0.814 stimulator:1.090 stm32:1.064
+[train] done in 51.8 min -> C:\Users\ekung\Desktop\KU Lueven\Master Thesis\github\MasterThesis_PCB_placement_with_RL\MasterThesis\stage5\code\multicircuit\runs\final\a2c_mlp_hints_s0\final_model.zip
+[eval] A2C/anavi_light J=1.068  A2C@32/anavi_light J=0.941
+[eval] A2C/anavi_light_ctrl J=0.888  A2C@32/anavi_light_ctrl J=0.697
+[eval] A2C/buck12 J=1.366  A2C@32/buck12 J=1.045
+[eval] A2C/driverino_bldc J=1.100  A2C@32/driverino_bldc J=1.072
+[eval] A2C/boat_cc60a J=0.860  A2C@32/boat_cc60a J=0.846
+[eval] A2C/boat_relay30a J=1.314  A2C@32/boat_relay30a J=0.916
+[eval] A2C/buck28 J=0.753  A2C@32/buck28 J=0.667
+[eval] A2C/boost J=1.338  A2C@32/boost J=0.979
+[eval] A2C/flyback J=0.851  A2C@32/flyback J=0.689
+[eval] A2C/stm32 J=0.996  A2C@32/stm32 J=0.960
+[eval] A2C/stimulator J=1.050  A2C@32/stimulator J=0.635
+[eval] A2C/anavi_flex J=0.795  A2C@32/anavi_flex J=0.743
+[eval] A2C/anavi_infrared J=0.795  A2C@32/anavi_infrared J=0.694
+[eval] A2C/nucleo2usb J=1.138  A2C@32/nucleo2usb J=1.016
+[eval] A2C/nuco_v J=1.421  A2C@32/nuco_v J=0.799
+[eval] A2C/ilda_dac J=0.803  A2C@32/ilda_dac J=0.740
+[eval] A2C/open_smartwatch J=0.886  A2C@32/open_smartwatch J=0.772
+[train] C:\Users\ekung\Desktop\KU Lueven\Master Thesis\github\MasterThesis_PCB_placement_with_RL\MasterThesis\stage5\code\multicircuit\runs\final\a2c_mlp_hints_s1  encoder=mlp  train=['buck28', 'boost', 'flyback', 'stm32', 'stimulator', 'anavi_flex', 'anavi_infrared', 'nucleo2usb', 'nuco_v', 'ilda_dac', 'open_smartwatch']  eval=['anavi_light', 'anavi_light_ctrl']  steps=500,000  params=402,434  device=cuda
+[train]         8/500,000     0.0 min      8 sps  eval J: anavi_light=1.462 anavi_light_ctrl=1.116  | train J (recent): 
+[train]    25,000/500,000     2.7 min    155 sps  eval J: anavi_light=1.043 anavi_light_ctrl=0.935  | train J (recent): anavi_flex:1.598 anavi_infrared:1.213 boost:2.382 buck28:1.303 flyback:2.628 ilda_dac:2.197 nucleo2usb:1.847 nuco_v:2.233 open_smartwatch:1.268 stimulator:7.866 stm32:2.525
+[train]    50,000/500,000     5.5 min    152 sps  eval J: anavi_light=1.054 anavi_light_ctrl=0.926  | train J (recent): anavi_flex:1.332 anavi_infrared:1.181 boost:2.167 buck28:1.193 flyback:2.100 ilda_dac:1.839 nucleo2usb:1.765 nuco_v:1.952 open_smartwatch:1.217 stimulator:5.263 stm32:1.871
+[train]    75,000/500,000     8.2 min    152 sps  eval J: anavi_light=0.948 anavi_light_ctrl=0.820  | train J (recent): anavi_flex:1.007 anavi_infrared:0.951 boost:1.395 buck28:0.865 flyback:0.960 ilda_dac:1.020 nucleo2usb:1.086 nuco_v:0.963 open_smartwatch:0.883 stimulator:1.173 stm32:1.112
+[train]   100,000/500,000    11.0 min    151 sps  eval J: anavi_light=1.073 anavi_light_ctrl=1.013  | train J (recent): anavi_flex:0.970 anavi_infrared:0.940 boost:1.344 buck28:0.841 flyback:1.147 ilda_dac:0.986 nucleo2usb:1.047 nuco_v:1.016 open_smartwatch:0.843 stimulator:1.163 stm32:1.101
+[train]   125,000/500,000    13.7 min    152 sps  eval J: anavi_light=1.043 anavi_light_ctrl=0.935  | train J (recent): anavi_flex:0.951 anavi_infrared:0.920 boost:1.330 buck28:0.816 flyback:1.283 ilda_dac:0.997 nucleo2usb:1.110 nuco_v:0.971 open_smartwatch:0.853 stimulator:1.089 stm32:1.082
+[train]   150,000/500,000    17.6 min    142 sps  eval J: anavi_light=1.093 anavi_light_ctrl=0.921  | train J (recent): anavi_flex:0.949 anavi_infrared:0.905 boost:1.388 buck28:0.837 flyback:1.190 ilda_dac:0.956 nucleo2usb:1.119 nuco_v:0.990 open_smartwatch:0.857 stimulator:1.062 stm32:1.108
+[train]   175,000/500,000    24.0 min    121 sps  eval J: anavi_light=1.093 anavi_light_ctrl=0.918  | train J (recent): anavi_flex:0.945 anavi_infrared:0.905 boost:1.287 buck28:0.878 flyback:0.899 ilda_dac:0.970 nucleo2usb:1.133 nuco_v:0.989 open_smartwatch:0.827 stimulator:1.081 stm32:1.080
+[train]   200,000/500,000    28.4 min    117 sps  eval J: anavi_light=1.093 anavi_light_ctrl=0.924  | train J (recent): anavi_flex:0.914 anavi_infrared:0.889 boost:1.303 buck28:0.859 flyback:0.996 ilda_dac:0.943 nucleo2usb:1.167 nuco_v:1.047 open_smartwatch:0.831 stimulator:1.065 stm32:1.043
+[train]   225,000/500,000    32.9 min    114 sps  eval J: anavi_light=1.155 anavi_light_ctrl=0.769  | train J (recent): anavi_flex:0.881 anavi_infrared:0.875 boost:1.282 buck28:0.815 flyback:1.067 ilda_dac:0.961 nucleo2usb:1.145 nuco_v:1.043 open_smartwatch:0.796 stimulator:1.043 stm32:1.074
+[train]   250,000/500,000    37.0 min    113 sps  eval J: anavi_light=1.094 anavi_light_ctrl=0.767  | train J (recent): anavi_flex:0.899 anavi_infrared:0.892 boost:1.277 buck28:0.810 flyback:0.846 ilda_dac:1.009 nucleo2usb:1.140 nuco_v:1.054 open_smartwatch:0.831 stimulator:1.065 stm32:1.058
+[train]   275,000/500,000    39.2 min    117 sps  eval J: anavi_light=1.093 anavi_light_ctrl=0.767  | train J (recent): anavi_flex:0.913 anavi_infrared:0.861 boost:1.245 buck28:0.793 flyback:0.987 ilda_dac:0.929 nucleo2usb:1.129 nuco_v:1.120 open_smartwatch:0.801 stimulator:0.989 stm32:1.077
+[train]   300,000/500,000    41.7 min    120 sps  eval J: anavi_light=1.086 anavi_light_ctrl=0.827  | train J (recent): anavi_flex:0.919 anavi_infrared:0.808 boost:1.194 buck28:0.846 flyback:0.842 ilda_dac:0.902 nucleo2usb:1.149 nuco_v:1.087 open_smartwatch:0.841 stimulator:0.995 stm32:1.049
+[train]   325,000/500,000    45.1 min    120 sps  eval J: anavi_light=1.086 anavi_light_ctrl=0.759  | train J (recent): anavi_flex:0.921 anavi_infrared:0.830 boost:1.270 buck28:0.814 flyback:0.860 ilda_dac:0.924 nucleo2usb:1.152 nuco_v:1.026 open_smartwatch:0.816 stimulator:1.012 stm32:1.029
+[train]   350,000/500,000    49.8 min    117 sps  eval J: anavi_light=1.084 anavi_light_ctrl=0.839  | train J (recent): anavi_flex:0.884 anavi_infrared:0.836 boost:1.293 buck28:0.822 flyback:0.980 ilda_dac:0.942 nucleo2usb:1.154 nuco_v:1.014 open_smartwatch:0.762 stimulator:1.059 stm32:1.055
+[train]   375,000/500,000    53.6 min    117 sps  eval J: anavi_light=1.050 anavi_light_ctrl=0.794  | train J (recent): anavi_flex:0.907 anavi_infrared:0.864 boost:1.303 buck28:0.854 flyback:0.831 ilda_dac:0.955 nucleo2usb:1.153 nuco_v:1.026 open_smartwatch:0.872 stimulator:1.051 stm32:1.057
+[train]   400,000/500,000    58.0 min    115 sps  eval J: anavi_light=1.050 anavi_light_ctrl=0.794  | train J (recent): anavi_flex:0.885 anavi_infrared:0.846 boost:1.271 buck28:0.791 flyback:0.972 ilda_dac:0.901 nucleo2usb:1.131 nuco_v:1.082 open_smartwatch:0.810 stimulator:1.080 stm32:1.058
+[train]   425,000/500,000    65.2 min    109 sps  eval J: anavi_light=1.088 anavi_light_ctrl=0.768  | train J (recent): anavi_flex:0.932 anavi_infrared:0.835 boost:1.273 buck28:0.872 flyback:0.889 ilda_dac:0.930 nucleo2usb:1.129 nuco_v:1.038 open_smartwatch:0.829 stimulator:1.089 stm32:1.031
+[train]   450,000/500,000    72.1 min    104 sps  eval J: anavi_light=1.076 anavi_light_ctrl=0.768  | train J (recent): anavi_flex:0.905 anavi_infrared:0.852 boost:1.200 buck28:0.829 flyback:0.972 ilda_dac:0.875 nucleo2usb:1.148 nuco_v:1.111 open_smartwatch:0.852 stimulator:1.041 stm32:1.058
+[train]   475,000/500,000    75.7 min    105 sps  eval J: anavi_light=1.076 anavi_light_ctrl=0.768  | train J (recent): anavi_flex:0.902 anavi_infrared:0.828 boost:1.275 buck28:0.832 flyback:0.857 ilda_dac:0.938 nucleo2usb:1.139 nuco_v:1.017 open_smartwatch:0.827 stimulator:1.007 stm32:1.024
+[train]   500,000/500,000    77.8 min    107 sps  eval J: anavi_light=1.088 anavi_light_ctrl=0.768  | train J (recent): anavi_flex:0.916 anavi_infrared:0.817 boost:1.238 buck28:0.831 flyback:0.871 ilda_dac:0.935 nucleo2usb:1.127 nuco_v:1.038 open_smartwatch:0.856 stimulator:1.038 stm32:1.038
+[train]   500,224/500,000    77.8 min    107 sps  eval J: anavi_light=1.088 anavi_light_ctrl=0.768  | train J (recent): anavi_flex:0.918 anavi_infrared:0.817 boost:1.235 buck28:0.831 flyback:0.871 ilda_dac:0.935 nucleo2usb:1.127 nuco_v:1.038 open_smartwatch:0.849 stimulator:1.038 stm32:1.039
+[train] done in 77.8 min -> C:\Users\ekung\Desktop\KU Lueven\Master Thesis\github\MasterThesis_PCB_placement_with_RL\MasterThesis\stage5\code\multicircuit\runs\final\a2c_mlp_hints_s1\final_model.zip
+[eval] A2C/anavi_light J=1.088  A2C@32/anavi_light J=0.930
+[eval] A2C/anavi_light_ctrl J=0.768  A2C@32/anavi_light_ctrl J=0.735
+[eval] A2C/buck12 J=1.390  A2C@32/buck12 J=1.011
+[eval] A2C/driverino_bldc J=1.120  A2C@32/driverino_bldc J=1.127
+[eval] A2C/boat_cc60a J=0.860  A2C@32/boat_cc60a J=0.849
+[eval] A2C/boat_relay30a J=1.392  A2C@32/boat_relay30a J=0.973
+[eval] A2C/buck28 J=0.746  A2C@32/buck28 J=0.660
+[eval] A2C/boost J=1.367  A2C@32/boost J=0.942
+[eval] A2C/flyback J=0.938  A2C@32/flyback J=0.680
+[eval] A2C/stm32 J=1.137  A2C@32/stm32 J=0.937
+[eval] A2C/stimulator J=0.931  A2C@32/stimulator J=0.690
+[eval] A2C/anavi_flex J=0.806  A2C@32/anavi_flex J=0.741
+[eval] A2C/anavi_infrared J=0.797  A2C@32/anavi_infrared J=0.699
+[eval] A2C/nucleo2usb J=1.166  A2C@32/nucleo2usb J=0.996
+[eval] A2C/nuco_v J=1.077  A2C@32/nuco_v J=0.878
+[eval] A2C/ilda_dac J=0.837  A2C@32/ilda_dac J=0.751
+[eval] A2C/open_smartwatch J=0.825  A2C@32/open_smartwatch J=0.769
+[train] C:\Users\ekung\Desktop\KU Lueven\Master Thesis\github\MasterThesis_PCB_placement_with_RL\MasterThesis\stage5\code\multicircuit\runs\final\a2c_mlp_hints_s2  encoder=mlp  train=['buck28', 'boost', 'flyback', 'stm32', 'stimulator', 'anavi_flex', 'anavi_infrared', 'nucleo2usb', 'nuco_v', 'ilda_dac', 'open_smartwatch']  eval=['anavi_light', 'anavi_light_ctrl']  steps=500,000  params=402,434  device=cuda
+[train]         8/500,000     0.0 min      9 sps  eval J: anavi_light=1.124 anavi_light_ctrl=0.866  | train J (recent): 
+[train]    25,000/500,000     2.1 min    195 sps  eval J: anavi_light=1.131 anavi_light_ctrl=0.907  | train J (recent): anavi_flex:1.612 anavi_infrared:1.184 boost:2.247 buck28:1.318 flyback:2.541 ilda_dac:2.043 nucleo2usb:1.868 nuco_v:2.182 open_smartwatch:1.264 stimulator:6.980 stm32:2.271
+[train]    50,000/500,000     4.7 min    177 sps  eval J: anavi_light=1.058 anavi_light_ctrl=0.872  | train J (recent): anavi_flex:1.304 anavi_infrared:1.073 boost:1.710 buck28:1.103 flyback:1.817 ilda_dac:1.592 nucleo2usb:1.606 nuco_v:1.837 open_smartwatch:1.142 stimulator:3.196 stm32:1.585
+[train]    75,000/500,000     7.5 min    167 sps  eval J: anavi_light=0.985 anavi_light_ctrl=0.877  | train J (recent): anavi_flex:0.992 anavi_infrared:0.980 boost:1.337 buck28:0.893 flyback:1.167 ilda_dac:1.037 nucleo2usb:1.104 nuco_v:1.002 open_smartwatch:0.901 stimulator:1.187 stm32:1.140
+[train]   100,000/500,000    10.2 min    164 sps  eval J: anavi_light=1.000 anavi_light_ctrl=0.941  | train J (recent): anavi_flex:0.947 anavi_infrared:0.939 boost:1.306 buck28:0.873 flyback:1.005 ilda_dac:0.954 nucleo2usb:1.110 nuco_v:0.961 open_smartwatch:0.892 stimulator:1.167 stm32:1.100
+[train]   125,000/500,000    12.9 min    161 sps  eval J: anavi_light=1.000 anavi_light_ctrl=1.027  | train J (recent): anavi_flex:0.921 anavi_infrared:0.944 boost:1.335 buck28:0.839 flyback:1.017 ilda_dac:0.960 nucleo2usb:1.062 nuco_v:0.985 open_smartwatch:0.849 stimulator:1.153 stm32:1.087
+[train]   150,000/500,000    15.7 min    159 sps  eval J: anavi_light=0.971 anavi_light_ctrl=0.777  | train J (recent): anavi_flex:0.942 anavi_infrared:0.897 boost:1.297 buck28:0.827 flyback:0.990 ilda_dac:0.963 nucleo2usb:1.091 nuco_v:0.971 open_smartwatch:0.822 stimulator:1.089 stm32:1.089
+[train]   175,000/500,000    18.4 min    159 sps  eval J: anavi_light=0.965 anavi_light_ctrl=0.907  | train J (recent): anavi_flex:0.916 anavi_infrared:0.904 boost:1.221 buck28:0.870 flyback:1.048 ilda_dac:1.002 nucleo2usb:1.090 nuco_v:0.931 open_smartwatch:0.824 stimulator:1.082 stm32:1.071
+[train]   200,000/500,000    21.1 min    158 sps  eval J: anavi_light=0.947 anavi_light_ctrl=0.924  | train J (recent): anavi_flex:0.928 anavi_infrared:0.918 boost:1.260 buck28:0.841 flyback:0.923 ilda_dac:0.944 nucleo2usb:1.094 nuco_v:0.960 open_smartwatch:0.867 stimulator:1.186 stm32:1.110
+[train]   225,000/500,000    23.9 min    157 sps  eval J: anavi_light=1.067 anavi_light_ctrl=0.915  | train J (recent): anavi_flex:0.925 anavi_infrared:0.869 boost:1.338 buck28:0.831 flyback:1.020 ilda_dac:0.955 nucleo2usb:1.128 nuco_v:0.965 open_smartwatch:0.862 stimulator:1.177 stm32:1.082
+[train]   250,000/500,000    26.6 min    157 sps  eval J: anavi_light=1.067 anavi_light_ctrl=0.917  | train J (recent): anavi_flex:0.945 anavi_infrared:0.855 boost:1.209 buck28:0.880 flyback:1.110 ilda_dac:0.973 nucleo2usb:1.115 nuco_v:1.041 open_smartwatch:0.802 stimulator:1.191 stm32:1.071
+[train]   275,000/500,000    29.2 min    157 sps  eval J: anavi_light=0.990 anavi_light_ctrl=0.917  | train J (recent): anavi_flex:0.933 anavi_infrared:0.882 boost:1.208 buck28:0.850 flyback:1.350 ilda_dac:0.975 nucleo2usb:1.089 nuco_v:0.920 open_smartwatch:0.833 stimulator:1.181 stm32:1.057
+[train]   300,000/500,000    32.0 min    156 sps  eval J: anavi_light=0.990 anavi_light_ctrl=0.917  | train J (recent): anavi_flex:0.908 anavi_infrared:0.882 boost:1.244 buck28:0.818 flyback:0.989 ilda_dac:0.944 nucleo2usb:1.059 nuco_v:0.925 open_smartwatch:0.813 stimulator:1.114 stm32:1.108
+[train]   325,000/500,000    34.8 min    156 sps  eval J: anavi_light=0.965 anavi_light_ctrl=0.917  | train J (recent): anavi_flex:0.885 anavi_infrared:0.901 boost:1.203 buck28:0.883 flyback:1.036 ilda_dac:0.920 nucleo2usb:1.067 nuco_v:0.959 open_smartwatch:0.824 stimulator:1.072 stm32:1.090
+[train]   350,000/500,000    37.5 min    155 sps  eval J: anavi_light=0.990 anavi_light_ctrl=1.018  | train J (recent): anavi_flex:0.933 anavi_infrared:0.898 boost:1.186 buck28:0.823 flyback:0.939 ilda_dac:0.945 nucleo2usb:1.041 nuco_v:1.002 open_smartwatch:0.839 stimulator:1.184 stm32:1.113
+[train]   375,000/500,000    40.2 min    155 sps  eval J: anavi_light=0.965 anavi_light_ctrl=0.917  | train J (recent): anavi_flex:0.984 anavi_infrared:0.905 boost:1.173 buck28:0.836 flyback:0.890 ilda_dac:0.920 nucleo2usb:1.057 nuco_v:0.981 open_smartwatch:0.857 stimulator:1.128 stm32:1.090
+[train]   400,000/500,000    43.0 min    155 sps  eval J: anavi_light=0.990 anavi_light_ctrl=0.917  | train J (recent): anavi_flex:0.932 anavi_infrared:0.882 boost:1.222 buck28:0.841 flyback:1.009 ilda_dac:0.956 nucleo2usb:1.035 nuco_v:0.967 open_smartwatch:0.825 stimulator:1.159 stm32:1.031
+[train]   425,000/500,000    45.7 min    155 sps  eval J: anavi_light=0.986 anavi_light_ctrl=1.023  | train J (recent): anavi_flex:0.896 anavi_infrared:0.900 boost:1.191 buck28:0.848 flyback:0.964 ilda_dac:0.945 nucleo2usb:1.037 nuco_v:0.953 open_smartwatch:0.824 stimulator:1.199 stm32:1.081
+[train]   450,000/500,000    49.1 min    153 sps  eval J: anavi_light=0.986 anavi_light_ctrl=1.023  | train J (recent): anavi_flex:0.968 anavi_infrared:0.905 boost:1.188 buck28:0.848 flyback:0.931 ilda_dac:0.924 nucleo2usb:1.055 nuco_v:0.976 open_smartwatch:0.847 stimulator:1.112 stm32:1.042
+[train]   475,000/500,000    52.7 min    150 sps  eval J: anavi_light=0.986 anavi_light_ctrl=1.023  | train J (recent): anavi_flex:0.944 anavi_infrared:0.886 boost:1.216 buck28:0.831 flyback:0.800 ilda_dac:0.976 nucleo2usb:1.033 nuco_v:0.941 open_smartwatch:0.850 stimulator:1.098 stm32:1.072
+[train]   500,000/500,000    58.3 min    143 sps  eval J: anavi_light=0.986 anavi_light_ctrl=1.023  | train J (recent): anavi_flex:0.932 anavi_infrared:0.890 boost:1.202 buck28:0.865 flyback:0.830 ilda_dac:0.945 nucleo2usb:1.021 nuco_v:0.870 open_smartwatch:0.867 stimulator:1.059 stm32:1.079
+[train]   500,224/500,000    58.4 min    143 sps  eval J: anavi_light=0.986 anavi_light_ctrl=1.023  | train J (recent): anavi_flex:0.930 anavi_infrared:0.890 boost:1.202 buck28:0.863 flyback:0.830 ilda_dac:0.945 nucleo2usb:1.021 nuco_v:0.870 open_smartwatch:0.866 stimulator:1.059 stm32:1.079
+[train] done in 58.4 min -> C:\Users\ekung\Desktop\KU Lueven\Master Thesis\github\MasterThesis_PCB_placement_with_RL\MasterThesis\stage5\code\multicircuit\runs\final\a2c_mlp_hints_s2\final_model.zip
+[eval] A2C/anavi_light J=0.986  A2C@32/anavi_light J=0.838
+[eval] A2C/anavi_light_ctrl J=1.023  A2C@32/anavi_light_ctrl J=0.705
+[eval] A2C/buck12 J=1.358  A2C@32/buck12 J=1.072
+[eval] A2C/driverino_bldc J=1.280  A2C@32/driverino_bldc J=1.179
+[eval] A2C/boat_cc60a J=1.093  A2C@32/boat_cc60a J=0.766
+[eval] A2C/boat_relay30a J=1.367  A2C@32/boat_relay30a J=1.035
+[eval] A2C/buck28 J=0.644  A2C@32/buck28 J=0.636
+[eval] A2C/boost J=1.368  A2C@32/boost J=1.076
+[eval] A2C/flyback J=0.761  A2C@32/flyback J=0.681
+[eval] A2C/stm32 J=0.996  A2C@32/stm32 J=0.956
+[eval] A2C/stimulator J=1.155  A2C@32/stimulator J=0.815
+[eval] A2C/anavi_flex J=0.908  A2C@32/anavi_flex J=0.771
+[eval] A2C/anavi_infrared J=1.005  A2C@32/anavi_infrared J=0.687
+[eval] A2C/nucleo2usb J=1.139  A2C@32/nucleo2usb J=0.947
+[eval] A2C/nuco_v J=1.052  A2C@32/nuco_v J=0.765
+[eval] A2C/ilda_dac J=0.854  A2C@32/ilda_dac J=0.823
+[eval] A2C/open_smartwatch J=0.821  A2C@32/open_smartwatch J=0.765
+[run_experiments] final_a2c_plain finished in 3.70 h
